@@ -35,6 +35,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `refresh-prompt-staleness` — the refresh prompt no longer calls Nghị quyết
+  20/2026/NQ-HĐND single-source (two Tier-2 anchors since 12 Oct 2026; effective
+  date still NEEDS_PRIMARY_SOURCE), and the web3 leg is told when to use `unknown`.
+  User approved completion and merge in #83.
+
 - `backend-gateway-token-auth` — use the gateway token for Telegram backend
   discovery, reject redirects, and keep keyword sends local-only. User approved
   completion and merge in #81; closes #82.
