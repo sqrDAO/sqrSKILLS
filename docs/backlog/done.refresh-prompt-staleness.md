@@ -20,13 +20,13 @@ The weekly refresh prompt briefs its agents with two facts that are no longer tr
 - `docs/backlog/PRIORITY.md` (edited) — queue entry
 
 ## Acceptance
-- [ ] The crypto prompt no longer calls 20/2026 single-source, and still forbids
+- [x] The crypto prompt no longer calls 20/2026 single-source, and still forbids
       promoting its effective date or 55/2024 relation without a source read this run
-- [ ] The crypto prompt keeps "Do NOT restore Nghị quyết 20/2026/NQ-HĐND" and the
+- [x] The crypto prompt keeps "Do NOT restore Nghị quyết 20/2026/NQ-HĐND" and the
       issuing-council warning
-- [ ] The web3 prompt names `unknown`, says when to use it, and separates a source
+- [x] The web3 prompt names `unknown`, says when to use it, and separates a source
       that loaded but did not confirm from one that could not be loaded
-- [ ] NOT: change any data file, script, test or SKILL.md
+- [x] NOT: change any data file, script, test or SKILL.md
 
 ## Verify
 - `python3 -m unittest discover -s tests -v` → only the known sandbox DNS error
