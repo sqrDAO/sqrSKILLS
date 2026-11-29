@@ -157,9 +157,11 @@ jobs:
               predate it. 20/2026 covers the same subject and may detail or
               replace 55/2024; which of the two the August 2026 batch issued
               under is an OPEN QUESTION, not a fact to resolve by guess.
-            - Nghị quyết 20/2026/NQ-HĐND rests on ONE Tier-2 anchor and is
-              labelled REPORTED / SINGLE-SOURCE. Promote it only if you find a
-              Tier-1 text or a second independent Tier-2 source this run. A
+            - Nghị quyết 20/2026/NQ-HĐND's existence and number rest on two
+              independent Tier-2 anchors (VnEconomy; LuatVietnam), but its
+              effective date and its relation to 55/2024 are
+              NEEDS_PRIMARY_SOURCE. Promote either only from a Tier-1 text, or
+              from a Tier-2 page whose text you actually read this run. A
               same-numbered resolution exists in another province on an
               unrelated subject, so match the issuing council, not the number.
             - Quyết định 2728/QĐ-UBND (23 Jun 2026) promulgates Da Nang's
@@ -306,6 +308,12 @@ jobs:
               you find an entry carrying a freshness claim nobody earned, move
               it back to the date that was actually verified and say so in the
               summary.
+            - If you reached an entry's source this run and it does not
+              confirm the baseline `status` (no current round, cohort or
+              registration shown), set `status` to `unknown`, which is in the
+              roster's `enums.status`, and say why in `notes`. Do not leave it
+              `open`, and do not guess `closed`. A source you could not load
+              at all (403, timeout) was not checked: leave that entry as is.
             - If an entry's `url` no longer loads, say so in its `notes` and
               replace it with the program's current page. A roster entry
               pointing at a dead domain is worse than no entry.
