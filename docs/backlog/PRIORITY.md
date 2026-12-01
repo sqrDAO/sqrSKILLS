@@ -33,13 +33,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    iter1 its 1.0 and makes `v2-22` a stable failure. The unit is a section, and
    it differs per check.
 
-5. `team1-unihack-closed-and-v2-08` — two stale entries #85 left: Team1 Vietnam
-   UniHack (2-30 Nov 2026) still read `cohort-based`, and eval `v2-08` told the
-   agent its data says Sui Foundation is open when the roster has it `closed`.
-   Data and eval only; in review.
-
 ## Recently shipped
 
+- `team1-unihack-closed-and-v2-08` — Team1 Vietnam UniHack (2-30 Nov 2026) now
+  `closed` with team1vn.xyz as source and an `Ended` row in the ecosystem map;
+  eval `v2-08` moved from Sui Foundation to Filecoin, the one `open` grant (#86).
 - `refresh-2026-11-30-followups` — the five #84 review findings: `base-batches`
   and `superteam-vietnam` downgrades applied everywhere, `sqrdao-programs` and
   `unihackfest` now `closed`, AML Law 23/2026/QH16 marked in force from 1 Dec 2026,
