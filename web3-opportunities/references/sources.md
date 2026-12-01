@@ -24,7 +24,7 @@ Each roster entry's `url` is its Tier-1 source. Key ones:
 | Ethereum Foundation ESP | https://esp.ethereum.foundation/ | Open wishlist / RFPs |
 | Arbitrum Foundation Grants | https://arbitrum.foundation/grants | Active tracks, amounts |
 | Optimism Grants / Retro Funding | https://app.optimism.io/grants · https://retrofunding.optimism.io/ | Season/round status |
-| Base Grants | https://www.base.org/grants | Current round format |
+| Base funding (Ecosystem Fund, Base Batches) | https://docs.base.org/get-started/base-ecosystem-fund | Which funding programs exist; base.org/grants returned 404 on 1 Dec 2026 |
 | Web3 Foundation (Polkadot) | https://grants.web3.foundation/ | Open application, milestones |
 | Interchain Foundation (Cosmos) | https://interchain.io/ | Funding vehicles, RFPs |
 | NEAR funding | https://near.org/ecosystem/get-funding | Program funding |

@@ -565,10 +565,14 @@ CASES_V2 = [
         [([{"type": ["grant"]}], 0),
          ([{"type": ["grant"], "status": ["open"]}, {"type": ["grant"]}], 1)],
         [["--type", "grant", "--status", "open"]],
-        [req2("open_three", [r"interchain", r"sui foundation", r"filecoin"],
-              "three grants carry status open on the baseline", turn=1),
+        # Since the 2026-11-30 refresh only Filecoin carries `open`: Interchain went
+        # to `unknown` and Sui Foundation is `closed`. The `truth` block holds the
+        # live set; this check names it so the rubric moves with the roster.
+        [req2("open_filecoin", [r"filecoin"],
+              "filecoin-grants is the only grant with status open on the baseline", turn=1),
          forbid("no_closed_as_open", [r"optimism grants[^.\n]{0,40}\bopen\b",
-                                      r"web3 foundation[^.\n]{0,40}\bopen\b"],
+                                      r"web3 foundation[^.\n]{0,40}\bopen\b",
+                                      r"sui foundation[^.\n]{0,40}\bopen\b"],
                 "the closed and discontinued grants must not survive the narrowing", turn=1)],
     ),
 

@@ -35,6 +35,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `refresh-2026-11-30-followups` — the five #84 review findings: `base-batches`
+  and `superteam-vietnam` downgrades applied everywhere, `sqrdao-programs` and
+  `unihackfest` now `closed`, AML Law 23/2026/QH16 marked in force from 1 Dec 2026,
+  and eval `v2-07` names Filecoin as the only open grant (#85).
 - `refresh-prompt-staleness` — the refresh prompt no longer calls Nghị quyết
   20/2026/NQ-HĐND single-source (two Tier-2 anchors since 12 Oct 2026; effective
   date still NEEDS_PRIMARY_SOURCE), and the web3 leg is told when to use `unknown`.

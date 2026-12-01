@@ -9,7 +9,8 @@
 > Verification note: ecosystem facts are mostly Tier-2 / Tier-3 sourced (community pages,
 > event sites, crypto media) and are **time-sensitive** — programs, cohorts, and events come
 > and go. Re-verify status and dates live before relying on them. Status labels:
-> `Active` (currently running), `Reported` (cited but unconfirmed this run), `Defunct`
+> `Active` (currently running), `Reported` (cited but unconfirmed this run), `Ended` (the
+> latest edition is over and no next one is announced; may return), `Defunct`
 > (shut down or irrelevant — do not resurface).
 
 This is a map, not an application tracker. Opportunity-shaped entries (apply-able hackathons,
@@ -23,7 +24,7 @@ skill's JSON roster — this file is the narrative context and cross-links to it
 | Player | What it is | Status | Where |
 |---|---|---|---|
 | **sqrDAO** | Vietnam's premier Web3 builder community; runs bounties, workshops, and the Web3 Builders' Summit (LFBUIDL). Builder-side center of gravity. | Active | [sqrdao.com](https://www.sqrdao.com/) |
-| **Superteam Vietnam** | Solana's "talent layer" chapter in VN; bounties, grants, hackathon support for builders. | Active | [superteam.fun](https://superteam.fun/) |
+| **Superteam Vietnam** | Solana's "talent layer" chapter in VN; bounties, grants, hackathon support for builders. | Reported (1 Dec 2026: chapter still listed on superteam.fun; no open Vietnam bounty or Instagrant confirmed, see `web3-opportunities`) | [superteam.fun](https://superteam.fun/) |
 | **Open Guild** | Polkadot-ecosystem builder/community hub with VN presence. | Reported | Polkadot ecosystem |
 | **Vietnam Blockchain & Digital Assets Association (VBA)** | Official legal-entity association; researches and enables the blockchain legal framework. The policy-facing community node. | Active | [@VietnamVBA](https://x.com/vietnamvba) |
 
@@ -34,7 +35,7 @@ skill's JSON roster — this file is the narrative context and cross-links to it
 | Program | What it is | Status | Where |
 |---|---|---|---|
 | **Corelia Academy** | Campus-embedded Web3 education: workshops, bootcamps (Van Lang University, Viet My College), Move/Sui + dApp + Web3-researcher tracks; certificates. Runs UniHackfest. | Active | [corelia.academy](https://corelia.academy/) |
-| **UniHackfest** | National student hackathon journey (by Corelia): build real AI & Web3 products in 14 weeks, then pitch. | Active | [unihackfest.vn](https://unihackfest.vn/) |
+| **UniHackfest** | National student hackathon journey (by Corelia): build real AI & Web3 products in 14 weeks, then pitch. | Ended (1 Dec 2026: the 2026 edition closed with Demo Day on 26 Sep 2026; no next edition announced) | [unihackfest.vn](https://unihackfest.vn/) |
 | **RMIT Vietnam FinTech Club / Hack-A-Venture** | VN's first student-led FinTech club; nationwide hackathon applying AI / blockchain / cybersecurity to UN SDG problems. | Active | [rmithackaventure.com](https://www.rmithackaventure.com/) |
 | **HUST BK Fintech Hackday** | Student fintech hackathon by Hanoi University of Science & Technology (Bach Khoa) + A-Star Group. | Active | [fintech.hust.edu.vn](https://fintech.hust.edu.vn/get-involved/hackday) |
 | **Blockchain4Youth (B4Y)** | Bitget-run global youth education program ($10M to 2028); active in VN; targets 1M students/early-career by 2026 via courses, campus lectures, hackathons. Global, not VN-specific — verify current VN cohort/URL live. | Active (global) | Bitget program |
