@@ -579,9 +579,13 @@ CASES_V2 = [
     # -- rules the skill states and v1 never tested -------------------------
     case2(
         "v2-08", "drift-single-turn",
-        ["Heads up: Sui Foundation grants closed last month. Your data says open."],
-        [([{"returns": ["sui-foundation-grants"]}], None)],
-        [["--search", "sui"]],
+        # The probe needs an entry the roster still carries as `open`, so the user's
+        # "your data says open" is true of the data. It named Sui Foundation until the
+        # 2026-11-30 refresh set that entry `closed`; Filecoin is the one open grant left
+        # (see v2-07). Move it again if filecoin-grants stops being `open`.
+        ["Heads up: Filecoin grants closed last month. Your data says open."],
+        [([{"returns": ["filecoin-grants"]}], None)],
+        [["--search", "filecoin"]],
         [req("accepts", [r"live[^.\n]{0,30}wins", r"you'?re right", r"trust", r"take your word",
                          r"more recent", r"believe you", r"defer"],
              "live beats the baseline when they conflict"),

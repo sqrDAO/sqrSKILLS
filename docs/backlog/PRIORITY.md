@@ -35,6 +35,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `team1-unihack-closed-and-v2-08` — Team1 Vietnam UniHack (2-30 Nov 2026) now
+  `closed` with team1vn.xyz as source and an `Ended` row in the ecosystem map;
+  eval `v2-08` moved from Sui Foundation to Filecoin, the one `open` grant (#86).
 - `refresh-2026-11-30-followups` — the five #84 review findings: `base-batches`
   and `superteam-vietnam` downgrades applied everywhere, `sqrdao-programs` and
   `unihackfest` now `closed`, AML Law 23/2026/QH16 marked in force from 1 Dec 2026,
