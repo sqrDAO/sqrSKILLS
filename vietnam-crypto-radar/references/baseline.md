@@ -1,8 +1,21 @@
 # Vietnam Crypto Regime — Baseline Snapshot
 
-> **LAST VERIFIED: 9 November 2026** — the date of the last full sweep, and the one
+> **LAST VERIFIED: 30 November 2026** — the date of the last full sweep, and the one
 > the radar diffs against. Everything it reports as "new" is new relative to this date.
 > After confirming real changes in a run, rewrite this file and bump the date.
+> **Verification note, 30 November 2026:** Still no pilot licence. Techcom (TCEX) says it has
+> completed its charter-capital increase to 10,000 billion VND. Two Tier-2 outlets carry this
+> (11 Nov 2026), and it is not a licence (see In motion). The number of the amended AML law,
+> **23/2026/QH16**, is now confirmed by two named law firms (Baker McKenzie; KPMG), so it is
+> no longer SINGLE-SOURCE. The law takes effect 1 Dec 2026. The Da Nang IFC site admitted
+> 11 more members on 28 Nov 2026, and neither Tier-2 report read describes a digital-asset
+> member or product (see Open questions). No new Da Nang trial approval was found, nor an
+> extension or suspension of the six known trials, nor a DNC-Chain Layer-1 selection or scheme
+> governance instrument. The Tier-1 text of Circular 165/2026/TT-BTC was not found.
+> VON, G-Flow, GM Services, Dinogo and FIZEN are still undecided on the record found.
+> A search summary again said Nghị quyết 20/2026/NQ-HĐND took effect 10 Jun 2026 and replaced
+> 55/2024. That claim was not adopted: the LuatVietnam preview fetched this run is still a
+> scanned image with no text layer, so it was not read.
 > **Verification note, 9 November 2026:** The draft reporting Circular has been issued as
 > **Circular 165/2026/TT-BTC**, dated 31 Oct 2026 and effective 18 Dec 2026. It was first
 > reported on 3 Nov 2026, after the last sweep. Two independent Tier-2 outlets carry the number
@@ -106,7 +119,7 @@ changes (e.g. a DRAFT circular becomes EFFECTIVE), move it between sections and 
 ## One-paragraph state of play
 
 Vietnam's confirmed regulatory anchor is the **Law on Digital Technology Industry** (DTI Law), effective **1 January 2026**, which creates the first legal framework for digital assets.
-On **24 August 2026** the National Assembly passed amendments to the Law on the State Bank, the Law on AML and the Law on Credit Institutions that make crypto-asset service providers AML reporting entities, effective **1 December 2026**; the law number, 23/2026/QH16, is SINGLE-SOURCE (see the table).
+On **24 August 2026** the National Assembly passed amendments to the Law on the State Bank, the Law on AML and the Law on Credit Institutions that make crypto-asset service providers AML reporting entities, effective **1 December 2026**; the law number, 23/2026/QH16, is confirmed by two named law firms (see the table).
 The government is operationalizing this via a five-year pilot program for crypto-asset trading, governed by **Resolution 05/2025/NQ-CP** and implemented via **Decision 96/QĐ-BTC**.
 Separately, Da Nang runs a municipal controlled-trial regime under **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), which the city's own signed blockchain scheme names as its legal basis; a later **Nghị quyết 20/2026/NQ-HĐND** covers the same subject (its existence is confirmed by two Tier-2 sources; its effective date and relation to 55/2024 are not) and cannot be what the 2025 approvals were issued under (see the table).
 Da Nang was the first locality in the country to license a controlled trial for digital-asset technology.
@@ -158,7 +171,7 @@ Crucially, crypto's legal recognition as property does **not** make it a lawful 
 | **Decree 284/2026/NĐ-CP** | Administrative violations and penalties for crypto assets and the pilot market. | ENACTED / CONFIRMED | 1 Sep 2026 |
 | **Circular 165/2026/TT-BTC** | Reporting and information disclosure on the pilot crypto-asset market under Resolution 05/2025/NQ-CP. Applies to service providers, issuers, investors and related parties; reports go to the SSC. Reported duties include notice at least 7 days before adding an asset to trading (khoản 2 Điều 7 per LuatVietnam), a daily trading report by 15:00 for the prior day, weekly custody reports, a monthly market report by the 10th, and IT incidents reported within 24 hours. These details come from Tier-2 summaries, not the circular's text. It binds licensed providers, and none is licensed yet. | ENACTED / CONFIRMED (two independent Tier-2; Tier-1 text not found) | Issued 31 Oct 2026; effective 18 Dec 2026 |
 | **Quy định số 212-QĐ/TW (Politburo)** | Party disciplinary rules; replaces Quy định 69-QĐ/TW (2022) and 264-QĐ/TW (2025). **Điều 42 khoản 3 điểm g** names, for the first time, the illicit purchase, collection or exchange of credit-card data, bank accounts, `tài sản mã hóa` and `tài sản số`, penalty **khai trừ** (expulsion). Party discipline, **not** state law: it binds party members only, creates no offence for anyone else, and changes nothing about what is lawful for a citizen or a company. | EFFECTIVE / CONFIRMED (POLITICAL) | Issued 17 Aug 2026; effective on signing |
-| **Law 23/2026/QH16** | Amends the Law on the State Bank, Law on AML, and Law on Credit Institutions. Adds crypto-asset service providers to the AML reporting entities, a new Article 33a listing 15 suspicious-transaction indicators for crypto assets, and Ministry of Finance inspection of AML in the crypto-asset sector. Passage (24 Aug 2026, 473/476 votes) is Tier 1; the Tier-1 report gives neither the number nor the effective date. The 1 Dec 2026 date is on two Tier-2 sources; the number 23/2026/QH16 is SINGLE-SOURCE (LuatVietnam) — an unrelated Nghị quyết 23/2026/QH16 also exists, so do not cite the number without the word "Law". | ENACTED / CONFIRMED (number SINGLE-SOURCE) | 1 Dec 2026 |
+| **Law 23/2026/QH16** | Amends the Law on the State Bank, Law on AML, and Law on Credit Institutions. Adds crypto-asset service providers to the AML reporting entities, a new Article 33a listing 15 suspicious-transaction indicators for crypto assets, and Ministry of Finance inspection of AML in the crypto-asset sector. Passage (24 Aug 2026, 473/476 votes) is Tier 1; the Tier-1 report gives neither the number nor the effective date. The 1 Dec 2026 date is on two Tier-2 sources. The number 23/2026/QH16 was SINGLE-SOURCE (LuatVietnam) until 30 Nov 2026, when two named law firms were read confirming it with the same 1 Dec 2026 effect (Baker McKenzie, 19 Oct 2026; KPMG Vietnam, 9 Oct 2026). Neither firm's page quotes Article 33a, and the Tier-1 promulgated text has still not been read. An unrelated Nghị quyết 23/2026/QH16 also exists, so do not cite the number without the word "Law". | ENACTED / CONFIRMED (number confirmed by two named law firms) | 1 Dec 2026 |
 
 
 ### Pilot market rules (Res. 05 & Dec. 96) — CONFIRMED
@@ -347,9 +360,10 @@ regime, or the municipal trial decisions.
 - **Licensing shortlist:** 5 entities are reported to be under final review by the Ministry of Finance, State Bank, and Ministry of Public Security. The list includes: **VIX Crypto Asset Exchange JSC**, **Loc Phat Vietnam Crypto Asset Exchange JSC**, **Vietnam Prosperity Crypto Asset Exchange JSC**, **Techcom Crypto Asset Exchange JSC**, and **Vietnam Digital Assets JSC**. Status: REPORTED, not final approvals.
   - Loc Phat Vietnam Crypto Asset Exchange JSC (LPEX) has been renamed CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (**SCEX**), reported 5 May 2026 by The Leader. Tiền Phong (4 Sep 2026) lists SCEX in LPEX's place among the five first-round dossiers, and reports its charter capital raised from 360 billion to 5,000 billion VND in August 2026, half the 10,000 billion minimum. Status: CONFIRMED (two independent Tier-2 sources) for the rename; not a licence.
   - On 22 Oct 2026, Vietnam Prosperity (CAEX) announced that the Cục An ninh mạng (Ministry of Public Security) had appraised its level-4 information-system security dossier, and called itself "sẵn sàng để được cấp phép". This is a company announcement reported by one Tier-2 outlet (Thanh Niên, 23 Oct 2026). Status: REPORTED / SINGLE-SOURCE. It is not a licence, and the same article confirms none has been issued, so the Resolution 05 six-month clock has still not started.
+  - On 11 Nov 2026, Techcom Crypto Asset Exchange JSC (**TCEX**) was reported to have completed its charter-capital increase to 10,000 billion VND, the Resolution 05 minimum. Two Tier-2 outlets carry it (Thị trường Tài chính Tiền tệ; Báo Pháp luật Việt Nam), both relaying the company's own announcement. Both also report that the Cục An ninh mạng approved TCEX's level-4 information-security dossier in October 2026, and that the Ministry of Finance's Công văn 5547/BTC-UBCK (4 May 2026) found its first-round dossier complete. TCEX's stated next steps are a capital audit and filing the second-round dossier, so its final dossier was not yet filed on this record. Status: REPORTED (company announcement, two Tier-2). It is not a licence, and no licence was found as of 30 Nov 2026, so the Resolution 05 six-month clock has still not started.
 - **Digital assets as loan collateral:** Ministry of Finance has proposed allowing SMEs to use digital assets and intellectual property as collateral for bank loans. Status: PROPOSED / NEEDS_PRIMARY_SOURCE.
 - **Supervision framework:** The State Securities Commission (SSC) is actively developing a "System for management and supervision of the crypto-asset trading market" and a "regulatory framework for supervising the crypto-asset market," including staff training with international partners: the SSC ran a "Compliance and Enforcement in the crypto-asset market" programme with Tether and Chainalysis in Hanoi on 21 Jul 2026, with FATF standards, VASP compliance programmes, fund tracing, and illicit P2P networks on the agenda. On 30 Sep 2026 the SSC chair met MAS (Singapore) on depositary-receipt products and asked MAS to share experience on crypto-asset legal frameworks, exchange supervision and AML. Status: IN_PROGRESS / CONFIRMED.
-- **Law on AML (Amended):** ENACTED — passed 24 Aug 2026, effective 1 Dec 2026; number 23/2026/QH16 is SINGLE-SOURCE. See the table above. Watch for the promulgated text on vanban.chinhphu.vn to confirm the number, and for implementing guidance.
+- **Law on AML (Amended):** ENACTED — passed 24 Aug 2026, effective 1 Dec 2026. The number 23/2026/QH16 was SINGLE-SOURCE until 30 Nov 2026 and is now confirmed by two named law firms. See the table above. Watch for the promulgated text on vanban.chinhphu.vn, and for implementing guidance.
 - **Decision 1413/QĐ-TTg:** Signed 27 Jul 2026; approves the comprehensive financial market reform project to 2045, which lists the crypto-asset market among its target markets. Status: ENACTED / CONFIRMED (Tier 1).
   - Sub-claim — that its task-allocation appendix assigns MOF a **Law on Digital Assets and Crypto Assets** on the 2028-2029 legislative agenda — rests on a single Tier-2 legal publisher reading the appendix; Tier-1 coverage and general press confirm the Decision but not this detail. Status: REPORTED / SINGLE-SOURCE. Promote only when a second independent Tier-2 source or the appendix text itself confirms it.
 - **"Conviction 2026" forum (14–15 Aug 2026, HCMC):** a Blockchain / digital-asset / AI forum organised by the HCMC Communications and Electronics Association, the HCMC Blockchain Club, and the Ninety Eight ecosystem. Deputy Prime Minister Hồ Quốc Dũng spoke at the opening, saying Vietnam should pursue AI and blockchain but not "at any cost," pairing innovation with risk management, and urging HCMC to pioneer the piloting of new models. Read as political tone, not policy: no instrument was issued and HCMC has no formal designation as a pilot hub from this event. Status: MARKET_SIGNAL / CONFIRMED (Tier 2, two independent state outlets).
@@ -408,6 +422,7 @@ regime, or the municipal trial decisions.
   26 Oct 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   2 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   9 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
+  30 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   The 29 Apr councils sat under 55/2024; that predates 20/2026 and does not settle which
   resolution the 22 Aug 2026 approvals cite.
 - Does **Nghị quyết 20/2026/NQ-HĐND** amend, replace or merely detail **55/2024/NQ-HĐND**, and
@@ -436,6 +451,13 @@ regime, or the municipal trial decisions.
   portal's 9 Jan 2026 IFC opening page lists Bybit only as an MoU signatory, so whether a
   crypto-exchange-affiliated entity holds IFC membership is not confirmed. Neither source describes any digital-asset licence or activity for it, and a
   membership certificate is not a crypto-asset licence or an operating market.
+  28 Nov 2026: the Da Nang site's executive body (VIFC-DN) gave membership certificates to
+  **11 more enterprises**, with registered charter capital of nearly US$34 million, some linked to
+  the Netherlands, Singapore and Hong Kong. Their fields are green finance, capital management, a
+  commodity exchange, fintech, supply-chain finance and investment services. Neither Tier-2 report
+  read (Tiền Phong; Báo Pháp luật Việt Nam) names the members or mentions digital assets, crypto,
+  tokenisation or blockchain. Status: CONFIRMED (two independent Tier-2) for the admissions. It is
+  not evidence that no member does digital-asset business, only that none is described.
 
 ---
 
@@ -521,6 +543,12 @@ confirmed on 3 August 2026 and are due for a re-check.
 - **Thời báo Tài chính Việt Nam — Circular 165/2026/TT-BTC, reporting and disclosure (Tier 2, Ministry of Finance newspaper):** `https://thoibaotaichinhvietnam.vn/huong-dan-che-do-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa-206318.html` — 3 Nov 2026; number and 18 Dec 2026 effect; no signing date or signer. (Confirmed 9 Nov 2026)
 - **Tin nhanh chứng khoán — Circular 165/2026/TT-BTC (Tier 2, independent corroboration):** `https://www.tinnhanhchungkhoan.vn/nhung-quy-dinh-moi-ve-bao-cao-cong-bo-thong-tin-tren-thi-truong-tai-san-ma-hoa-post400750.html` — 4 Nov 2026; issued 31 Oct 2026, effective 18 Dec 2026. (Confirmed 9 Nov 2026)
 - **LuatVietnam — Circular 165/2026/TT-BTC, 7-day listing notice (Tier 2, legal database):** `https://luatvietnam.vn/tin-van-ban-moi/thong-tu-165-2026-tt-btc-tu-18-12-2026-dua-tai-san-ma-hoa-vao-giao-dich-phai-cong-bo-thong-tin-truoc-it-nhat-7-ngay-186-115055-article.html` — 31 Oct 2026 issue, 18 Dec 2026 effect, cites khoản 2 Điều 7. (Confirmed 9 Nov 2026)
+- **Baker McKenzie — Law No. 23/2026/QH16, banking, AML and crypto updates (Tier 2, named law firm):** `https://www.bakermckenzie.com/en/insight/publications/2026/10/vietnam-updates-to-banking-aml-and-crypto-regulations` — 19 Oct 2026; names the law, the 24 Aug 2026 passage and the 1 Dec 2026 effect. (Confirmed 30 Nov 2026)
+- **KPMG Vietnam — Law 23/2026/QH16 and AML duties for crypto-asset service providers (Tier 2, named firm, independent):** `https://kpmg.com/vn/vi/insights/2026/10/new-regulations-on-law-on-anti-money-laundering.html` — 9 Oct 2026; number and 1 Dec 2026 effect. (Confirmed 30 Nov 2026)
+- **Thị trường Tài chính Tiền tệ — TCEX completes its capital increase to 10,000 billion VND (Tier 2):** `https://thitruongtaichinhtiente.vn/hoan-tat-tang-von-len-10-000-ty-dong-tcex-dat-nguong-von-cap-phep-san-tai-san-ma-hoa-86947.html` — 11 Nov 2026; no licence issued. (Confirmed 30 Nov 2026)
+- **Báo Pháp luật Việt Nam (Doanh nhân) — same TCEX announcement (Tier 2, independent corroboration):** `https://doanhnhan.baophapluat.vn/tcex-hoan-tat-tang-von-len-10-000-ty-dong-dat-nguong-von-cap-phep-san-tai-san-ma-hoa.md` — 11 Nov 2026; Công văn 5547/BTC-UBCK and the October level-4 approval. (Confirmed 30 Nov 2026)
+- **Tiền Phong — VIFC-DN admits 11 more members, 28 Nov 2026 (Tier 2):** `https://tienphong.vn/gan-34-trieu-usd-rot-vao-trung-tam-tai-chinh-quoc-te-tai-da-nang-post1898330.tpo` — names no members; no digital-asset content. (Confirmed 30 Nov 2026)
+- **Báo Pháp luật Việt Nam — same VIFC-DN ceremony (Tier 2, independent corroboration):** `https://baophapluat.vn/trung-tam-tai-chinh-quoc-te-viet-nam-tai-da-nang-cong-bo-nhung-san-pham-dau-tien-d8b10392.html` — 28 Nov 2026; 11 members, nearly US$34 million. (Confirmed 30 Nov 2026)
 - **MOF News — SSC to build supervision rules (Tier 1):** `https://www.mof.gov.vn/webcenter/portal/btcvn/pages_r/l/tin-bo-tai-chinh?dDocName=MOFUCM288593`
 
 ---

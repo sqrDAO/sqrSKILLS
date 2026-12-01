@@ -1,7 +1,7 @@
 {
   "_meta": {
     "document_type": "structured_web3_opportunity_roster",
-    "last_updated": "2026-11-16",
+    "last_updated": "2026-11-30",
     "data_freshness": "Program existence, type, chain/ecosystem, region, and dilution posture are evergreen and verified through June 2026. TIME-SENSITIVE fields (application deadlines, open/closed cohort status, current prize pool / check size, cadence) are baseline snapshots and MUST be re-verified live before the user applies or acts.",
     "coverage": "Global. Every entry is region-tagged. Southeast Asia / Vietnam-relevant entries carry sea_relevant: true.",
     "schema_version": "1.1.0",
@@ -123,11 +123,11 @@
       "regions": ["global", "us", "remote"],
       "typical_check_or_prize": "1-5 ETH for builder grants",
       "cadence": "rolling",
-      "status": "rolling",
+      "status": "unknown",
       "url": "https://www.base.org/",
-      "notes": "Rewards are now handled via Builder Codes (ERC-8021) which give onchain credit for transactions generated. Larger investments are handled by the Base Ecosystem Fund and the Base Batches accelerator.",
+      "notes": "Checked 2026-11-30: the base.org homepage shows no open ecosystem grant round or Base Batches cohort, so 'rolling' is unconfirmed. Builder Codes (ERC-8021) and Base Ecosystem Fund details come from the earlier snapshot and were not re-checked.",
       "sea_relevant": false,
-      "last_verified": "2026-09-07"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "colosseum-eternal",
@@ -171,11 +171,11 @@
       "regions": ["global", "sea", "europe", "us"],
       "typical_check_or_prize": "Pre-seed check (typically equity) after the residency",
       "cadence": "rolling residencies across global locations",
-      "status": "rolling",
+      "status": "unknown",
       "url": "https://antler.co/",
-      "notes": "Web3 is a core focus in general residencies. London applications for the Fall cohort closed Sep 22. Singapore intake starts Oct 5. General applications are rolling.",
+      "notes": "Checked 2026-11-30: the antler.co homepage shows no open residency, intake date or deadline, and does not mention Web3 or a Singapore intake, so 'rolling' is unconfirmed. The earlier notes (London Fall cohort closed Sep 22; Singapore intake Oct 5) were not re-verified.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "founders-inc",
@@ -267,11 +267,11 @@
       "regions": ["global", "remote"],
       "typical_check_or_prize": "Grants for Cosmos/IBC ecosystem development",
       "cadence": "periodic rounds / RFPs",
-      "status": "open",
+      "status": "unknown",
       "url": "https://interchain.io/ecosystem",
-      "notes": "The legacy grants program was archived. In late August 2026, the ICF announced a targeted discretionary grant program specifically to support Cosmos EVM chains affected by the staking precompile security exploit (GHSA-7g4w-cg88-2cq2). Regular milestone grants continue via apply.interchain.io.",
+      "notes": "Checked 2026-11-30: the interchain.io/ecosystem page shows no open grant program or RFP, deadline or amount, and no discretionary Cosmos EVM program. 'Open' is unconfirmed. The earlier notes (legacy grants archived; late-August discretionary program; milestone grants via apply.interchain.io) were not re-verified.",
       "sea_relevant": false,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "near-foundation-grants",
@@ -491,11 +491,11 @@
       "regions": ["sea", "global", "remote"],
       "typical_check_or_prize": "$20,000 to $300,000 (standard ecosystem) / up to $50,000 (Forge Innovation)",
       "cadence": "rolling",
-      "status": "rolling",
+      "status": "unknown",
       "url": "https://roninchain.com/",
-      "notes": "Ecosystem grant funding consists of a $10M pool ($20k-$300k in $RON) plus specialized Ronin Forge Innovation Grants (up to $50k) for AI agents, SocialFi, and gamified DeFi. The Axie Classic Bounty Board program concluded on September 10, 2026.",
+      "notes": "Checked 2026-11-30: the roninchain.com homepage shows no ecosystem grant or Forge Innovation Grant and no deadline, so 'rolling' is unconfirmed. The earlier figures ($10M pool; $20k-$300k in $RON; Forge grants up to $50k) were not re-verified. The Ronin docs site was not checked.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "kyros-ventures",
@@ -523,11 +523,11 @@
       "regions": ["india", "sea", "global"],
       "typical_check_or_prize": "Investment for equity/tokens",
       "cadence": "rolling",
-      "status": "rolling",
+      "status": "unknown",
       "url": "https://www.hashedem.com/",
-      "notes": "The flagship event, India Blockchain Week, is Nov 1-2 in Mumbai. Demo Day applications are expected to open in October. Direct investment applications are rolling.",
+      "notes": "Checked 2026-11-30: the official homepage names programs and India Blockchain Week but shows no open application, deadline or check size, so 'rolling' is unconfirmed. The earlier notes (IBW Nov 1-2; Demo Day applications expected in October) were not re-verified.",
       "sea_relevant": true,
-      "last_verified": "2026-08-31"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "tribe-accelerator",
@@ -555,11 +555,11 @@
       "regions": ["sea", "global"],
       "typical_check_or_prize": "Bounties, hackathon support, and builder programs",
       "cadence": "continuous / event-driven",
-      "status": "open",
+      "status": "unknown",
       "url": "https://sqrdao.com/",
-      "notes": "The global BUIDL CTC 2026 Fall hackathon concluded in early September 2026. Other programs like the EMpower Founders Residency and Web3 Matching days are hosted periodically.",
+      "notes": "Checked 2026-11-30: sqrdao.com lists sqrBUIDL, Web3 Builders' Summit and an events calendar on Luma, but no open bounty, hackathon or residency with dates, so 'open' is unconfirmed. The BUIDL CTC 2026 Fall and EMpower references were not re-verified.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "superteam-vietnam",
@@ -571,11 +571,11 @@
       "regions": ["sea", "global"],
       "typical_check_or_prize": "Bounties and grants for Solana builders",
       "cadence": "continuous",
-      "status": "open",
+      "status": "unknown",
       "url": "https://superteam.fun/",
-      "notes": "Bounties and fast Instagrants are rolling on Superteam Earn. Hosted Super Vietnam Blockchain & AI Week in Da Nang in July 2026.",
+      "notes": "Checked 2026-11-30: superteam.fun shows Instagrants only as a menu item and lists no Vietnam-specific open bounty. No Super Vietnam event appeared on the page, so 'open' is unconfirmed. The earlier Da Nang event claim was not re-verified.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "corelia-academy",
@@ -605,9 +605,9 @@
       "cadence": "cohort-based",
       "status": "cohort-based",
       "url": "https://unihackfest.vn/",
-      "notes": "The National Grand Finale is scheduled for October 10, 2026, with top student teams from campus-level qualifiers across Vietnam competing for a 100M VND cash prize pool. unihackfest.vn returns 403 to plain fetchers (bot-protected, 200 in a browser), so do not mark it dead on a failed automated fetch.",
+      "notes": "The National Grand Finale is scheduled for October 10, 2026, with top student teams from campus-level qualifiers across Vietnam competing for a 100M VND cash prize pool. Checked 2026-11-30: the live page still shows a Register now call to action and lists Demo Day on Sep 26 as its final event, which has passed and does not match Oct 10. The Oct 10 date is unconfirmed. unihackfest.vn returns 403 to plain fetchers (bot-protected, 200 in a browser), so do not mark it dead on a failed automated fetch.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-11-30"
     },
     {
       "id": "team1-vietnam-unihack",
