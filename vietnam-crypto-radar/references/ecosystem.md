@@ -51,6 +51,7 @@ skill's JSON roster — this file is the narrative context and cross-links to it
 | **DAVAS (Da Nang Venture & Angel Summit)** | Umbrella venture/angel forum that W3BS plugs into; Da Nang's positioning as a SE Asia Web3 hub. | Reported | Da Nang |
 | **VietBUIDL Hackathon** | Vietnam-based global blockchain hackathon (~$4M prize pool, 2025 edition). Verify recurrence. | Reported | [hackathon.ssid.com.vn](https://hackathon.ssid.com.vn/) |
 | **Vietnam Aptos Hackathon** | VN-focused Aptos hackathon hosted on DoraHacks. | Reported | [DoraHacks](https://dorahacks.io/hackathon/vietnamaptoshackathon) |
+| **Team1 Vietnam UniHack** | Avalanche Team1 Vietnam's 30-day student hackathon on Avalanche (2-30 Nov 2026, Ho Chi Minh City, mostly online; $3,500 pool). Not UniHackfest. | Ended (1 Dec 2026: Final Demo Day held 30 Nov 2026, Luma page marked Past Event; no next edition announced) | [team1vn.xyz](https://team1vn.xyz/) |
 
 ---
 
@@ -91,8 +92,9 @@ These came up in research but are dead or off-topic. Do not add them back to the
 
 ## Cross-reference
 
-- Apply-able opportunities from this map (Corelia Academy, UniHackfest, Team1 Vietnam UniHack, Superteam Vietnam,
+- Opportunities from this map (Corelia Academy, UniHackfest, Team1 Vietnam UniHack, Superteam Vietnam,
   RMIT Hack-A-Venture, HUST BK Fintech Hackday, Vietnam Aptos Hackathon, VietBUIDL,
   plus Ronin/Kyros grants) are catalogued in the **`web3-opportunities`** skill and queryable
-  via `query_opportunities.py --sea`.
+  via `query_opportunities.py --sea`. Not all are open: the roster carries each one's status
+  (UniHackfest and Team1 Vietnam UniHack are `closed` as of 1 Dec 2026).
 - For the legal/tax/licensing picture these players operate under, see `baseline.md`.
