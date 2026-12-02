@@ -35,6 +35,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `crypto-radar-aml-article-33a` — the radar baseline now lists Article 33a's 15
+  crypto AML suspicious-transaction indicators in the law's order, from the National
+  Assembly Office's consolidated AML law (159/2026/VBHN-LQ-VPQH, Tier 1), which ties
+  them to khoản 9 Điều 2 of Law 23/2026/QH16. User approved completion.
 - `team1-unihack-closed-and-v2-08` — Team1 Vietnam UniHack (2-30 Nov 2026) now
   `closed` with team1vn.xyz as source and an `Ended` row in the ecosystem map;
   eval `v2-08` moved from Sui Foundation to Filecoin, the one `open` grant (#86).
