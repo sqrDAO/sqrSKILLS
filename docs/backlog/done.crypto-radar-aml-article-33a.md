@@ -16,13 +16,13 @@ cite it as the Tier-1 anchor, and retire the "not read" caveats.
 - `docs/backlog/PRIORITY.md` (edited) — track this spec
 
 ## Acceptance
-- [ ] Article 33a's 15 indicators appear in the law's 1–15 order, with no grouping
+- [x] Article 33a's 15 indicators appear in the law's 1–15 order, with no grouping
       presented as the law's own
-- [ ] The Law 23 row cites khoản 9 Điều 2 and the consolidated text as Tier 1, and
+- [x] The Law 23 row cites khoản 9 Điều 2 and the consolidated text as Tier 1, and
       no longer says the Tier-1 text has not been read
-- [ ] The consolidated PDF is listed under Verified source anchors with its date
-- [ ] NOT: bumping `LAST VERIFIED` — this is a targeted correction, not a sweep
-- [ ] NOT: describing the consolidated text as the gazetted law
+- [x] The consolidated PDF is listed under Verified source anchors with its date
+- [x] NOT: bumping `LAST VERIFIED` — this is a targeted correction, not a sweep
+- [x] NOT: describing the consolidated text as the gazetted law
 
 ## Verify
 - `python3 scripts/validate_skills.py` → ok
