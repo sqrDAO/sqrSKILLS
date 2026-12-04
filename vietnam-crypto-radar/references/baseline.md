@@ -3,6 +3,12 @@
 > **LAST VERIFIED: 30 November 2026** — the date of the last full sweep, and the one
 > the radar diffs against. Everything it reports as "new" is new relative to this date.
 > After confirming real changes in a run, rewrite this file and bump the date.
+> **Targeted update, 4 December 2026 (not a sweep):** added the revised **Penal Code**
+> (Bộ luật Hình sự), passed 20 Nov 2026 and effective 1 Mar 2027, which reportedly creates a
+> crypto-asset offence at **Điều 190**. Passage, size and effective date are Tier 1 (government
+> portal); the offence's wording, its penalties and the code's number rest on Tier-2 reports,
+> because the signed text was not found on an official site. Also added a criminal-enforcement
+> and case-law section. Nothing else was re-checked, so the date above is not bumped.
 > **Targeted correction, 2 December 2026 (not a sweep):** the official text of Article 33a
 > has now been read. The National Assembly Office's consolidated AML law,
 > **Văn bản hợp nhất 159/2026/VBHN-LQ-VPQH** (28 Sep 2026), carries Article 33a in full and
@@ -132,6 +138,7 @@ changes (e.g. a DRAFT circular becomes EFFECTIVE), move it between sections and 
 ## One-paragraph state of play
 
 Vietnam's confirmed regulatory anchor is the **Law on Digital Technology Industry** (DTI Law), effective **1 January 2026**, which creates the first legal framework for digital assets.
+On **20 November 2026** the National Assembly passed a revised **Penal Code**, effective **1 March 2027**, which reportedly adds a crypto-asset offence (Điều 190) for unlawful issuance, unlicensed services, insider trading and market manipulation (REPORTED; see the table and Criminal enforcement).
 On **24 August 2026** the National Assembly passed amendments to the Law on the State Bank, the Law on AML and the Law on Credit Institutions that make crypto-asset service providers AML reporting entities; the law has been in force since **1 December 2026**, and its number, 23/2026/QH16, is confirmed by the National Assembly Office's official consolidated text (see the table).
 The government is operationalizing this via a five-year pilot program for crypto-asset trading, governed by **Resolution 05/2025/NQ-CP** and implemented via **Decision 96/QĐ-BTC**.
 Separately, Da Nang runs a municipal controlled-trial regime under **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), which the city's own signed blockchain scheme names as its legal basis; a later **Nghị quyết 20/2026/NQ-HĐND** covers the same subject (its existence is confirmed by two Tier-2 sources; its effective date and relation to 55/2024 are not) and cannot be what the 2025 approvals were issued under (see the table).
@@ -182,6 +189,7 @@ Crucially, crypto's legal recognition as property does **not** make it a lawful 
 | **Quyết định 21/2026/QĐ-TTg** | Promulgates the Strategic Technology and Strategic Technology Product catalogues; blockchain (chuỗi khối) appears inside Group 1 (digital technology) alongside AI, big data, cloud, edge, and IoT — it is one line item in that group, not a standalone national priority. Replaces Decision 1131/QĐ-TTg. Signed 30 Apr 2026. Policy signal only; creates no crypto-asset obligations. | ENACTED / CONFIRMED | 1 Jul 2026 |
 | **Quyết định số 1624/QĐ-TTg** | Amends Quyết định 1068/QĐ-TTg (22 Aug 2019) approving the Intellectual Property Strategy to 2030. Adds a task to "nghiên cứu, xử lý vấn đề bảo hộ các đối tượng quyền sở hữu trí tuệ mới, phi truyền thống như dữ liệu lớn (big data), tài sản số, công nghệ chuỗi khối (blockchain)" — i.e. digital assets and blockchain named as new, non-traditional IP subject matter to be studied. Signed 21 Aug 2026 by Deputy PM Hồ Quốc Dũng. Policy signal only; creates no direct crypto-asset market obligations. | ENACTED / CONFIRMED | Signed 21 Aug 2026; no separate effective date stated in the anchor |
 | **Decree 284/2026/NĐ-CP** | Administrative violations and penalties for crypto assets and the pilot market. | ENACTED / CONFIRMED | 1 Sep 2026 |
+| **Penal Code 2026 (Bộ luật Hình sự, sửa đổi)** | Replaces the 2015 Penal Code; 3 parts, 25 chapters, 417 articles. Passage on 20 Nov 2026 and the 1 Mar 2027 effective date are Tier 1 (government portal, which says nothing about crypto). Reported, on several Tier-2 outlets and not on any text read: a new **Điều 190**, "Tội vi phạm quy định về tài sản mã hóa và thị trường tài sản mã hóa", covering unlawful offering or issuance of crypto assets, providing crypto-asset services without a licence, insider trading and market manipulation; commercial legal entities fined up to 20 billion VND; for aggravated individual cases, 5–10 billion VND or 3–7 years' imprisonment (one post-passage summary; the same range was reported for the draft). Number **Bộ luật 36/2026/QH16** is SINGLE-SOURCE (LuatVietnam); an unrelated Nghị quyết 36/2026/QH16 (Quảng Ninh city) exists, so never cite the number without "Bộ luật". Implementing Resolution 54/2026/QH16 (REPORTED) took effect 3 Dec 2026. | ENACTED / CONFIRMED (Tier 1); Điều 190 content REPORTED | 1 Mar 2027 |
 | **Circular 165/2026/TT-BTC** | Reporting and information disclosure on the pilot crypto-asset market under Resolution 05/2025/NQ-CP. Applies to service providers, issuers, investors and related parties; reports go to the SSC. Reported duties include notice at least 7 days before adding an asset to trading (khoản 2 Điều 7 per LuatVietnam), a daily trading report by 15:00 for the prior day, weekly custody reports, a monthly market report by the 10th, and IT incidents reported within 24 hours. These details come from Tier-2 summaries, not the circular's text. It binds licensed providers, and none is licensed yet. | ENACTED / CONFIRMED (two independent Tier-2; Tier-1 text not found) | Issued 31 Oct 2026; effective 18 Dec 2026 |
 | **Quy định số 212-QĐ/TW (Politburo)** | Party disciplinary rules; replaces Quy định 69-QĐ/TW (2022) and 264-QĐ/TW (2025). **Điều 42 khoản 3 điểm g** names, for the first time, the illicit purchase, collection or exchange of credit-card data, bank accounts, `tài sản mã hóa` and `tài sản số`, penalty **khai trừ** (expulsion). Party discipline, **not** state law: it binds party members only, creates no offence for anyone else, and changes nothing about what is lawful for a citizen or a company. | EFFECTIVE / CONFIRMED (POLITICAL) | Issued 17 Aug 2026; effective on signing |
 | **Law 23/2026/QH16** | Amends the Law on the State Bank, Law on AML, and Law on Credit Institutions. Adds crypto-asset service providers to the AML reporting entities, a new Article 33a listing 15 suspicious-transaction indicators for crypto assets, and Ministry of Finance inspection of AML in the crypto-asset sector. Passage (24 Aug 2026, 473/476 votes) is Tier 1. Number, date and Article 33a are Tier 1 since 2 Dec 2026: the National Assembly Office's consolidated AML law (Văn bản hợp nhất 159/2026/VBHN-LQ-VPQH, 28 Sep 2026) names "Luật số 23/2026/QH16 ngày 24 tháng 8 năm 2026" as the amending law, effective 1 Dec 2026, and footnotes Article 33a as added by **khoản 9 Điều 2** of it (Article 2 amends the AML law; the clause is not in Article 1). The same text adds "Dịch vụ tài sản mã hóa" to the reporting entities (Điều 4 khoản 1 điểm n) and gives the Ministry of Finance AML responsibility for the crypto-asset sector (Điều 51). Two named law firms (Baker McKenzie; KPMG Vietnam) and the Office of the President's promulgation announcement corroborate number and date. A consolidated text is an official compilation, not the law as gazetted. An unrelated Nghị quyết 23/2026/QH16 also exists, so do not cite the number without the word "Law". | EFFECTIVE / CONFIRMED (Tier 1, consolidated text) | In force since 1 Dec 2026 |
@@ -383,6 +391,41 @@ regime, or the municipal trial decisions.
 - **Implementing circulars are UNVERIFIED.** The same refresh added **Circular 89/2026/TT-BTC**, **Circular 90/2026/TT-BTC** and **Circular 39/2026/TT-NHNN** as supporting guidance without citing any source, and none was confirmed on 1 September 2026. Treat all three numbers as unconfirmed until found on a primary site.
 - **Duration:** effective from 1 September 2026 until Resolution 05/2025/NQ-CP expires. Do not describe these administrative fines as currently effective for conduct before that date without checking transition rules and counsel.
 
+### Criminal enforcement and case law — REPORTED (Tier 2 press, no judgment text read)
+
+Until Điều 190 takes effect on 1 Mar 2027, crypto conduct is prosecuted under general
+offences: fraud (lừa đảo chiếm đoạt tài sản), using computer networks to appropriate
+property, money laundering, abuse of office, robbery. Treat every case below as REPORTED:
+none of the judgments was read, and first-instance verdicts can be appealed.
+
+- **No official precedent (án lệ) on crypto.** None found in the Supreme People's Court's
+  published precedents; academics have called for one on proving and valuing appropriated
+  crypto. Status: NOT FOUND, which is not proof of absence.
+- **Lower courts disagree on what crypto is.** A Bến Tre provincial court (Bản án
+  22/2017/HC-ST) held that no legal instrument treats virtual currency as goods or services.
+  A Ho Chi Minh City court (16 May 2023, bitcoin robbery on the Long Thành expressway)
+  restated that bitcoin is not lawful money or a means of payment, yet convicted for robbing
+  it, which commentators read as treating it as property of value. Both REPORTED.
+- **Police officers who appropriated a suspect's crypto** (Hà Nội; ~10–12 billion VND
+  moved to personal wallets during a phone search): first instance Jan 2026; on 4 May 2026
+  the Supreme People's Court appellate bench in Hà Nội cut Nguyễn Huy Lợi from 9 to 7 years.
+  An accomplice fled and is wanted. REPORTED (Tạp chí Tòa án; PLO).
+- **Nguyễn Hữu Đạt and 34 others** (fake investment platform run via Telegram, reported as
+  a crypto exchange; ~98 billion VND from 376 victims, 2021–2022): HCMC court, first
+  instance, 23 Apr 2026; sentences 10–24 years, Đạt 24 years (19 for appropriation by
+  computer network, 5 for money laundering). REPORTED.
+- **AntEx token project:** Hà Nội prosecutors indicted Nguyễn Hòa Bình ("Shark Bình") and 12
+  others on 2 Dec 2026 for fraud, tax evasion and accounting violations; ~101.7 billion VND
+  alleged (some outlets say 117 billion). One defendant is to be tried in absentia. No trial
+  date. REPORTED.
+- **Mr Pips (Phó Đức Nam)** — Hà Nội, 16 Nov 2026, life sentence; forex and securities, **not
+  crypto**. Listed only because Nguyễn Hòa Bình received 10 years there for money laundering.
+- **HiAnime piracy network** — Hà Nội, reported 4 Dec 2026: leader sentenced to 10 years, 8 of
+  them for laundering 12.85 million USDT of advertising revenue. Shows stablecoin proceeds
+  being prosecuted as money laundering. REPORTED (international press).
+- **Civil disputes:** no published civil judgment over crypto debts or contracts (USDT,
+  bitcoin) found for 2025–2026. NOT FOUND.
+
 ---
 
 ## STANDING / BACKGROUND (unchanged but load-bearing)
@@ -432,6 +475,10 @@ regime, or the municipal trial decisions.
 - Have any pilot **licenses actually been GRANTED** (vs shortlisted)?
 - Which exchange will be the first to go live in Q3 2026?
 - Has the **0.1% PIT withholding** mechanism actually commenced on any platform?
+- **Penal Code 2026, Điều 190:** find the signed text (number, final penalty brackets, whether
+  it reaches investors trading on unlicensed platforms or only issuers and providers, and
+  whether the code adds digital assets to confiscation under the successor to Điều 47).
+  Until then the content is REPORTED only.
 - Any new implementing decree on **custody / accounting** for crypto assets? (AML is now covered by Law 23/2026/QH16).
 - What is the status of the MOF's **draft Circular on reporting and information disclosure**, and when will it be issued?
   Issued as Circular 165/2026/TT-BTC (31 Oct 2026, effective 18 Dec 2026). Open: the Tier-1 text, and its signer.
@@ -588,6 +635,15 @@ confirmed on 3 August 2026 and are due for a re-check.
 - **National Assembly Office — consolidated Law on AML, Văn bản hợp nhất 159/2026/VBHN-LQ-VPQH (Tier 1):** `https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf` — 28 Sep 2026; digitally signed by the Government Office 8 Oct 2026. Names Law 23/2026/QH16 (24 Aug 2026, effective 1 Dec 2026) as the amending law; full text of Article 33a with footnote 13 tying it to khoản 9 Điều 2; Điều 4 khoản 1 điểm n (crypto-asset services as reporting entities); Điều 51 (Ministry of Finance). (Confirmed 2 Dec 2026)
 - **Baker McKenzie — Law No. 23/2026/QH16, banking, AML and crypto updates (Tier 2, named law firm):** `https://www.bakermckenzie.com/en/insight/publications/2026/10/vietnam-updates-to-banking-aml-and-crypto-regulations` — 19 Oct 2026; names the law, the 24 Aug 2026 passage and the 1 Dec 2026 effect. (Confirmed 30 Nov 2026)
 - **Thị trường Tài chính Tiền tệ — Office of the President announces the order promulgating Law 23/2026/QH16 (Tier 2):** `https://thitruongtaichinhtiente.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung-85453.html` — 10 Sep 2026; President's order signed 26 Aug 2026, passage 24 Aug 2026, effective 1 Dec 2026. (Confirmed 1 Dec 2026)
+- **Government portal (Xây dựng chính sách, Chinhphu.vn) — Penal Code (amended) passed 20 Nov 2026 (Tier 1):** `https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-bo-luat-hinh-su-sua-doi-119261120180805487.htm` — confirms passage on 20 Nov 2026, 3 parts, 25 chapters, 417 articles, effective 1 Mar 2027. Says nothing about crypto or Điều 190 and gives no number. (Confirmed 4 Dec 2026)
+- **Tin Nhanh Chứng Khoán — Penal Code adds a crypto-asset offence (Tier 2):** `https://www.tinnhanhchungkhoan.vn/bo-luat-hinh-su-sua-doi-bo-sung-toi-danh-ve-tai-san-ma-hoa-post401812.html` — Điều 190's conduct (issuance, unlicensed services, insider trading, manipulation). (Read in search summary 4 Dec 2026)
+- **Tuổi Trẻ — Penal Code passed, crypto offence added (Tier 2, independent):** `https://tuoitre.vn/tang-an-phat-tu-voi-toi-lam-nhuc-nguoi-khac-bo-sung-toi-danh-ve-tai-san-ma-hoa-100261123100458652.htm` (Read in search summary 4 Dec 2026)
+- **LuatVietnam — "Đã có Bộ luật Hình sự sửa đổi 2026" (Tier 2, legal publisher):** `https://luatvietnam.vn/tin-van-ban-moi/da-co-bo-luat-hinh-su-sua-doi-2026-186-116544-article.html` — the only source for the number 36/2026/QH16; companion piece on implementing Resolution 54/2026/QH16: `https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-quyet-54-2026-qh16-ve-viec-thi-hanh-bo-luat-hinh-su-2026-186-116673-article.html`. Both answer 403 to non-browser clients. (Read in search summary 4 Dec 2026)
+- **Tạp chí Tòa án — appeal in the police crypto-appropriation case (Tier 2, court journal):** `https://tapchitoaan.vn/index.php/toa-phuc-tham-tandtc-tai-ha-noi-xet-xu-phuc-tham-vu-cuu-can-bo-an-ninh-mang-chiem-doat-tien-ma-hoa15477.html` (Read in search summary 4 Dec 2026)
+- **SGGP — Nguyễn Hữu Đạt sentenced to 24 years (Tier 2):** `https://www.sggp.org.vn/lua-dao-98-ty-dong-qua-telegram-chu-muu-nguyen-huu-dat-linh-24-nam-tu-post849452.html` (Read in search summary 4 Dec 2026)
+- **Bảo vệ pháp luật — AntEx indictment (Tier 2, procuracy newspaper):** `https://baovephapluat.vn/cong-to-kiem-sat-tu-phap/truy-to/vksnd-tp-ha-noi-truy-to-shark-binh-ve-3-toi-danh-trong-vu-an-tien-so-antex-211309.html` (Read in search summary 4 Dec 2026)
+- **CNBC — HiAnime leader sentenced, USDT laundering (Tier 2, international):** `https://www.cnbc.com/amp/2026/12/04/hianime-piracy-vietnam-sentence.html` (Read in search summary 4 Dec 2026)
+- **Tuổi Trẻ — call for a crypto precedent (Tier 2):** `https://tuoitre.vn/plo/can-an-le-ve-toi-pham-lien-quan-den-tien-ao-109761393.htm` (Read in search summary 4 Dec 2026)
 - **KPMG Vietnam — Law 23/2026/QH16 and AML duties for crypto-asset service providers (Tier 2, named firm, independent):** `https://kpmg.com/vn/vi/insights/2026/10/new-regulations-on-law-on-anti-money-laundering.html` — 9 Oct 2026; number and 1 Dec 2026 effect. (Confirmed 30 Nov 2026)
 - **Thị trường Tài chính Tiền tệ — TCEX completes its capital increase to 10,000 billion VND (Tier 2):** `https://thitruongtaichinhtiente.vn/hoan-tat-tang-von-len-10-000-ty-dong-tcex-dat-nguong-von-cap-phep-san-tai-san-ma-hoa-86947.html` — 11 Nov 2026; no licence issued. (Confirmed 30 Nov 2026)
 - **Báo Pháp luật Việt Nam (Doanh nhân) — same TCEX announcement (Tier 2, independent corroboration):** `https://doanhnhan.baophapluat.vn/tcex-hoan-tat-tang-von-len-10-000-ty-dong-dat-nguong-von-cap-phep-san-tai-san-ma-hoa.md` — 11 Nov 2026; Công văn 5547/BTC-UBCK and the October level-4 approval. (Confirmed 30 Nov 2026)

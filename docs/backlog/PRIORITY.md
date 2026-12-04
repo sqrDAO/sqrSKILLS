@@ -35,6 +35,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `crypto-radar-penal-code-and-cases` — the radar baseline now carries the 2026 Penal
+  Code (passed 20 Nov 2026, effective 1 Mar 2027, Tier 1) with its reported crypto
+  offence at Điều 190 labelled REPORTED, and a criminal-enforcement and case-law section.
+  User approved completion.
 - `crypto-radar-aml-article-33a` — the radar baseline now lists Article 33a's 15
   crypto AML suspicious-transaction indicators in the law's order, from the National
   Assembly Office's consolidated AML law (159/2026/VBHN-LQ-VPQH, Tier 1), which ties
