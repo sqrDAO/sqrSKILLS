@@ -15,14 +15,14 @@ at its true confidence, and add a short criminal-enforcement and case-law sectio
 - `docs/backlog/PRIORITY.md` (edited) — track this spec
 
 ## Acceptance
-- [ ] Passage (20 Nov 2026), size and 1 Mar 2027 effect carry a Tier-1 anchor
-- [ ] Điều 190's content, penalties and the number 36/2026/QH16 are labelled
+- [x] Passage (20 Nov 2026), size and 1 Mar 2027 effect carry a Tier-1 anchor
+- [x] Điều 190's content, penalties and the number 36/2026/QH16 are labelled
       REPORTED / SINGLE-SOURCE, and the number is never cited without "Bộ luật"
-- [ ] Every case is labelled REPORTED; the absence of an official án lệ is NOT FOUND,
+- [x] Every case is labelled REPORTED; the absence of an official án lệ is NOT FOUND,
       not asserted as fact
-- [ ] Mr Pips is marked as not a crypto case
-- [ ] NOT: bumping `LAST VERIFIED` — targeted update, not a sweep
-- [ ] NOT: stating Điều 190 reaches investors on unlicensed platforms
+- [x] Mr Pips is marked as not a crypto case
+- [x] NOT: bumping `LAST VERIFIED` — targeted update, not a sweep
+- [x] NOT: stating Điều 190 reaches investors on unlicensed platforms
 
 ## Verify
 - `python3 scripts/validate_skills.py` → ok
