@@ -1,6 +1,6 @@
 ---
 name: vietnam-legal-advisor
-version: 0.2.0
+version: 0.2.1
 description: "Draft, review, explain, and structure DOMESTIC Vietnamese legal documents and the local-law approach around them: company formation and changes (LLC charter, business registration, capital transfer, rep office, power of attorney), labor and HR (labor contract, probation, termination, severance, social insurance), commercial contracts (service/consulting HDDV, cooperation agreements, MOUs), contract execution and close-out (bien ban nghiem thu, phu luc adjusting value or scope, cong van de nghi thanh toan, milestone evidence), the form (the thuc) of anything a director signs and seals, tax (PIT withholding, contractor-vs-employee risk, VAT, e-invoice), and the Da Nang tax-exemption confirmation for innovative startups, semiconductor and AI firms (Nghi quyet 24/2026/NQ-HDND, So KH&CN). Use WHENEVER the user has a Vietnamese-law document or question, even if they do not say \"legal\": draft a service contract, review a hop dong, terminate an employee, close out a milestone, adjust a contract value by phu luc, request a tranche payment, no room for the seal, does my Da Nang startup or AI company qualify for the tax exemption. Counterpart to web3-legal-agreements, which owns crypto."
 allowed-tools:
   - Read
@@ -65,6 +65,11 @@ when available for Vietnam's crypto regulatory developments. Split mixed request
 by issue; do not pass the same domestic drafting question back and forth between
 skills. Both companions are optional. If unavailable, continue the domestic work
 and identify specialist crypto issues for counsel.
+
+When a domestic document involves a party that issues crypto assets or provides
+crypto-asset services, read section 7 of `references/legal-updates-2025-2026.md`
+first: from 1 Mar 2027 unlicensed crypto services may be a crime under the revised
+Penal Code (Dieu 190, content REPORTED only), not just an administrative fine.
 
 ## Step 0: The 2025-2026 rewrite you must account for first
 
@@ -265,7 +270,8 @@ State the handoff at the end of the output, matched to the specific document.
 Load the file that matches the domain; do not load all of them.
 
 - `references/legal-updates-2025-2026.md` - the changed-law cheat sheet and the
-  current "Can cu" citation list. Read this first on almost every task.
+  current "Can cu" citation list. Read this first on almost every task. Section 7
+  covers the 2026 Penal Code's reported crypto offence (Dieu 190).
 - `references/corporate-entity.md` - company formation, charter, business-
   registration changes, capital transfer, seal, POA, rep office, chief-accountant
   appointment, dissolution, beneficial owner.
