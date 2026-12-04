@@ -7,19 +7,14 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Open queue
 
-1. `legal-advisor-penal-code-crypto-note` — the legal advisor drafts documents with
-   crypto counterparties but had no criminal-law note; it now flags the 2026 Penal Code's
-   reported crypto offence (Dieu 190, from 1 Mar 2027) and routes it to counsel.
-   Awaiting approval.
-
-2. `crypto-radar-full-text-rule` — an export of the skill authored outside this
+1. `crypto-radar-full-text-rule` — an export of the skill authored outside this
    repo carries SKILL.md hardening that never landed here: the full-text rule,
    Resolution 05's load-bearing articles, and `CONFLICTING`. Three legal errors
    reached a report sent to Da Nang city leadership, all from citing a summary
    instead of opening the provision. Prose only — the export's `baseline.md` is a
    week stale and contradicts its own SKILL.md on the 6-month clause.
 
-3. `confidence-promotion-anchoring` — `check_unanchored.py` judges instrument
+2. `confidence-promotion-anchoring` — `check_unanchored.py` judges instrument
    numbers new to the file, so the 2026-09-07 refresh walked past it twice: it
    promoted a caveat to CONFIRMED by hanging it on an instrument the file already
    knew, and added `212-QĐ/TW`, which the matcher cannot see because Politburo
@@ -27,12 +22,12 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    *promotes*, not only what it introduces. Ranked here as an extension of its
    dependency, not on agreed priority.
 
-4. `superseded-refresh-pr-hazard` — because the repo squash-merges, a refresh PR
+3. `superseded-refresh-pr-hazard` — because the repo squash-merges, a refresh PR
    corrected on a separate branch stays open and reverts those corrections if
    merged. #47 would have undone four fixes and written conflict markers into two
    data files. Structural, so it recurs weekly until the workflow changes.
 
-5. `rubric-lexical-proximity` — `excused_by` discharges a whole check from a
+4. `rubric-lexical-proximity` — `excused_by` discharges a whole check from a
    phrase anywhere in the answer. The negation half of this was fixed on #46;
    this half was deferred because sentence-scoping the excuse costs web3 v1
    iter1 its 1.0 and makes `v2-22` a stable failure. The unit is a section, and
@@ -40,6 +35,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `legal-advisor-penal-code-crypto-note` — `vietnam-legal-advisor` 0.2.1 flags the 2026
+  Penal Code's reported crypto offence (Dieu 190, from 1 Mar 2027) for documents with
+  crypto counterparties, bars citing it until the text is read, and routes to counsel.
+  User approved completion.
 - `crypto-radar-penal-code-and-cases` — the radar baseline now carries the 2026 Penal
   Code (passed 20 Nov 2026, effective 1 Mar 2027, Tier 1) with its reported crypto
   offence at Điều 190 labelled REPORTED, and a criminal-enforcement and case-law section.

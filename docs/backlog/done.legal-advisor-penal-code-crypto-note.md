@@ -14,12 +14,12 @@ Add a short, confidence-labelled note and route the issue to counsel.
 - `docs/backlog/PRIORITY.md` (edited) — track this spec
 
 ## Acceptance
-- [ ] Passage and 1 Mar 2027 effect are stated as Tier 1; Dieu 190's content,
+- [x] Passage and 1 Mar 2027 effect are stated as Tier 1; Dieu 190's content,
       penalties and number are labelled REPORTED
-- [ ] The note forbids citing Dieu 190 in a "Can cu" chain until the text is read
-- [ ] The note routes crypto-counterparty licence questions to a licensed lawyer
-- [ ] NOT: claiming Dieu 190 reaches investors trading on unlicensed platforms
-- [ ] NOT: em-dashes in the added text (the skill's output convention)
+- [x] The note forbids citing Dieu 190 in a "Can cu" chain until the text is read
+- [x] The note routes crypto-counterparty licence questions to a licensed lawyer
+- [x] NOT: claiming Dieu 190 reaches investors trading on unlicensed platforms
+- [x] NOT: em-dashes in the added text (the skill's output convention)
 
 ## Verify
 - `python3 scripts/validate_skills.py` → ok
