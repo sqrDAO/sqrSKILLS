@@ -16,6 +16,7 @@ in headers.
 4. Personal income tax reform (2026)
 5. The current "Can cu" citation list
 6. Quick staleness checklist
+7. Criminal law: the 2026 Penal Code and crypto (Dieu 190)
 
 ---
 
@@ -134,3 +135,36 @@ Run any inherited template against these. Each hit means the template predates t
 - [ ] Letterhead does not match the current company
       registration.
 - [ ] Decree 01/2021/ND-CP cited for registration instead of 168/2025/ND-CP.
+
+## 7. Criminal law: the 2026 Penal Code and crypto (Dieu 190)
+
+> Checked 4 Dec 2026. Passage and effective date: Tier 1 (government portal,
+> xaydungchinhsach.chinhphu.vn). Everything about Dieu 190: REPORTED (Tier-2 press);
+> the signed text had not been published on an official site. Re-check before use.
+
+- **What is confirmed.** The National Assembly passed a revised Penal Code (Bo luat
+  Hinh su, sua doi) on 20 Nov 2026: 3 parts, 25 chapters, 417 articles, in force
+  **1 Mar 2027**. It replaces the 2015 Penal Code. Conduct before 1 Mar 2027 is judged
+  under the old code and its transition rules, not this one.
+- **What is only reported.** A new **Dieu 190**, "Toi vi pham quy dinh ve tai san ma hoa
+  va thi truong tai san ma hoa", reportedly criminalizes unlawful offering or issuance
+  of crypto assets, providing crypto-asset services without a licence, insider trading
+  and market manipulation. Reported penalties: fines up to 20 billion VND for commercial
+  legal entities; for aggravated individual cases 5-10 billion VND or 3-7 years. The
+  number **Bo luat 36/2026/QH16** rests on one legal publisher; an unrelated Nghi quyet
+  36/2026/QH16 exists, so never cite the number without "Bo luat".
+- **Do not put it in a "Can cu" chain** until the signed text has been read, and never
+  quote Dieu 190's wording, brackets or khoan numbers from press summaries.
+- **Why it matters for domestic documents.** Today an unlicensed crypto service is an
+  administrative violation (Decree 284/2026/ND-CP, fines up to 200 million VND for an
+  organization). From 1 Mar 2027 the same conduct may be a crime, for the company and
+  for the individuals acting for it. When a service, cooperation or employment document
+  involves a counterparty that issues crypto assets or provides crypto-asset services
+  (exchange, custody, brokerage, token offering, market making), flag in the review
+  that the counterparty's licence status now carries criminal, not only administrative,
+  exposure, and route the question to a licensed Vietnamese lawyer. Do not state that
+  Dieu 190 reaches ordinary investors trading on unlicensed platforms; that is not
+  established.
+- **Where the detail lives.** `vietnam-crypto-radar` tracks the crypto regime, the
+  Dieu 190 open question and recent prosecutions; `web3-legal-agreements` owns token
+  and offshore structuring.

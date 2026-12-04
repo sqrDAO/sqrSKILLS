@@ -35,6 +35,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `legal-advisor-penal-code-crypto-note` — `vietnam-legal-advisor` 0.2.1 flags the 2026
+  Penal Code's reported crypto offence (Dieu 190, from 1 Mar 2027) for documents with
+  crypto counterparties, bars citing it until the text is read, and routes to counsel.
+  User approved completion.
 - `crypto-radar-penal-code-and-cases` — the radar baseline now carries the 2026 Penal
   Code (passed 20 Nov 2026, effective 1 Mar 2027, Tier 1) with its reported crypto
   offence at Điều 190 labelled REPORTED, and a criminal-enforcement and case-law section.
