@@ -25,6 +25,12 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces
+   its public info (what its public web chat / Messenger version tells anyone) on the
+   owner's request, through YouAI's gateway-token endpoints (sqrDAO/YouAI#422). Two
+   scripts, so the write always asks for approval. Staging verification waits for the
+   YouAI catalog entry.
+
 ## Recently shipped
 
 - `crypto-radar-full-text-rule` — `vietnam-crypto-radar` carries the full-text rule,

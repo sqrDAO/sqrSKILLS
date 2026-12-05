@@ -91,6 +91,10 @@ SKILL_DIR=./telegram-send \
   OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
   python3 telegram-send/scripts/list_groups.py
 
+SKILL_DIR=./public-info \
+  YOUAI_API_URL=<url> YOUAI_TWIN_ID=<id> OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
+  python3 public-info/scripts/get_public_info.py
+
 WIKI_DIR=./wiki SKILL_DIR=./llm-wiki \
   python3 llm-wiki/scripts/search.py "my query"
 ```
@@ -307,6 +311,7 @@ Required sections are **Goal**, **Files**, **Acceptance**, and **Verify**.
 | `telegram-send` | `TELEGRAM_BOT_TOKEN` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN`, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` |
 | `list-telegram-chats` | `TELEGRAM_BOT_TOKEN` for name resolution | `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` |
 | `telegram-group-summary` | `TELEGRAM_BOT_TOKEN` for Bot API fallback | `OPENCLAW_STATE_DIR` |
+| `public-info` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` | None |
 | `llm-wiki` | None | `WIKI_DIR` |
 | `vietnam-visa-check` | None | None |
 | `vietnam-legal-advisor` | Web access or equivalent research tools for current-law verification | None |
