@@ -36,15 +36,15 @@ npx skills add sqrdao/sqrSKILLS@skill-evolution
 - [**list-telegram-chats**](./list-telegram-chats/) — List Telegram groups and private chats that have interacted with the agent's Telegram bot. Reads local session state first.
 - [**nearby-places-search**](./nearby-places-search/) — Real-time place search via Google Places API. Returns results with addresses, ratings, and Maps links. Requires `GOOGLE_PLACES_API_KEY`.
 - [**llm-wiki**](./llm-wiki/) — Personal compounding knowledge base. Ingest sources, query compiled knowledge, and keep pages consistent. Based on [Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
-- [**vietnam-visa-check**](./vietnam-visa-check/) — Vietnam visa and entry requirements for any nationality. Fully offline — policy data is bundled (arrival-policy corrections verified 14 August 2026; policy data refreshed 17 August 2026).
-- [**vietnam-legal-advisor**](./vietnam-legal-advisor/) — Draft, review, and explain domestic Vietnamese corporate, labor, commercial, tax, and contract close-out documents. Includes eight references (one covering Da Nang's startup, semiconductor and AI tax-exemption confirmation under Nghi quyet 24/2026/NQ-HDND) and a document library with blank company fields. Bundled legal statements are unverified and require current primary-source checks; drafts support counsel/accountant review.
-- [**vietnam-crypto-radar**](./vietnam-crypto-radar/) — Up-to-date intelligence briefings on Vietnam's crypto/digital-asset regulation: laws, decrees, tax, the national pilot exchange market, local controlled technology trials, city blockchain schemes, the International Financial Centre at Ho Chi Minh City and Da Nang, and enforcement. Diffs against a dated baseline so you always know what's new (baseline verified 31 August 2026; Da Nang and IFC material updated 4 September 2026).
+- [**vietnam-visa-check**](./vietnam-visa-check/) — Vietnam visa and entry requirements for any nationality. Fully offline — policy data is bundled (refreshed weekly; every answer reports the data's date as `data_as_of`).
+- [**vietnam-legal-advisor**](./vietnam-legal-advisor/) — Draft, review, and explain domestic Vietnamese corporate, labor, commercial, tax, and contract close-out documents. Includes references in `references/` (one covering Da Nang's startup, semiconductor and AI tax-exemption confirmation under Nghi quyet 24/2026/NQ-HDND) and a document library with blank company fields. Bundled legal statements are unverified and require current primary-source checks; drafts support counsel/accountant review.
+- [**vietnam-crypto-radar**](./vietnam-crypto-radar/) — Up-to-date intelligence briefings on Vietnam's crypto/digital-asset regulation: laws, decrees, tax, the national pilot exchange market, local controlled technology trials, city blockchain schemes, the International Financial Centre at Ho Chi Minh City and Da Nang, and enforcement. Diffs against a dated baseline so you always know what's new (refreshed weekly; the baseline's `LAST VERIFIED` date is in `references/baseline.md`).
 - [**telegram-group-summary**](./telegram-group-summary/) — Summarize raw Telegram JSON/JSONL exports or pending Bot API updates (native OpenClaw transcripts/SQLite are unsupported): topics, decisions, action items, and tone. Requires `TELEGRAM_BOT_TOKEN`.
 - [**luma-calendar**](./luma-calendar/) — Manage Luma events and guests via the Luma API: list events, create events, view registrants, and add guests. Requires `LUMA_API_KEY`.
-- [**web3-opportunities**](./web3-opportunities/) — Curated, filterable catalog of Web3 builder/founder opportunities (accelerators, incubators, grants, hackathons, bounties, retroactive funding, fellowships) split by type, stage/dilution, chain/ecosystem, and geography, with a SEA/Vietnam highlight. Bundled offline roster + optional live enrichment of deadlines and cohort status (targeted founder residency review: 11 September 2026; each entry retains its own verification date).
+- [**web3-opportunities**](./web3-opportunities/) — Curated, filterable catalog of Web3 builder/founder opportunities (accelerators, incubators, grants, hackathons, bounties, retroactive funding, fellowships) split by type, stage/dilution, chain/ecosystem, and geography, with a SEA/Vietnam highlight. Bundled offline roster + optional live enrichment of deadlines and cohort status (refreshed weekly; results report `data_as_of`, and each entry keeps its own `last_verified` date).
 - [**business-model-to-market**](./business-model-to-market/) — Take a venture from a blank page to closed deals: opportunity brainstorms and weighted decision matrices, the nine-block Business Model Canvas, mission, ICP and buyer personas, sales methodologies (BANT, MEDDIC/MEDDPICC, Value Selling, Challenger), the 8-stage sales cycle, cold outreach, objection handling, and Web3 partnership goal matrices. Emits an 11-tab spreadsheet deliverable (needs `openpyxl`). Formerly `gtm-playbook`.
 
-- [**web3-legal-agreements**](./web3-legal-agreements/) — Structure, draft, review, redline, and compare Web3 investment agreements (SAFE, SAFT, token warrants, and side letters), plus escrow, forfeiture, and platform terms. Includes six references, a review checklist, and a ToS scaffold. Drafting support for counsel review; legal and market assertions require primary-source verification; includes a dated US source register and jurisdiction-specific review guidance.
+- [**web3-legal-agreements**](./web3-legal-agreements/) — Structure, draft, review, redline, and compare Web3 investment agreements (SAFE, SAFT, token warrants, and side letters), plus escrow, forfeiture, and platform terms. Includes references in `references/`, a review checklist, and a ToS scaffold. Drafting support for counsel review; legal and market assertions require primary-source verification; includes a dated US source register and jurisdiction-specific review guidance.
 
 - [**skill-evolution**](./skill-evolution/) — Audit, build, and improve agent skills using raw traces, a persistent author wiki, and validation gates. Prompt-only: includes evaluation design and harness fault checks; no toolkit or runner is bundled.
 
@@ -55,7 +55,7 @@ npx skills add sqrdao/sqrSKILLS@skill-evolution
 
 | Skill | Required | Optional |
 |-------|----------|----------|
-| telegram-send | `TELEGRAM_BOT_TOKEN`, `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` | — |
+| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
 | list-telegram-chats | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` (reads local session state when set); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
 | nearby-places-search | `GOOGLE_PLACES_API_KEY` | — |
 | llm-wiki | — | `WIKI_DIR` (defaults to `./wiki/`) |
@@ -189,11 +189,14 @@ Contributions are welcome. To add a skill or fix an existing one:
 3. Create or update `<skill-name>/SKILL.md` and any `<skill-name>/scripts/*.py`
 4. Follow the structure in [AGENTS.md](./AGENTS.md) — portable wording,
    stdlib-only Python, JSON to stdout
-5. Run the same harness used by CI:
+5. Run the checks CI runs ([`.github/workflows/test.yml`](./.github/workflows/test.yml)):
 
    ```bash
    python3 scripts/validate_skills.py
    python3 -m unittest discover -s tests -v
+   python3 scripts/check_unanchored.py --since origin/main
+   python3 evals/scripts/build_visa_cases.py --check
+   python3 evals/scripts/build_web3_cases.py --check
    ```
 
 6. Open a pull request; `main` requires the `Skill Harness` check to pass
@@ -203,4 +206,4 @@ The `todo.*` spec becomes `done.*` only after explicit maintainer approval. See
 
 ## License
 
-MIT
+MIT, see [LICENSE](./LICENSE).
