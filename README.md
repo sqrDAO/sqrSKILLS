@@ -2,7 +2,7 @@
 
 [![Install via skills.sh](https://img.shields.io/badge/skills.sh-install-green)](https://skills.sh/sqrdao/sqrSKILLS)
 
-Open-source [Agent Skills](https://agentskills.io/home) published by [sqrDAO](https://sqrdao.com). Covers Telegram integration, location search, personal knowledge management, Luma events, Vietnam visa checks, Vietnam crypto regulation briefings, Web3 builder opportunities, business-model and go-to-market planning, Web3 investment agreements and deal structuring, domestic Vietnamese legal drafting and review, and skill auditing and evolution.
+Open-source [Agent Skills](https://agentskills.io/home) published by [sqrDAO](https://sqrdao.com). Covers Telegram integration, YouAI public info, location search, personal knowledge management, Luma events, Vietnam visa checks, Vietnam crypto regulation briefings, Web3 builder opportunities, business-model and go-to-market planning, Web3 investment agreements and deal structuring, domestic Vietnamese legal drafting and review, and skill auditing and evolution.
 
 ## Installation
 
@@ -26,6 +26,7 @@ npx skills add sqrdao/sqrSKILLS@web3-opportunities
 npx skills add sqrdao/sqrSKILLS@business-model-to-market
 npx skills add sqrdao/sqrSKILLS@web3-legal-agreements
 npx skills add sqrdao/sqrSKILLS@skill-evolution
+npx skills add sqrdao/sqrSKILLS@public-info
 ```
 
 `npx skills add` installs to all supported agents automatically where the skills installer has an adapter (Claude Code, Codex, Gemini CLI, OpenClaw, Hermes, Nanobot, and others).
@@ -34,6 +35,7 @@ npx skills add sqrdao/sqrSKILLS@skill-evolution
 
 - [**telegram-send**](./telegram-send/) — Send messages to Telegram groups and channels the agent's Telegram bot can access. Requires `TELEGRAM_BOT_TOKEN`.
 - [**list-telegram-chats**](./list-telegram-chats/) — List Telegram groups and private chats that have interacted with the agent's Telegram bot. Reads local session state first.
+- [**public-info**](./public-info/) — Show or replace a [YouAI](https://tryyouai.me) agent's public info, the text its public web chat and Messenger version tells anyone. The agent reads the stored text, shows the owner the full new text, and every write asks for approval. YouAI runtime only.
 - [**nearby-places-search**](./nearby-places-search/) — Real-time place search via Google Places API. Returns results with addresses, ratings, and Maps links. Requires `GOOGLE_PLACES_API_KEY`.
 - [**llm-wiki**](./llm-wiki/) — Personal compounding knowledge base. Ingest sources, query compiled knowledge, and keep pages consistent. Based on [Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 - [**vietnam-visa-check**](./vietnam-visa-check/) — Vietnam visa and entry requirements for any nationality. Fully offline — policy data is bundled (refreshed weekly; every answer reports the data's date as `data_as_of`).
@@ -57,6 +59,7 @@ npx skills add sqrdao/sqrSKILLS@skill-evolution
 |-------|----------|----------|
 | telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
 | list-telegram-chats | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` (reads local session state when set); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
+| public-info | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (all set by the YouAI runtime) | — |
 | nearby-places-search | `GOOGLE_PLACES_API_KEY` | — |
 | llm-wiki | — | `WIKI_DIR` (defaults to `./wiki/`) |
 | vietnam-visa-check | — | — |
