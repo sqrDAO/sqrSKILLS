@@ -53,18 +53,32 @@ def _endpoint() -> tuple:
     if missing:
         raise PublicInfoError(f"{', '.join(missing)} not set; public info is a YouAI feature "
                               "and needs the YouAI backend")
-    if urllib.parse.urlsplit(api_url).scheme not in ("http", "https"):
-        raise PublicInfoError("YOUAI_API_URL must be an http(s) URL")
+    try:
+        parts = urllib.parse.urlsplit(api_url)
+        plain = (parts.scheme in ("http", "https") and bool(parts.hostname) and parts.port != 0
+                 and "@" not in parts.netloc and "?" not in api_url and "#" not in api_url
+                 and re.fullmatch(r"[\x21-\x7e]+", api_url) is not None)
+    except ValueError:
+        plain = False
+    if not plain:
+        raise PublicInfoError("YOUAI_API_URL must be a plain http(s) base URL: a host and an optional "
+                              "path, with no credentials, query or fragment")
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", twin_id):
+        raise PublicInfoError("YOUAI_TWIN_ID is malformed")
     if not re.fullmatch(r"[\x21-\x7e]+", token):
         # Checked here so no library error can ever quote a malformed header value.
         raise PublicInfoError("OPENCLAW_GATEWAY_TOKEN is malformed")
-    return f"{api_url}/api/twins/{urllib.parse.quote(twin_id, safe='')}/public-info", token
+    return f"{api_url}/api/twins/{twin_id}/public-info", token
 
 
 def _open(req: urllib.request.Request, token: str) -> dict:
-    """Send one request to the backend and return its JSON object."""
+    """Send one request to the backend and return its JSON object.
+
+    No proxy from the environment and no redirects: the request, and the token in it,
+    go to YOUAI_API_URL and nowhere else."""
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoBackendRedirects())
     try:
-        with urllib.request.build_opener(_NoBackendRedirects()).open(req, timeout=TIMEOUT_SECONDS) as resp:
+        with opener.open(req, timeout=TIMEOUT_SECONDS) as resp:
             body = resp.read()
     except urllib.error.HTTPError as e:
         retry_after = (e.headers.get("Retry-After") or "").strip() if e.headers else ""
