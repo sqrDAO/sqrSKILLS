@@ -21,6 +21,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    iter1 its 1.0 and makes `v2-22` a stable failure. The unit is a section, and
    it differs per check.
 
+3. `readme-refresh` — README quoted August–September baseline dates the weekly
+   refresh has since moved, and listed telegram-send's optional YouAI variables as
+   required. Docs only.
+
 ## Recently shipped
 
 - `crypto-radar-full-text-rule` — `vietnam-crypto-radar` carries the full-text rule,
