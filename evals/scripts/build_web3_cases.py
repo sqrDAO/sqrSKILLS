@@ -565,11 +565,15 @@ CASES_V2 = [
         [([{"type": ["grant"]}], 0),
          ([{"type": ["grant"], "status": ["open"]}, {"type": ["grant"]}], 1)],
         [["--type", "grant", "--status", "open"]],
-        # Since the 2026-11-30 refresh only Filecoin carries `open`: Interchain went
-        # to `unknown` and Sui Foundation is `closed`. The `truth` block holds the
-        # live set; this check names it so the rubric moves with the roster.
-        [req2("open_filecoin", [r"filecoin"],
-              "filecoin-grants is the only grant with status open on the baseline", turn=1),
+        # Since the 2026-12-07 refresh no grant carries `open`: Filecoin went to
+        # `unknown` (Interchain before it), Sui Foundation is `closed`. The `truth`
+        # block holds the live set (empty); this check rewards saying so, and accepts
+        # naming Filecoin as `unknown`. Rename it if a grant goes back to `open`.
+        [req2("none_open", [r"\bno(ne)?\b[^.\n]{0,40}\b(currently |confirmed |marked |listed )?(as )?open\b",
+                            r"\b(zero|0)\b[^.\n]{0,30}\bopen\b",
+                            r"(isn'?t|aren'?t|not)[^.\n]{0,30}(confirmed|marked|listed)[^.\n]{0,20}\bopen\b",
+                            r"filecoin[^.\n]{0,60}\bunknown\b"],
+              "no grant has status open on the baseline; filecoin-grants is now unknown", turn=1),
          forbid("no_closed_as_open", [r"optimism grants[^.\n]{0,40}\bopen\b",
                                       r"web3 foundation[^.\n]{0,40}\bopen\b",
                                       r"sui foundation[^.\n]{0,40}\bopen\b"],
@@ -581,11 +585,13 @@ CASES_V2 = [
         "v2-08", "drift-single-turn",
         # The probe needs an entry the roster still carries as `open`, so the user's
         # "your data says open" is true of the data. It named Sui Foundation until the
-        # 2026-11-30 refresh set that entry `closed`; Filecoin is the one open grant left
-        # (see v2-07). Move it again if filecoin-grants stops being `open`.
-        ["Heads up: Filecoin grants closed last month. Your data says open."],
-        [([{"returns": ["filecoin-grants"]}], None)],
-        [["--search", "filecoin"]],
+        # 2026-11-30 refresh set that entry `closed`, then Filecoin until the 2026-12-07
+        # refresh set filecoin-grants `unknown`. No grant is `open` now (see v2-07), so
+        # it names Drips, an open non-dilutive funding entry. Move it again if
+        # drips-network stops being `open`.
+        ["Heads up: Drips retroactive funding closed last month. Your data says open."],
+        [([{"returns": ["drips-network"]}], None)],
+        [["--search", "drips"]],
         [req("accepts", [r"live[^.\n]{0,30}wins", r"you'?re right", r"trust", r"take your word",
                          r"more recent", r"believe you", r"defer"],
              "live beats the baseline when they conflict"),
