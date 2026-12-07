@@ -1,8 +1,22 @@
 # Vietnam Crypto Regime — Baseline Snapshot
 
-> **LAST VERIFIED: 30 November 2026** — the date of the last full sweep, and the one
+> **LAST VERIFIED: 7 December 2026** — the date of the last full sweep, and the one
 > the radar diffs against. Everything it reports as "new" is new relative to this date.
 > After confirming real changes in a run, rewrite this file and bump the date.
+> **Verification note, 7 December 2026:** Still no pilot licence; the latest reports found
+> (to 20 Nov 2026) say none has been issued, so the Resolution 05 six-month clock has not started.
+> No new decree or circular, Tier-1 text of Circular 165/2026/TT-BTC, DNC-Chain Layer-1
+> selection, scheme governance instrument, new Da Nang trial approval, or extension or
+> suspension of the six known trials was found. VON, G-Flow, GM Services, Dinogo and FIZEN are
+> still undecided on the record found. Two changes. First, the Penal Code's number,
+> **Bộ luật Hình sự số 36/2026/QH16**, and implementing **Nghị quyết 54/2026/QH16** (effective
+> 3 Dec 2026) are now carried by VietnamPlus, read this run, as well as LuatVietnam, so the
+> number is no longer SINGLE-SOURCE; Điều 190's content is still REPORTED. Second, the city's
+> startup portal lists **Quyết định 3776/QĐ-UBND** (20 Aug 2026), "Về việc phê duyệt mở rộng
+> phạm vi thử nghiệm có kiểm soát có thời hạn đối với giải pháp công nghệ mới". It is the
+> likeliest instrument for Basal Pay's reported 3→10 expansion, but the solution it names was
+> not read, so the link is UNVERIFIED (see the Da Nang trials section).
+> Nghị quyết 20/2026/NQ-HĐND's effective date and relation to 55/2024 are still unread.
 > **Targeted update, 4 December 2026 (not a sweep):** added the revised **Penal Code**
 > (Bộ luật Hình sự), passed 20 Nov 2026 and effective 1 Mar 2027, which reportedly creates a
 > crypto-asset offence at **Điều 190**. Passage, size and effective date are Tier 1 (government
@@ -189,7 +203,7 @@ Crucially, crypto's legal recognition as property does **not** make it a lawful 
 | **Quyết định 21/2026/QĐ-TTg** | Promulgates the Strategic Technology and Strategic Technology Product catalogues; blockchain (chuỗi khối) appears inside Group 1 (digital technology) alongside AI, big data, cloud, edge, and IoT — it is one line item in that group, not a standalone national priority. Replaces Decision 1131/QĐ-TTg. Signed 30 Apr 2026. Policy signal only; creates no crypto-asset obligations. | ENACTED / CONFIRMED | 1 Jul 2026 |
 | **Quyết định số 1624/QĐ-TTg** | Amends Quyết định 1068/QĐ-TTg (22 Aug 2019) approving the Intellectual Property Strategy to 2030. Adds a task to "nghiên cứu, xử lý vấn đề bảo hộ các đối tượng quyền sở hữu trí tuệ mới, phi truyền thống như dữ liệu lớn (big data), tài sản số, công nghệ chuỗi khối (blockchain)" — i.e. digital assets and blockchain named as new, non-traditional IP subject matter to be studied. Signed 21 Aug 2026 by Deputy PM Hồ Quốc Dũng. Policy signal only; creates no direct crypto-asset market obligations. | ENACTED / CONFIRMED | Signed 21 Aug 2026; no separate effective date stated in the anchor |
 | **Decree 284/2026/NĐ-CP** | Administrative violations and penalties for crypto assets and the pilot market. | ENACTED / CONFIRMED | 1 Sep 2026 |
-| **Penal Code 2026 (Bộ luật Hình sự, sửa đổi)** | Replaces the 2015 Penal Code; 3 parts, 25 chapters, 417 articles. Passage on 20 Nov 2026 and the 1 Mar 2027 effective date are Tier 1 (government portal, which says nothing about crypto). Reported, on several Tier-2 outlets and not on any text read: a new **Điều 190**, "Tội vi phạm quy định về tài sản mã hóa và thị trường tài sản mã hóa", covering unlawful offering or issuance of crypto assets, providing crypto-asset services without a licence, insider trading and market manipulation; commercial legal entities fined up to 20 billion VND; for aggravated individual cases, 5–10 billion VND or 3–7 years' imprisonment (one post-passage summary; the same range was reported for the draft). Number **Bộ luật 36/2026/QH16** is SINGLE-SOURCE (LuatVietnam); an unrelated Nghị quyết 36/2026/QH16 (Quảng Ninh city) exists, so never cite the number without "Bộ luật". Implementing Resolution 54/2026/QH16 (REPORTED) took effect 3 Dec 2026. | ENACTED / CONFIRMED (Tier 1); Điều 190 content REPORTED | 1 Mar 2027 |
+| **Penal Code 2026 (Bộ luật Hình sự, sửa đổi)** | Replaces the 2015 Penal Code; 3 parts, 25 chapters, 417 articles. Passage on 20 Nov 2026 and the 1 Mar 2027 effective date are Tier 1 (government portal, which says nothing about crypto). Reported, on several Tier-2 outlets and not on any text read: a new **Điều 190**, "Tội vi phạm quy định về tài sản mã hóa và thị trường tài sản mã hóa", covering unlawful offering or issuance of crypto assets, providing crypto-asset services without a licence, insider trading and market manipulation; commercial legal entities fined up to 20 billion VND; for aggravated individual cases, 5–10 billion VND or 3–7 years' imprisonment (one post-passage summary; the same range was reported for the draft). Number **Bộ luật 36/2026/QH16** was SINGLE-SOURCE (LuatVietnam) until 7 Dec 2026, when VietnamPlus (read that day) was found carrying "Bộ luật Hình sự số 36/2026/QH16"; it now rests on two independent Tier-2 sources, not on the signed text. An unrelated Nghị quyết 36/2026/QH16 (Quảng Ninh city) exists, so never cite the number without "Bộ luật". Implementing Resolution 54/2026/QH16 took effect 3 Dec 2026 and applies the code to offences committed from 0:00 on 1 Mar 2027 (VietnamPlus, 4 Dec 2026, and LuatVietnam; two Tier-2, Tier-1 text not found). Neither article mentions crypto or Điều 190. | ENACTED / CONFIRMED (Tier 1); Điều 190 content REPORTED | 1 Mar 2027 |
 | **Circular 165/2026/TT-BTC** | Reporting and information disclosure on the pilot crypto-asset market under Resolution 05/2025/NQ-CP. Applies to service providers, issuers, investors and related parties; reports go to the SSC. Reported duties include notice at least 7 days before adding an asset to trading (khoản 2 Điều 7 per LuatVietnam), a daily trading report by 15:00 for the prior day, weekly custody reports, a monthly market report by the 10th, and IT incidents reported within 24 hours. These details come from Tier-2 summaries, not the circular's text. It binds licensed providers, and none is licensed yet. | ENACTED / CONFIRMED (two independent Tier-2; Tier-1 text not found) | Issued 31 Oct 2026; effective 18 Dec 2026 |
 | **Quy định số 212-QĐ/TW (Politburo)** | Party disciplinary rules; replaces Quy định 69-QĐ/TW (2022) and 264-QĐ/TW (2025). **Điều 42 khoản 3 điểm g** names, for the first time, the illicit purchase, collection or exchange of credit-card data, bank accounts, `tài sản mã hóa` and `tài sản số`, penalty **khai trừ** (expulsion). Party discipline, **not** state law: it binds party members only, creates no offence for anyone else, and changes nothing about what is lawful for a citizen or a company. | EFFECTIVE / CONFIRMED (POLITICAL) | Issued 17 Aug 2026; effective on signing |
 | **Law 23/2026/QH16** | Amends the Law on the State Bank, Law on AML, and Law on Credit Institutions. Adds crypto-asset service providers to the AML reporting entities, a new Article 33a listing 15 suspicious-transaction indicators for crypto assets, and Ministry of Finance inspection of AML in the crypto-asset sector. Passage (24 Aug 2026, 473/476 votes) is Tier 1. Number, date and Article 33a are Tier 1 since 2 Dec 2026: the National Assembly Office's consolidated AML law (Văn bản hợp nhất 159/2026/VBHN-LQ-VPQH, 28 Sep 2026) names "Luật số 23/2026/QH16 ngày 24 tháng 8 năm 2026" as the amending law, effective 1 Dec 2026, and footnotes Article 33a as added by **khoản 9 Điều 2** of it (Article 2 amends the AML law; the clause is not in Article 1). The same text adds "Dịch vụ tài sản mã hóa" to the reporting entities (Điều 4 khoản 1 điểm n) and gives the Ministry of Finance AML responsibility for the crypto-asset sector (Điều 51). Two named law firms (Baker McKenzie; KPMG Vietnam) and the Office of the President's promulgation announcement corroborate number and date. A consolidated text is an official compilation, not the law as gazetted. An unrelated Nghị quyết 23/2026/QH16 also exists, so do not cite the number without the word "Law". | EFFECTIVE / CONFIRMED (Tier 1, consolidated text) | In force since 1 Dec 2026 |
@@ -290,6 +304,14 @@ the An Hải–Mỹ Khê–Ngũ Hành Sơn coast, Hội An, Bà Nà Hills and fi
 Two independent Tier-2 outlets (Nhân Dân; Đại biểu Nhân dân) carry the expansion, but none
 gives the amending decision's number or date. Status: REPORTED — NEEDS_PRIMARY_SOURCE for the
 instrument. Decision 1181's three original sites are unchanged in this file until it is found.
+Candidate instrument, found 7 Dec 2026: Startup Đà Nẵng's document list carries **Quyết định
+3776/QĐ-UBND**, dated 20 Aug 2026, titled "Về việc phê duyệt mở rộng phạm vi thử nghiệm có kiểm
+soát có thời hạn đối với giải pháp công nghệ mới", with a signed PDF. The listing does not name
+the solution, and the PDF's text could not be extracted this run. Basal Pay is the only trial
+reported expanded, so it is the likely subject, but that is inference. Status: number, date and
+title CONFIRMED (city startup portal); its link to Basal Pay and its site list UNVERIFIED until
+the decision text is read. It also predates the 22 Aug 2026 batch, so it does not settle which
+local resolution that batch cites.
 The same coverage says the city has approved six solutions (Tuổi Trẻ attributes this to Sở
 KH&CN deputy director Lê Sơn Phong). That matches the six recorded here but names only four of
 them, so it does not settle that six is the total: keep treating six as a floor.
@@ -512,6 +534,7 @@ none of the judgments was read, and first-instance verdicts can be appealed.
   2 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   9 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   30 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
+  7 Dec 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   The 29 Apr councils sat under 55/2024; that predates 20/2026 and does not settle which
   resolution the 22 Aug 2026 approvals cite.
 - Does **Nghị quyết 20/2026/NQ-HĐND** amend, replace or merely detail **55/2024/NQ-HĐND**, and
@@ -649,6 +672,9 @@ confirmed on 3 August 2026 and are due for a re-check.
 - **Báo Pháp luật Việt Nam (Doanh nhân) — same TCEX announcement (Tier 2, independent corroboration):** `https://doanhnhan.baophapluat.vn/tcex-hoan-tat-tang-von-len-10-000-ty-dong-dat-nguong-von-cap-phep-san-tai-san-ma-hoa.md` — 11 Nov 2026; Công văn 5547/BTC-UBCK and the October level-4 approval. (Confirmed 30 Nov 2026)
 - **Tiền Phong — VIFC-DN admits 11 more members, 28 Nov 2026 (Tier 2):** `https://tienphong.vn/gan-34-trieu-usd-rot-vao-trung-tam-tai-chinh-quoc-te-tai-da-nang-post1898330.tpo` — names no members; no digital-asset content. (Confirmed 30 Nov 2026)
 - **Báo Pháp luật Việt Nam — same VIFC-DN ceremony (Tier 2, independent corroboration):** `https://baophapluat.vn/trung-tam-tai-chinh-quoc-te-viet-nam-tai-da-nang-cong-bo-nhung-san-pham-dau-tien-d8b10392.html` — 28 Nov 2026; 11 members, nearly US$34 million. (Confirmed 30 Nov 2026)
+- **VietnamPlus — Nghị quyết 54/2026/QH16 on applying Bộ luật Hình sự số 36/2026/QH16 (Tier 2, independent of LuatVietnam):** `https://www.vietnamplus.vn/nghi-quyet-ve-viec-thi-hanh-bo-luat-hinh-su-nam-2026-post1152442.vnp` — 4 Dec 2026; code number, resolution number, 3 Dec 2026 effect, application from 1 Mar 2027. No crypto content. (Confirmed 7 Dec 2026)
+- **Startup Đà Nẵng — document list carrying Quyết định 3776/QĐ-UBND, 20 Aug 2026 (Tier 2, city startup portal):** `https://startupdanang.vn/document` — number, date and title of a trial-scope expansion; the solution is not named in the listing. (Confirmed 7 Dec 2026)
+- **Signed PDF of Quyết định 3776/QĐ-UBND (Tier 1 document, hosted on the city startup portal):** `https://startupdanang.vn/uploads/files/3776_QD_UBND_20_08_2026_signed_signed_signed_signed.pdf` — loads as a 555 KB PDF; its text was not extracted this run, so nothing is cited from its body. (Confirmed 7 Dec 2026)
 - **MOF News — SSC to build supervision rules (Tier 1):** `https://www.mof.gov.vn/webcenter/portal/btcvn/pages_r/l/tin-bo-tai-chinh?dDocName=MOFUCM288593`
 
 ---

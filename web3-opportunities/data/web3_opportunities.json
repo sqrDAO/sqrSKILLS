@@ -1,7 +1,7 @@
 {
   "_meta": {
     "document_type": "structured_web3_opportunity_roster",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "data_freshness": "Program existence, type, chain/ecosystem, region, and dilution posture are evergreen and verified through June 2026. TIME-SENSITIVE fields (application deadlines, open/closed cohort status, current prize pool / check size, cadence) are baseline snapshots and MUST be re-verified live before the user applies or acts.",
     "coverage": "Global. Every entry is region-tagged. Southeast Asia / Vietnam-relevant entries carry sea_relevant: true.",
     "schema_version": "1.1.0",
@@ -93,9 +93,9 @@
       "cadence": "cohort-based (10 weeks: 5 online, 5 in Thailand)",
       "status": "closed",
       "url": "https://www.yzilabs.com/easy-residency",
-      "notes": "EASY Residency Season 5: official page checked 2026-09-11 lists September 21 at 23:59 GMT-7 as the deadline, superseding the earlier bundled date and the discovery post. Web3, AI and biotech teams; accommodation, meals and workspace covered during the Thailand phase; founders pay flights. The post's $2.5M figure is not supported by current official terms.",
+      "notes": "EASY Residency Season 5: official page checked 2026-09-11 lists September 21 at 23:59 GMT-7 as the deadline, superseding the earlier bundled date and the discovery post. Web3, AI and biotech teams; accommodation, meals and workspace covered during the Thailand phase; founders pay flights. The post's $2.5M figure is not supported by current official terms. Checked 2026-12-07: the official page still shows Season 5 with the September 21 at 23:59 GMT-7 deadline, which has passed, so status stays closed. The page also shows an Apply button, which is not explained; confirm with YZi before treating it as open.",
       "sea_relevant": true,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-12-07"
     },
     {
         "id": "base-batches-accelerator",
@@ -191,7 +191,7 @@
       "url": "https://f.inc/",
       "notes": "The flagship hardware program, Blueprint II, started on September 30, 2026 and its intake is closed (see the separate founders-inc-blueprint entry). The official homepage (checked 2026-10-12) still shows general apply links with no deadline or named cohort; they are not a Blueprint II intake, so confirm what they lead to with the team.",
       "sea_relevant": false,
-      "last_verified": "2026-10-12"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "ethereum-foundation-esp",
@@ -287,7 +287,7 @@
       "url": "https://near.org/founder-hub",
       "notes": "Funding is now handled through Protocol Rewards (performance-based) and the NEAR Horizon accelerator. Applications are accepted on an ongoing basis. The official founder hub (checked 2026-10-12) lists no application deadlines.",
       "sea_relevant": true,
-      "last_verified": "2026-10-12"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "sui-foundation-grants",
@@ -315,11 +315,11 @@
       "regions": ["global", "remote"],
       "typical_check_or_prize": "Open grants up to $50k and RFPs",
       "cadence": "rolling + periodic rounds",
-      "status": "open",
+      "status": "unknown",
       "url": "https://github.com/filecoin-project/devgrants",
-      "notes": "The general Open Grants program remains active on a rolling basis. The main Proactive Public Goods Funding (ProPGF) round for 2026 is over.",
+      "notes": "Checked 2026-12-07: the devgrants README says funding requests are reviewed through ProPGF and names no open Open Grants program or RFP, so 'open' is unconfirmed and status is unknown. Upcoming ProPGF programs are posted at filpgf.io/propgf. The main Proactive Public Goods Funding (ProPGF) round for 2026 is over.",
       "sea_relevant": false,
-      "last_verified": "2026-10-12"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "ethglobal",
@@ -701,9 +701,9 @@
       "cadence": "cohort-based",
       "status": "closed",
       "url": "https://f.inc/blueprint",
-      "notes": "Hardware and frontier technology program, not a general crypto accelerator; relevant to Web3 teams only where their product fits that focus. Blueprint II runs September 30–December 11, 2026 in San Francisco. Apply by September 14; FAQ specifies 11:59PM PST (confirm timezone with organizer). Full-time in-person attendance; international founders may apply. Travel, housing and living costs are not covered. Terms: https://f.inc/blueprint/faq . Separate from the broader founders-inc campus entry.",
+      "notes": "Hardware and frontier technology program, not a general crypto accelerator; relevant to Web3 teams only where their product fits that focus. Blueprint II runs September 30–December 11, 2026 in San Francisco. Apply by September 14; FAQ specifies 11:59PM PST (confirm timezone with organizer). Full-time in-person attendance; international founders may apply. Travel, housing and living costs are not covered. Terms: https://f.inc/blueprint/faq . Separate from the broader founders-inc campus entry. Checked 2026-12-07: f.inc/blueprint says applications closed September 14 (late submissions still reviewed), with decisions September 21 and the program running September 30 to December 11. Status stays closed.",
       "sea_relevant": false,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "fabric-r3sidency",
@@ -717,9 +717,9 @@
       "cadence": "cohort-based (12 weeks)",
       "status": "closed",
       "url": "https://r3sidency.fabric.vc/",
-      "notes": "2026 London residency cohort for Web3, AI and deep-tech builders. Applications due September 15 (timezone not specified); eight teams, October through January, with a New York demo day/investor roadshow. In-person London participation required. This is an investment, not a grant; obtain the actual investment terms before accepting.",
+      "notes": "2026 London residency cohort for Web3, AI and deep-tech builders. Applications due September 15 (timezone not specified); eight teams, October through January, with a New York demo day/investor roadshow. In-person London participation required. This is an investment, not a grant; obtain the actual investment terms before accepting. Checked 2026-12-07: the r3sidency page still reads 'live now' and 'Apply today by September 15th' with no year shown. That deadline has passed, so status stays closed; the page looks stale.",
       "sea_relevant": false,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "forge-residency",
