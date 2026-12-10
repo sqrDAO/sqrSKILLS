@@ -30,6 +30,6 @@ filings, handovers, reconciliations and transaction evidence.
 ## Notes
 - Source: user-supplied `singapore-company-ops.skill` archive (2026-12-10).
 - Changes from the archive: added `version: 0.1.0`, `allowed-tools` and a
-  "Runtime and resources" section; "instalment" → "installment" (American English).
+  "Runtime and resources" section; "instalment" → "installment" and "acknowledgement" → "acknowledgment" (American English). Review on #94 added ECI and XBRL milestones, a director-owes-company escalation, trigger phrases, and clarified refund FX and invoice/receipt wording.
 - The skill states no deadlines or thresholds itself; it routes every current
   obligation to ACRA/IRAS guidance with the date checked recorded.

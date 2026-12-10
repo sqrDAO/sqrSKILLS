@@ -1,7 +1,7 @@
 ---
 name: singapore-company-ops
 version: 0.1.0
-description: Support Singapore private limited company operations, including annual filing readiness, corporate tax and GST evidence, officer changes, service-provider handovers, director expenses, multi-currency reconciliation, and trade documents.
+description: "Support Singapore private limited company (Pte Ltd) operations, including annual filing readiness, corporate tax and GST evidence, officer changes, service-provider handovers, director expenses, multi-currency reconciliation, and trade documents. Trigger on ACRA, IRAS, BizFile, Annual Return, AGM, ECI, Form C or Form C-S, XBRL, GST registration, corporate secretary or company secretary changes, nominee director, director loan or director account, and requests like: are we ready for our annual filing, help with my IRAS filing, reconcile what the company owes the director, switch our corporate service provider, prepare a KYC pack for the bank."
 allowed-tools:
   - Read
   - Write
