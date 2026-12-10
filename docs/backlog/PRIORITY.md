@@ -27,6 +27,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `singapore-company-ops` — new prompt-only `singapore-company-ops` skill imported
+  from the user-supplied archive: Singapore filing readiness, handovers, director
+  balance reconciliation and transaction evidence, with ACRA/IRAS checks routed to
+  current guidance. Awaiting approval.
 - `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces its
   public info on the owner's request, through YouAI's gateway-token endpoints
   (sqrDAO/YouAI#422). Two scripts, so the write always asks for approval (#92).
