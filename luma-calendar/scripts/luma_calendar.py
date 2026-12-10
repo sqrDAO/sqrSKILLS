@@ -71,8 +71,36 @@ def api_post(path, body):
         sys.exit(1)
 
 
+def event_id(obj):
+    """Return an event's ID: `id`, falling back to the deprecated `api_id`.
+
+    Older list entries nest the event under `event`, so look there too.
+    """
+    if not isinstance(obj, dict):
+        return None
+    for key in ("id", "api_id"):
+        if isinstance(obj.get(key), str) and obj[key]:
+            return obj[key]
+    nested = obj.get("event")
+    if isinstance(nested, dict) and nested is not obj:
+        return event_id(nested)
+    return None
+
+
+def normalize_event(obj):
+    """Make sure an event object carries `id`, filled from `api_id` if needed."""
+    if isinstance(obj, dict) and not obj.get("id"):
+        found = event_id(obj)
+        if found:
+            obj["id"] = found
+    return obj
+
+
 def cmd_get_self(args):
-    result = api_get("/v1/users/get-self")
+    # /v1/users/get-self is deprecated for API keys: it returns the key's
+    # creator, not who the key acts as. This endpoint returns the key's scope,
+    # the calendar it acts on, and its acting user.
+    result = api_get("/v1/api-keys/get-self")
     print(json.dumps(result, indent=2))
 
 
@@ -90,11 +118,15 @@ def cmd_list_events(args):
     if args.pagination_cursor:
         params["pagination_cursor"] = args.pagination_cursor
     result = api_get("/v1/calendars/events/list", params or None)
+    if isinstance(result, dict) and isinstance(result.get("entries"), list):
+        for entry in result["entries"]:
+            normalize_event(entry)
     print(json.dumps(result, indent=2))
 
 
 def cmd_get_event(args):
     result = api_get("/v1/events/get", {"event_id": args.api_id})
+    normalize_event(result)
     print(json.dumps(result, indent=2))
 
 
@@ -113,6 +145,7 @@ def cmd_create_event(args):
     if args.url:
         body["slug"] = args.url
     result = api_post("/v1/events/create", body)
+    normalize_event(result)
     print(json.dumps(result, indent=2))
 
 
@@ -139,7 +172,7 @@ def main():
     parser = argparse.ArgumentParser(description="Luma calendar API client")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("get-self", help="Get authenticated user profile")
+    sub.add_parser("get-self", help="Show what the API key can access and who it acts as")
     sub.add_parser("get-calendar", help="Get calendar details")
 
     p = sub.add_parser("list-events", help="List events on the calendar")
@@ -155,12 +188,13 @@ def main():
     p.add_argument("--start-at", required=True, help="Start time (ISO 8601, e.g. 2026-06-01T10:00:00Z)")
     p.add_argument("--end-at", help="End time (ISO 8601)")
     p.add_argument("--timezone", required=True, help="IANA timezone (e.g. Asia/Ho_Chi_Minh, America/New_York)")
-    p.add_argument("--description", help="Event description (plain text or HTML)")
+    p.add_argument("--description", help="Event description in Markdown (sent as description_md)")
     p.add_argument(
         "--geo-address-json",
-        help='Venue address as JSON object, e.g. \'{"type":"manual","address":"123 Main St, Hanoi, VN"}\'',
+        help='Venue as JSON: {"type":"manual","address":...}, {"type":"google","place_id":...} '
+        'or {"type":"lookup","query":...}',
     )
-    p.add_argument("--url", help="Custom URL slug for the event page")
+    p.add_argument("--url", help="Custom URL slug for the event page (3-50 characters, sent as slug)")
 
     p = sub.add_parser("get-guests", help="List registered guests for an event")
     p.add_argument("--event-api-id", required=True, help="Event API ID")
