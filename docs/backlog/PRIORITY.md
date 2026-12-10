@@ -25,6 +25,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `telegram-group-summary-token` — the skill and README said `TELEGRAM_BOT_TOKEN`
+   is required; the script only needs it for the Bot API fallback (#105).
+
 ## Recently shipped
 
 - `web3-lapsed-deadlines-refresh` — #96: Alliance DAO, HUST Hackday and Draper read
