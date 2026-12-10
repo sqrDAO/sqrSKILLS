@@ -25,13 +25,12 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
-4. `luma-calendar-api-refresh` — `get-self` called `/v1/users/get-self`, which
-   Luma deprecated for API keys; moved to `/v1/api-keys/get-self`, made `id`
-   (falling back to `api_id`) the event ID, and corrected the Markdown,
-   venue and key-scope docs (#97).
-
 ## Recently shipped
 
+- `luma-calendar-api-refresh` — `get-self` called `/v1/users/get-self`, which Luma
+  deprecated for API keys; moved to `/v1/api-keys/get-self`, made `id` (falling back
+  to `api_id`) the event ID, and corrected the Markdown, venue and key-scope docs
+  (#97, #100). User approved completion.
 - `legal-advisor-2026-payroll-caps` — `vietnam-legal-advisor` quoted the SI/HI cap
   and union-dues cap from before the 1 Jul 2026 base-salary rise, union dues at 1%
   instead of 0.5%, and had no 1 Jan 2027 minimum wages. Re-verified and anchored;
