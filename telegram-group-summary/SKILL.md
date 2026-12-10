@@ -1,12 +1,13 @@
 ---
 name: telegram-group-summary
-version: 0.1.3
+version: 0.1.4
 description: |
   Summarize recent activity in a Telegram group. Use this skill when the user asks to
   summarize a Telegram group, recap what's been discussed, get a digest of a channel,
   or produce a weekly/daily summary of group activity. Trigger phrases: "summarize
   [group]", "recap [group]", "what's been happening in [group]", "digest of [group]",
-  "weekly summary of [group] Telegram". Requires TELEGRAM_BOT_TOKEN.
+  "weekly summary of [group] Telegram". Reads raw Telegram JSON/JSONL exports;
+  TELEGRAM_BOT_TOKEN is only needed for the Bot API fallback.
 allowed-tools:
   - Bash(python3 *)
 metadata:
@@ -18,10 +19,12 @@ metadata:
 
 Fetch messages from a Telegram group and produce a structured summary.
 
-## Required Environment Variables
+## Environment Variables
 
-- `TELEGRAM_BOT_TOKEN` — Telegram bot token (some runtimes may auto-inject it for Telegram-connected agents)
+None are required. The script reads exports first and uses the Bot API only as a fallback.
+
 - `OPENCLAW_STATE_DIR` — (optional) directory containing raw Telegram JSON/JSONL history exports; defaults to `/twin-data/state` (a deployment convention, not a universal OpenClaw path)
+- `TELEGRAM_BOT_TOKEN` — (optional) Telegram bot token for the Bot API fallback, which reads pending updates (some runtimes may auto-inject it for Telegram-connected agents). Without it the script prints a warning to stderr, skips the fallback and returns what the exports hold. Don't ask the user for a token unless the exports have nothing for the chat.
 
 `$SKILL_DIR` in the commands below means this skill's installed directory. If your agent does not set it automatically, replace it with the path to this `telegram-group-summary` directory before running commands.
 

@@ -27,6 +27,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `telegram-group-summary-token` — the skill and README said `TELEGRAM_BOT_TOKEN` is
+  required; the script only needs it for the Bot API fallback (#105, #106). User
+  approved completion.
 - `web3-lapsed-deadlines-refresh` — #96: Alliance DAO, HUST Hackday and Draper read
   `open` after their deadlines because the weekly refresh re-checks only the oldest
   `last_verified`. Re-checked entries fixed; `scripts/refresh_queue.py` now puts
