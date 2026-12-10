@@ -71,19 +71,45 @@ in headers.
     HI 1.5%, UI 1%).
   - **Unemployment insurance (UI)** applies to Vietnamese employees only; foreign
     employees with valid work permits pay SI and HI but are exempt from UI.
-  - Contribution cap for SI and HI is **20x the reference/base level = VND
-    46,800,000/month** (2026 figure).
+  - Contribution cap for SI and HI is **20x the reference level in force at the
+    time of contribution**. Until the base salary (muc luong co so) is abolished,
+    the reference level equals it. From **1 July 2026** the base salary is VND
+    2,530,000 (Decree 161/2026/ND-CP, 15 May 2026; was 2,340,000), so the cap is
+    **VND 50,600,000/month** (VND 46,800,000 for months before July 2026).
+    Sources: Decree 161/2026/ND-CP,
+    `https://xaydungchinhsach.chinhphu.vn/tu-01-7-chinh-phu-tang-luong-co-so-119260517100243881.htm`;
+    the 50,600,000 cap, Vietnam Social Security (Phu Tho),
+    `https://phutho.baohiemxahoi.gov.vn/tintuc/Pages/thong-tin-bao-chi.aspx?CateID=0&ItemID=8907`.
   - Board members / legal representatives who take **dividends rather than a
     salary** sit under a different contribution arrangement; confirm before
     assuming standard payroll contributions apply.
 - **Trade Union Law 2024 (effective 1 July 2025):** employer contributes 2% of
-  payroll to the trade-union fund; where a grassroots union exists, employees
-  contribute 1% capped at VND 180,000/month.
-- **Regional minimum wage from 1 January 2026 (Decree 293/2025/ND-CP):** Region I
-  VND 5,310,000; Region II VND 4,730,000; Region III VND 4,140,000; Region IV
-  VND 3,700,000. Region is set by where the company/branch operates, not where the
-  employee lives. HCMC urban core and central Da Nang are Region I. This is a
-  floor for both wage and the SI contribution base.
+  payroll to the trade-union fund. Where a grassroots union exists, union
+  members pay dues (doan phi) set by the Vietnam General Confederation of Labour,
+  not by statute: from **1 July 2025** (Decision 61/QD-TLD, 29 Jul 2025, replacing
+  the 1% in Decision 1408/QD-TLD) members at non-state enterprises pay **0.5% of
+  their SI salary, capped at 10% of the base salary**: VND 253,000/month from
+  1 July 2026 (VND 234,000 before). A grassroots union may collect more if its
+  members agree. Sources: decision text,
+  `https://luatvietnam.vn/thue/quyet-dinh-61-qd-tld-cua-tong-lien-doan-lao-dong-viet-nam-dieu-chinh-giam-muc-dong-doan-phi-cong-doan-407142-d1.html`;
+  Vietnam Social Security (Quang Ngai),
+  `https://quangngai.baohiemxahoi.gov.vn/UserControls/Publishing/News/BinhLuan/pFormPrint.aspx?UrlListProcess=%2Fcontent%2Ftintuc%2FLists%2FNews&ItemID=4669&IsTA=False`.
+- **Regional minimum wage from 1 January 2026 to 31 December 2026 (Decree
+  293/2025/ND-CP):** Region I VND 5,310,000; Region II VND 4,730,000; Region III
+  VND 4,140,000; Region IV VND 3,700,000.
+- **Regional minimum wage from 1 January 2027 (Decree 399/2026/ND-CP, signed by
+  Deputy PM Pham Thi Thanh Tra, replaces Decree 293/2025/ND-CP):** monthly Region I
+  VND 5,700,000; Region II VND 5,080,000; Region III VND 4,450,000; Region IV
+  VND 4,040,000. Hourly: VND 27,400 / 24,400 / 21,400 / 19,400. The region list
+  is a new appendix, so re-check the workplace's region against it. Sources:
+  `https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm`;
+  signed text,
+  `https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/3/399-2026-nd-cp-02112026-6-signed-17936943233711295080721.pdf`.
+- Region is set by where the company/branch operates, not where the employee
+  lives. HCMC urban core and central Da Nang are Region I. The regional minimum
+  wage is a floor for both the wage and the SI contribution base. Use the figure
+  in force for the pay month: a contract signed now for work from January 2027
+  must meet the Decree 399 figure from that month.
 
 ## 4. Personal income tax reform (2026)
 
@@ -132,6 +158,10 @@ Run any inherited template against these. Each hit means the template predates t
 - [ ] Enterprise Law cited as 59/2020 with **no** 76/2025 amendment.
 - [ ] Social-insurance or salary figures based on pre-July-2025 rates or a
       pre-2026 minimum wage.
+- [ ] SI/HI cap or union-dues cap built on a base salary other than the one in
+      force for the pay month (VND 2,530,000 from 1 Jul 2026), or union dues at 1%.
+- [ ] From 1 Jan 2027: a wage or SI base below the Decree 399/2026/ND-CP regional
+      minimum, or Decree 293/2025/ND-CP cited as the minimum-wage basis.
 - [ ] Letterhead does not match the current company
       registration.
 - [ ] Decree 01/2021/ND-CP cited for registration instead of 168/2025/ND-CP.

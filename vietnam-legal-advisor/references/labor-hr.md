@@ -67,8 +67,9 @@ Key mechanics:
 ## 4. Wages and payslip mechanics
 
 - Wage stated in the contract must be at least the applicable **regional minimum
-  wage** (Region I VND 5,310,000 from 1 Jan 2026; region set by workplace
-  location, see the updates file).
+  wage** (Region I VND 5,310,000 from 1 Jan 2026 under Decree 293/2025/ND-CP;
+  VND 5,700,000 from 1 Jan 2027 under Decree 399/2026/ND-CP; region set by
+  workplace location; all four regions and sources in the updates file).
 - Pay method and cycle are stated in the contract (example: bank
   transfer, monthly, on a fixed day).
 - The contract wage plus fixed, regular allowances forms the base for both PIT and
@@ -115,10 +116,14 @@ Under the Social Insurance Law 2024 (from 1 July 2025):
   **21.5%** (SI 17.5%, HI 3%, UI 1%), employee **10.5%** (SI 8%, HI 1.5%, UI 1%).
 - **UI is Vietnamese-only.** Foreign employees with valid work permits pay SI and
   HI but not UI.
-- Contribution cap for SI and HI: **VND 46,800,000/month** (20x reference level,
-  2026).
-- Trade-union fund: employer 2% of payroll; employee 1% capped at VND 180,000
-  where a grassroots union exists.
+- Contribution cap for SI and HI: **20x the reference level in force** (the base
+  salary): **VND 50,600,000/month from 1 Jul 2026** (Decree 161/2026/ND-CP raised
+  the base salary to VND 2,530,000; VND 46,800,000 before). Sources in the
+  updates file.
+- Trade-union fund: employer 2% of payroll. Where a grassroots union exists,
+  members at non-state enterprises pay dues of 0.5% of their SI salary, capped at
+  10% of the base salary (VND 253,000 from 1 Jul 2026), under Decision 61/QD-TLD
+  from 1 Jul 2025.
 - **Directors / legal representatives paid by dividend rather than salary** fall
   under a different contribution arrangement; do not assume standard payroll
   contributions apply to an owner-manager taking dividends. Confirm with the

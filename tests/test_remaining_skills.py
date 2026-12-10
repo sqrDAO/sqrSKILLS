@@ -13,7 +13,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -279,22 +279,82 @@ class NearbyPlacesTests(unittest.TestCase):
 class LumaTests(unittest.TestCase):
     def test_current_routes_and_payload_names_are_used(self):
         calls = []
-        with patch.object(LUMA, "api_get", side_effect=lambda path, params=None: calls.append((path, params)) or {}):
+        with patch.object(LUMA, "api_get", side_effect=lambda path, params=None: calls.append((path, params)) or {}), \
+                contextlib.redirect_stdout(io.StringIO()):
             LUMA.cmd_get_self(None)
             LUMA.cmd_get_calendar(None)
             LUMA.cmd_get_event(type("Args", (), {"api_id": "evt-1"})())
             LUMA.cmd_get_guests(type("Args", (), {"event_api_id": "evt-1", "pagination_cursor": None})())
-        self.assertEqual("/v1/users/get-self", calls[0][0])
+        self.assertEqual("/v1/api-keys/get-self", calls[0][0])
         self.assertEqual("/v1/calendars/get", calls[1][0])
         self.assertEqual(("/v1/events/get", {"event_id": "evt-1"}), calls[2])
         self.assertEqual(("/v1/events/guests/list", {"event_id": "evt-1"}), calls[3])
+
+    def test_get_self_uses_api_key_endpoint_over_http(self):
+        key_self = {"id": "apik-1", "scope": {"type": "calendar", "calendar": {"id": "cal-1"}}}
+        response = MagicMock()
+        response.__enter__.return_value.read.return_value = json.dumps(key_self).encode()
+        with patch.dict(os.environ, {"LUMA_API_KEY": "fixture"}), \
+                patch("urllib.request.urlopen", return_value=response) as urlopen, \
+                contextlib.redirect_stdout(io.StringIO()) as output:
+            LUMA.cmd_get_self(None)
+        request = urlopen.call_args[0][0]
+        self.assertEqual("https://public-api.luma.com/v1/api-keys/get-self", request.full_url)
+        self.assertEqual("fixture", request.get_header("X-luma-api-key"))
+        self.assertEqual(key_self, json.loads(output.getvalue()))
+
+    def test_event_id_prefers_id_and_falls_back_to_api_id(self):
+        self.assertEqual("evt-new", LUMA.event_id({"id": "evt-new", "api_id": "evt-old"}))
+        self.assertEqual("evt-old", LUMA.event_id({"api_id": "evt-old"}))
+        self.assertEqual("evt-nested", LUMA.event_id({"event": {"api_id": "evt-nested"}}))
+        self.assertIsNone(LUMA.event_id({"name": "no id"}))
+        self.assertIsNone(LUMA.event_id(None))
+
+    def run_cmd(self, func, args, fake):
+        target = "api_post" if func is LUMA.cmd_create_event else "api_get"
+        with patch.object(LUMA, target, return_value=fake), \
+                contextlib.redirect_stdout(io.StringIO()) as output:
+            func(args)
+        return json.loads(output.getvalue())
+
+    def test_event_outputs_always_carry_id(self):
+        listed = self.run_cmd(
+            LUMA.cmd_list_events,
+            type("Args", (), {"after": None, "before": None, "pagination_cursor": None})(),
+            {"entries": [{"id": "evt-1"}, {"api_id": "evt-2"}, {"event": {"api_id": "evt-3"}}], "has_more": False},
+        )
+        self.assertEqual(["evt-1", "evt-2", "evt-3"], [entry["id"] for entry in listed["entries"]])
+        self.assertEqual("evt-2", listed["entries"][1]["api_id"])
+        got = self.run_cmd(LUMA.cmd_get_event, type("Args", (), {"api_id": "evt-4"})(), {"api_id": "evt-4"})
+        self.assertEqual("evt-4", got["id"])
+        created = self.run_cmd(
+            LUMA.cmd_create_event,
+            type("Args", (), {"name": "n", "start_at": "s", "timezone": "UTC", "end_at": None,
+                              "description": "**hi**", "geo_address_json": None, "url": None})(),
+            {"id": "evt-5"},
+        )
+        self.assertEqual({"id": "evt-5"}, created)
+
+    def test_create_event_sends_markdown_description(self):
+        with patch.object(LUMA, "api_post", return_value={"id": "evt-6"}) as post, \
+                contextlib.redirect_stdout(io.StringIO()):
+            LUMA.cmd_create_event(type("Args", (), {
+                "name": "n", "start_at": "s", "timezone": "UTC", "end_at": None, "description": "**hi**",
+                "geo_address_json": '{"type":"lookup","query":"Da Nang"}', "url": "builder-night",
+            })())
+        path, body = post.call_args[0]
+        self.assertEqual("/v1/events/create", path)
+        self.assertEqual("**hi**", body["description_md"])
+        self.assertNotIn("description", body)
+        self.assertEqual({"type": "lookup", "query": "Da Nang"}, body["geo_address_json"])
+        self.assertEqual("builder-night", body["slug"])
 
     def test_transport_errors_are_json(self):
         with patch.dict(os.environ, {"LUMA_API_KEY": "fixture"}), \
                 patch("urllib.request.urlopen", side_effect=OSError("offline")), \
                 contextlib.redirect_stdout(io.StringIO()) as output:
             with self.assertRaises(SystemExit) as raised:
-                LUMA.api_get("/v1/users/get-self")
+                LUMA.api_get("/v1/api-keys/get-self")
         self.assertEqual(1, raised.exception.code)
         self.assertEqual("offline", json.loads(output.getvalue())["error"]["error"])
 
