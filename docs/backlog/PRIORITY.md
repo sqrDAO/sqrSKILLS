@@ -27,6 +27,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `singapore-company-ops` — new prompt-only skill imported from the user-supplied
+  archive: Singapore filing readiness, handovers, director balance reconciliation
+  and transaction evidence, with ACRA/IRAS checks routed to current guidance (#94).
+  User approved completion.
 - `env-tables` — the README and AGENTS.md per-skill environment tables disagreed
   with each other and with the scripts: tokens marked required that the scripts
   treat as optional, variables the scripts read left out, and no AGENTS.md row for
