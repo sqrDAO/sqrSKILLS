@@ -1,6 +1,6 @@
 ---
 name: web3-legal-agreements
-version: 0.1.1
+version: 0.1.2
 description: "Web3 and crypto investment instruments and the platform, program and escrow terms around them: SAFE and post-money SAFE, SAFT, token warrant, token side letter, Token Purchase or Sale Agreement (TPA/TSA), convertible note or bond, token term sheet, investor side letter, advisor or token grant, any Terms of Service, participation or grant agreement with escrow, forfeiture, clawback or slashing. Structure, draft, review, redline, compare. Trigger without the word legal: how should we structure this round, is this a SAFE or a SAFT, which instrument pre-TGE, redline this term sheet, is this forfeiture enforceable, is this token a security. Also entity/jurisdiction structuring (Delaware, Singapore, BVI, Cayman, St. Vincent, foundation vs DevCo) and securities framing. Boundary: when the counterparty, signer or governing law is Vietnamese, the local-law form, seal, formalities and domestic Vietnamese tax need local-law review (vietnam-legal-advisor when available); instrument structuring stays here."
 allowed-tools:
   - Read

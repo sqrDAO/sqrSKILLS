@@ -1,6 +1,6 @@
 ---
 name: vietnam-legal-advisor
-version: 0.2.1
+version: 0.2.2
 description: "Draft, review, explain, and structure DOMESTIC Vietnamese legal documents and the local-law approach around them: company formation and changes (LLC charter, business registration, capital transfer, rep office, power of attorney), labor and HR (labor contract, probation, termination, severance, social insurance), commercial contracts (service/consulting HDDV, cooperation agreements, MOUs), contract execution and close-out (bien ban nghiem thu, phu luc adjusting value or scope, cong van de nghi thanh toan, milestone evidence), the form (the thuc) of anything a director signs and seals, tax (PIT withholding, contractor-vs-employee risk, VAT, e-invoice), and the Da Nang tax-exemption confirmation for innovative startups, semiconductor and AI firms (Nghi quyet 24/2026/NQ-HDND, So KH&CN). Use WHENEVER the user has a Vietnamese-law document or question, even if they do not say \"legal\": draft a service contract, review a hop dong, terminate an employee, close out a milestone, adjust a contract value by phu luc, request a tranche payment, no room for the seal, does my Da Nang startup or AI company qualify for the tax exemption. Counterpart to web3-legal-agreements, which owns crypto."
 allowed-tools:
   - Read

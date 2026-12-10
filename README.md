@@ -2,7 +2,7 @@
 
 [![Install via skills.sh](https://img.shields.io/badge/skills.sh-install-green)](https://skills.sh/sqrdao/sqrSKILLS)
 
-Open-source [Agent Skills](https://agentskills.io/home) published by [sqrDAO](https://sqrdao.com). Covers Telegram integration, YouAI public info, location search, personal knowledge management, Luma events, Vietnam visa checks, Vietnam crypto regulation briefings, Web3 builder opportunities, business-model and go-to-market planning, Web3 investment agreements and deal structuring, domestic Vietnamese legal drafting and review, and skill auditing and evolution.
+Open-source [Agent Skills](https://agentskills.io/home) published by [sqrDAO](https://sqrdao.com). Covers Telegram integration, YouAI public info, location search, personal knowledge management, Luma events, Vietnam visa checks, Vietnam crypto regulation briefings, Web3 builder opportunities, business-model and go-to-market planning, Web3 investment agreements and deal structuring, domestic Vietnamese legal drafting and review, Singapore company operations, and skill auditing and evolution.
 
 ## Installation
 
@@ -25,6 +25,7 @@ npx skills add sqrdao/sqrSKILLS@luma-calendar
 npx skills add sqrdao/sqrSKILLS@web3-opportunities
 npx skills add sqrdao/sqrSKILLS@business-model-to-market
 npx skills add sqrdao/sqrSKILLS@web3-legal-agreements
+npx skills add sqrdao/sqrSKILLS@singapore-company-ops
 npx skills add sqrdao/sqrSKILLS@skill-evolution
 npx skills add sqrdao/sqrSKILLS@public-info
 ```
@@ -47,6 +48,7 @@ npx skills add sqrdao/sqrSKILLS@public-info
 - [**business-model-to-market**](./business-model-to-market/) — Take a venture from a blank page to closed deals: opportunity brainstorms and weighted decision matrices, the nine-block Business Model Canvas, mission, ICP and buyer personas, sales methodologies (BANT, MEDDIC/MEDDPICC, Value Selling, Challenger), the 8-stage sales cycle, cold outreach, objection handling, and Web3 partnership goal matrices. Emits an 11-tab spreadsheet deliverable (needs `openpyxl`). Formerly `gtm-playbook`.
 
 - [**web3-legal-agreements**](./web3-legal-agreements/) — Structure, draft, review, redline, and compare Web3 investment agreements (SAFE, SAFT, token warrants, and side letters), plus escrow, forfeiture, and platform terms. Includes references in `references/`, a review checklist, and a ToS scaffold. Drafting support for counsel review; legal and market assertions require primary-source verification; includes a dated US source register and jurisdiction-specific review guidance.
+- [**singapore-company-ops**](./singapore-company-ops/) — Run a Singapore private limited company's operations from evidence: annual close and filing readiness (accounts, AGM, Annual Return, corporate tax), GST and cross-border supplies, officer, ownership and corporate-service-provider changes, director balance reconciliation, multi-currency bank feeds, and trade and KYC paperwork. Prompt-only; current obligations are checked against ACRA and IRAS guidance, and nothing is sent, signed, posted, paid or filed without authorization.
 
 - [**skill-evolution**](./skill-evolution/) — Audit, build, and improve agent skills using raw traces, a persistent author wiki, and validation gates. Prompt-only: includes evaluation design and harness fault checks; no toolkit or runner is bundled.
 
@@ -57,19 +59,20 @@ npx skills add sqrdao/sqrSKILLS@public-info
 
 | Skill | Required | Optional |
 |-------|----------|----------|
-| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
-| list-telegram-chats | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` (reads local session state when set); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
+| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state for group discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
+| list-telegram-chats | — | `TELEGRAM_BOT_TOKEN` or `NANOBOT_CONFIG` (chat names; omitted without a token); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
 | public-info | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (all set by the YouAI runtime) | — |
-| nearby-places-search | `GOOGLE_PLACES_API_KEY` | — |
+| nearby-places-search | `GOOGLE_PLACES_API_KEY` (or a `.google-places.env` file in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` (workspace for `MEMORY.md` coordinates and the key file) |
 | llm-wiki | — | `WIKI_DIR` (defaults to `./wiki/`) |
 | vietnam-visa-check | — | — |
 | vietnam-legal-advisor | Web search/fetch for current-law verification; no environment variables | Document tools for Word/PDF rendering; companion skills when available |
-| vietnam-crypto-radar | — | — |
-| telegram-group-summary | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` |
+| vietnam-crypto-radar | Web search/fetch for live research; no environment variables | — |
+| telegram-group-summary | — | `OPENCLAW_STATE_DIR` (raw Telegram JSON/JSONL history, read first); `TELEGRAM_BOT_TOKEN` (Bot API fallback) |
 | luma-calendar | `LUMA_API_KEY` | — |
 | web3-opportunities | — | — |
 | business-model-to-market | — | — (spreadsheet output needs the `openpyxl` Python package) |
 | web3-legal-agreements | Web search/fetch for current-law verification; no environment variables | Companion legal/spreadsheet skills, when available |
+| singapore-company-ops | Web search/fetch for current ACRA and IRAS guidance; no environment variables | — |
 | skill-evolution | Local file tools; no environment variables for audits | Existing evaluation harness and agent runner for measured gates; external toolkit is not bundled |
 
 Set these through your agent's environment/configuration mechanism (for example a shell profile, project `.env`, Claude Code env file, Codex environment, Hermes/OpenClaw config, or your runtime's equivalent).

@@ -32,6 +32,27 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `singapore-company-ops` — new prompt-only skill imported from the user-supplied
+  archive: Singapore filing readiness, handovers, director balance reconciliation
+  and transaction evidence, with ACRA/IRAS checks routed to current guidance (#94).
+  User approved completion.
+- `env-tables` — the README and AGENTS.md per-skill environment tables disagreed
+  with each other and with the scripts: tokens marked required that the scripts
+  treat as optional, variables the scripts read left out, and no AGENTS.md row for
+  `web3-opportunities` (#99). Docs only (#101). User approved completion.
+- `luma-calendar-api-refresh` — `get-self` called `/v1/users/get-self`, which Luma
+  deprecated for API keys; moved to `/v1/api-keys/get-self`, made `id` (falling back
+  to `api_id`) the event ID, and corrected the Markdown, venue and key-scope docs
+  (#97, #100). User approved completion.
+- `legal-advisor-2026-payroll-caps` — `vietnam-legal-advisor` quoted the SI/HI cap
+  and union-dues cap from before the 1 Jul 2026 base-salary rise, union dues at 1%
+  instead of 0.5%, and had no 1 Jan 2027 minimum wages. Re-verified and anchored;
+  Decree 399/2026 figures added beside Decree 293's (#95, #103). User approved
+  completion.
+- `web3-legal-mica-clarity` — `web3-legal-agreements` 0.1.2: MiCA's CASP
+  transitional periods ended 1 Jul 2026 (ESMA), and the CLARITY record now
+  carries the May 2026 Banking markup and the failed 15 Sep 2026 cloture vote
+  (#98, #102). User approved completion.
 - `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces its
   public info on the owner's request, through YouAI's gateway-token endpoints
   (sqrDAO/YouAI#422). Two scripts, so the write always asks for approval (#92).
