@@ -25,6 +25,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `web3-legal-mica-clarity` — `web3-legal-agreements` 0.1.2: MiCA's CASP
+   transitional periods ended 1 Jul 2026 (ESMA), and the CLARITY record now
+   carries the May 2026 Banking markup and the failed 15 Sep 2026 cloture vote
+   (#98).
+
 ## Recently shipped
 
 - `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces its

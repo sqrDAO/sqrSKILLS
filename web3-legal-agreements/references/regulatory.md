@@ -44,7 +44,8 @@ resale/transfer restrictions, and jurisdictions. Investigate Regulation D 506(b)
 506(c), and Regulation S where relevant; do not infer compliance from an investor's
 nationality or from delaying delivery. Verify the current conditions from primary text.
 
-**Dated US source register (checked 2026-09-11; not a blanket current-law opinion).**
+**Dated US source register (checked 2026-09-11 unless an entry gives its own date;
+not a blanket current-law opinion).**
 - The January 28, 2026 statement concerns tokenized securities and is staff guidance:
   `https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities`.
 - The broader SEC interpretation with accompanying CFTC guidance was issued March 17,
@@ -57,10 +58,18 @@ nationality or from delaying delivery. Verify the current conditions from primar
   after implementing final regulations; other provisions have separate timing.
   Verify those regulations and the provision at issue before calling a duty operative:
   `https://www.congress.gov/bill/119th-congress/senate-bill/1582/text`.
-- CLARITY is a legislative-status check, not an assumed exemption. The retrieved
-  Congress record shows House passage and Senate referral, not enactment; it may
-  lag subsequent action, so verify live status before use:
-  `https://www.congress.gov/bill/119th-congress/house-bill/3633`.
+- CLARITY (Digital Asset Market Clarity Act, H.R. 3633) is a legislative-status
+  check, not an assumed exemption. It is not enacted (checked 2026-12-10). The
+  Congress record shows House passage (July 17, 2025, 294-134), Senate referral
+  to Banking (September 18, 2025), Banking ordering it reported with an amendment
+  in the nature of a substitute (May 14, 2026; the 15-9 committee tally is
+  REPORTED, from press coverage and the chairman's release), the report and
+  placement on the calendar (June 1, 2026), and a failed cloture vote on the
+  motion to proceed (September 15, 2026, 49-50, Record Vote No. 234). A motion
+  to reconsider that vote was entered the same day; that is the latest recorded
+  action, so the bill can return to the floor. Verify live status before use:
+  `https://www.congress.gov/bill/119th-congress/house-bill/3633/all-actions` and
+  `https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.xml`.
 
 Keep enacted law, operative provisions, agency interpretations, staff guidance,
 and proposals distinct. The source dates above do not establish that later rules
@@ -68,13 +77,33 @@ or amendments have been exhaustively checked.
 
 ## European Union: MiCA
 
-The Markets in Crypto-Assets Regulation (MiCA) is the EU's comprehensive
-framework, in force with transitional (grandfathering) periods running into 2026
-for some service providers. It classifies crypto-assets (including
-asset-referenced tokens and e-money tokens), sets issuer and service-provider
-obligations, requires white-paper disclosures, and licenses crypto-asset service
-providers (CASPs). A raise touching EU issuers, service providers, or investors
-should be checked against MiCA classification and white-paper duties.
+The Markets in Crypto-Assets Regulation (MiCA, Regulation (EU) 2023/1114,
+`https://eur-lex.europa.eu/eli/reg/2023/1114/oj`) is the EU's comprehensive
+framework. It classifies crypto-assets (including asset-referenced tokens and
+e-money tokens), sets issuer and service-provider obligations, requires
+white-paper disclosures, and licenses crypto-asset service providers (CASPs).
+A raise touching EU issuers, service providers, or investors should be checked
+against MiCA classification and white-paper duties.
+
+**Transitional periods are over (checked 2026-12-10).** The CASP transitional
+(grandfathering) period expired across the EU on July 1, 2026, and earlier in
+Member States that shortened it. ESMA's position is that any entity providing
+crypto-asset services to EU clients without MiCA authorization is now in breach
+and had to have implemented its wind-down plan by that date; unauthorized CASPs
+may only act to let clients sell, transfer, or close positions. Entities
+established outside the EU may not provide MiCA services to EU clients or
+solicit them, including business to business, outside the narrow
+reverse-solicitation exception. Sources: ESMA statement of April 17, 2026
+(ESMA75-113276571-1679),
+`https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf`,
+and ESMA public statement of June 23, 2026 (ESMA75-113276571-1710),
+`https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf`.
+
+So grandfathering is no longer a structuring assumption. For any counterparty,
+exchange, custodian, or launch platform that serves EU clients, confirm it is
+listed as authorized in ESMA's interim MiCA register, and identify the specific
+authorized EU legal entity in the contract; MiCA protections do not extend to
+other group entities or non-EU affiliates.
 
 ## Singapore and Asia-Pacific
 
