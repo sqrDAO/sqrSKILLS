@@ -27,6 +27,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `legal-advisor-2026-payroll-caps` — `vietnam-legal-advisor` quoted the SI/HI cap
+  and union-dues cap from before the 1 Jul 2026 base-salary rise, union dues at 1%
+  instead of 0.5%, and had no 1 Jan 2027 minimum wages. Re-verified and anchored;
+  Decree 399/2026 figures added beside Decree 293's (#95, #103). User approved
+  completion.
 - `web3-legal-mica-clarity` — `web3-legal-agreements` 0.1.2: MiCA's CASP
   transitional periods ended 1 Jul 2026 (ESMA), and the CLARITY record now
   carries the May 2026 Banking markup and the failed 15 Sep 2026 cloture vote
