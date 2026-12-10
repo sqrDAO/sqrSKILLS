@@ -25,6 +25,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `env-tables` — the README and AGENTS.md per-skill environment tables
+   disagreed with each other and with the scripts: tokens marked required that
+   the scripts treat as optional, variables the scripts read left out, and no
+   AGENTS.md row for `web3-opportunities` (#99). Docs only.
+
 ## Recently shipped
 
 - `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces its

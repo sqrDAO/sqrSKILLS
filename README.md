@@ -57,15 +57,15 @@ npx skills add sqrdao/sqrSKILLS@public-info
 
 | Skill | Required | Optional |
 |-------|----------|----------|
-| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
-| list-telegram-chats | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` (reads local session state when set); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
+| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state for group discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
+| list-telegram-chats | — | `TELEGRAM_BOT_TOKEN` or `NANOBOT_CONFIG` (chat names; omitted without a token); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
 | public-info | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (all set by the YouAI runtime) | — |
-| nearby-places-search | `GOOGLE_PLACES_API_KEY` | — |
+| nearby-places-search | `GOOGLE_PLACES_API_KEY` (or a `.google-places.env` file in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` (workspace for `MEMORY.md` coordinates and the key file) |
 | llm-wiki | — | `WIKI_DIR` (defaults to `./wiki/`) |
 | vietnam-visa-check | — | — |
 | vietnam-legal-advisor | Web search/fetch for current-law verification; no environment variables | Document tools for Word/PDF rendering; companion skills when available |
-| vietnam-crypto-radar | — | — |
-| telegram-group-summary | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_STATE_DIR` |
+| vietnam-crypto-radar | Web search/fetch for live research; no environment variables | — |
+| telegram-group-summary | — | `OPENCLAW_STATE_DIR` (raw Telegram JSON/JSONL history, read first); `TELEGRAM_BOT_TOKEN` (Bot API fallback) |
 | luma-calendar | `LUMA_API_KEY` | — |
 | web3-opportunities | — | — |
 | business-model-to-market | — | — (spreadsheet output needs the `openpyxl` Python package) |
