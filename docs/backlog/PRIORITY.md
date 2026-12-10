@@ -27,6 +27,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `env-tables` — the README and AGENTS.md per-skill environment tables disagreed
+  with each other and with the scripts: tokens marked required that the scripts
+  treat as optional, variables the scripts read left out, and no AGENTS.md row for
+  `web3-opportunities` (#99). Docs only (#101). User approved completion.
 - `luma-calendar-api-refresh` — `get-self` called `/v1/users/get-self`, which Luma
   deprecated for API keys; moved to `/v1/api-keys/get-self`, made `id` (falling back
   to `api_id`) the event ID, and corrected the Markdown, venue and key-scope docs
