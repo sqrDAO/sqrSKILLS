@@ -261,6 +261,15 @@ jobs:
         uses: actions/checkout@v5
         with:
           persist-credentials: false
+      # Picks the entries the leg re-checks, deterministically. Oldest
+      # `last_verified` alone never picked an entry whose deadline passed
+      # between refreshes, so Alliance DAO, HUST and Draper read open weeks
+      # after their deadlines (#96). Lapsed dates go first.
+      - name: Pick web3 entries to re-check
+        id: web3_queue
+        run: |
+          python3 scripts/refresh_queue.py web3-opportunities/data/web3_opportunities.json \
+            --limit 15 --github-output "$GITHUB_OUTPUT"
       - name: Refresh web3-opportunities
         id: leg_web3
         timeout-minutes: 35
@@ -288,11 +297,18 @@ jobs:
             later workflow step packages your changes into a pull request.
 
             - Read data/web3_opportunities.json and references/sources.md.
-            - Re-check AT MOST 15 entries this run: those with the oldest
-              `last_verified` first, and among equal dates the `open`,
-              `rolling` and `cohort-based` ones before `closed`. The rest
-              wait for next week. A full sweep no longer fits the time limit,
-              and a run that times out ships nothing at all.
+            - Re-check exactly these entries this run, in this order, and
+              no others: ${{ steps.web3_queue.outputs.queue }}. A script
+              picked them: first every `open`, `rolling` or `cohort-based`
+              entry whose notes name a date that has passed since its
+              `last_verified`, then the oldest `last_verified`. The rest wait
+              for next week. A full sweep no longer fits the time limit, and a
+              run that times out ships nothing at all.
+            - These entries name a date that has passed since they were last
+              checked (id, first lapsed date): ${{ steps.web3_queue.outputs.lapsed }}.
+              For each, find the program's current round, cohort or event and
+              its dates. If the source shows none, apply the `unknown` rule
+              below. Never leave a passed date reading as upcoming or open.
             - Live-verify the time-sensitive fields (status, cadence,
               typical_check_or_prize, deadlines). Update changed entries and
               their per-entry `last_verified` to today; update the top-level

@@ -243,6 +243,12 @@ That is not hypothetical; it is why #47 was closed rather than merged on
 1 September 2026. Verify with `git merge-tree --write-tree origin/main <branch>`
 before merging any refresh branch whose content has landed by another route.
 
+The web3 leg re-checks a capped number of roster entries per run, and
+`scripts/refresh_queue.py` picks them before the leg starts: first every open,
+rolling or cohort-based entry whose notes name a date that has passed since its
+`last_verified`, then the oldest `last_verified`. Oldest-first alone never picked
+an entry whose deadline passed between refreshes (#96).
+
 Weekly research legs run on separate runners and publish outputs only after success.
 A separate packaging job imports only allowed data files and version-only PATCH
 changes through `scripts/collect_refresh.py`. Malformed outputs reject only their
