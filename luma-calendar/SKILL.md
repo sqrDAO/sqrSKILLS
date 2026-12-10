@@ -1,6 +1,6 @@
 ---
 name: luma-calendar
-version: 0.1.3
+version: 0.2.0
 description: |
   Manage Luma events and guests via the Luma public API. Use this skill whenever
   the user asks to list, create, or view Luma events; check who registered for an
@@ -18,7 +18,7 @@ metadata:
 
 # Luma Calendar
 
-Manage Luma events and guests using the [Luma public API](https://docs.luma.com/reference). Requires a `LUMA_API_KEY` environment variable — get yours from your Luma calendar settings.
+Manage Luma events and guests using the [Luma public API](https://docs.luma.com/reference). Requires a `LUMA_API_KEY` environment variable — get yours from your Luma calendar or organization settings.
 
 ## When to Use
 
@@ -41,7 +41,7 @@ python3 "$SKILL_DIR/scripts/luma_calendar.py" <subcommand> [options]
 
 | Subcommand | Description |
 |---|---|
-| `get-self` | Verify credentials and get authenticated user profile |
+| `get-self` | Verify the API key: its scope, the calendar it acts on, and the user it acts as |
 | `get-calendar` | Get calendar details (name, slug, description) |
 | `list-events` | List events on the calendar |
 | `get-event` | Get full details of a specific event |
@@ -97,9 +97,9 @@ python3 "$SKILL_DIR/scripts/luma_calendar.py" add-guests \
 | `--start-at` | Yes | Start time (ISO 8601, e.g. `2026-06-01T10:00:00Z`) |
 | `--end-at` | No | End time (ISO 8601) |
 | `--timezone` | Yes | IANA timezone name (e.g. `Asia/Ho_Chi_Minh`, `America/New_York`) |
-| `--description` | No | Event description (plain text or HTML) |
-| `--geo-address-json` | No | Venue address as a JSON object, e.g. `{"type":"manual","address":"123 Main St, Hanoi, VN"}` |
-| `--url` | No | Custom URL slug for the event page |
+| `--description` | No | Event description in Markdown (sent as `description_md`) |
+| `--geo-address-json` | No | Venue as a JSON object, one of: `{"type":"manual","address":"123 Main St, Hanoi, VN"}`, `{"type":"google","place_id":"<Google Places ID>"}`, or `{"type":"lookup","query":"<text to search on Google Maps>"}` |
+| `--url` | No | Custom URL slug for the event page (3-50 characters). Creation fails if the slug is taken |
 
 ### Parameters: `get-guests` / `add-guests`
 
@@ -113,13 +113,19 @@ python3 "$SKILL_DIR/scripts/luma_calendar.py" add-guests \
 
 All subcommands print a JSON object to stdout. Key fields:
 
-- `get-calendar` / `get-event`: returns the object directly with fields like `api_id`/`event_id`, `name`, `start_at`, `slug`
+- `get-self`: returns the key's `id`, `name`, `masked_key`, `scope` (`{"type":"calendar","calendar":{...}}` or `{"type":"organization","organization":{...}}`), `calendar` (the calendar this request acts on), and `acting_user`
+- `get-calendar` / `get-event`: returns the object directly with fields like `id` and `name` (events also carry `start_at`, `end_at`, `timezone`, `url`)
 - `list-events`: returns `{"entries": [...], "has_more": bool, "next_cursor": "..."}`
 - `get-guests`: returns `{"entries": [...], "has_more": bool, "next_cursor": "..."}`
-- `add-guests` / `create-event`: returns the created/updated resource
+- `create-event`: returns `{"id": "evt-..."}`. Call `get-event --api-id <id>` for the event URL and details
+- `add-guests`: returns the updated resource
+
+Read an event's ID from `id`. Luma has deprecated `api_id` in favor of `id`; the script copies `api_id` into `id` when an older response carries only `api_id`, so `id` is always the field to read.
 
 On HTTP, transport, credential, or decoding error, prints a structured JSON error and exits with code 1.
 
 ## Prerequisites
 
-`LUMA_API_KEY` must be set as an environment variable. API keys are scoped to a single calendar — get yours from your Luma calendar's API settings page.
+`LUMA_API_KEY` must be set as an environment variable. A key is either a calendar key (a personal or team calendar) or an organization key (every calendar in the organization). Run `get-self` to see which one you have and which calendar it acts on.
+
+Events created with a team calendar or organization key have no host, so nobody is notified about registrations (guests still get their confirmations). Tell the user to add a host in Luma (or via Luma's `/v1/events/hosts/add` endpoint) when that matters.

@@ -307,13 +307,14 @@ Required sections are **Goal**, **Files**, **Acceptance**, and **Verify**.
 
 | Skill | Required Env Vars | Optional Env Vars |
 |-------|-------------------|-------------------|
-| `nearby-places-search` | `GOOGLE_PLACES_API_KEY` | `OPENCLAW_WORKSPACE_DIR` |
+| `nearby-places-search` | `GOOGLE_PLACES_API_KEY` (or `.google-places.env` in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` |
 | `telegram-send` | `TELEGRAM_BOT_TOKEN` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN`, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` |
-| `list-telegram-chats` | `TELEGRAM_BOT_TOKEN` for name resolution | `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` |
-| `telegram-group-summary` | `TELEGRAM_BOT_TOKEN` for Bot API fallback | `OPENCLAW_STATE_DIR` |
+| `list-telegram-chats` | None | `TELEGRAM_BOT_TOKEN` for name resolution, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` |
+| `telegram-group-summary` | None | `OPENCLAW_STATE_DIR`, `TELEGRAM_BOT_TOKEN` for Bot API fallback |
 | `public-info` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` | None |
 | `llm-wiki` | None | `WIKI_DIR` |
 | `vietnam-visa-check` | None | None |
+| `web3-opportunities` | None | None |
 | `vietnam-legal-advisor` | Web access or equivalent research tools for current-law verification | None |
 | `vietnam-crypto-radar` | Web access or equivalent research tools | None |
 | `luma-calendar` | `LUMA_API_KEY` | None |
