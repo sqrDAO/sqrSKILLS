@@ -32,6 +32,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `web3-legal-mica-clarity` — `web3-legal-agreements` 0.1.2: MiCA's CASP
+  transitional periods ended 1 Jul 2026 (ESMA), and the CLARITY record now
+  carries the May 2026 Banking markup and the failed 15 Sep 2026 cloture vote
+  (#98, #102). User approved completion.
 - `public-info-skill` — new `public-info` skill: a YouAI agent reads and replaces its
   public info on the owner's request, through YouAI's gateway-token endpoints
   (sqrDAO/YouAI#422). Two scripts, so the write always asks for approval (#92).
