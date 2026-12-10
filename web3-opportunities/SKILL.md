@@ -1,6 +1,6 @@
 ---
 name: web3-opportunities
-version: 0.2.29
+version: 0.2.30
 description: |
   Catalog and surface funding and launch opportunities for Web3 builders and founders —
   accelerators, incubators, grants, hackathons, bounties, retroactive funding,

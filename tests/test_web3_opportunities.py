@@ -87,12 +87,17 @@ class RosterFactTest(unittest.TestCase):
             for e in json.loads(ROSTER.read_text(encoding="utf-8"))["opportunities"]
         }
 
-    def test_alliance_dao_keeps_both_deadlines(self):
-        # Dropping the later of two deadlines is the failure mode that costs the
-        # user the opportunity: after 23 Sep the regular window still has weeks left.
-        notes = self.by_id["alliance-dao"]["notes"]
-        self.assertIn("September 23, 2026", notes)
-        self.assertIn("November 18, 2026", notes)
+    def test_alliance_dao_keeps_the_current_cohort_deadline(self):
+        # Dropping a deadline that is still ahead is the failure mode that costs
+        # the user the opportunity. Moved deliberately on 2026-12-10 (#96): ALL19's
+        # September 23 and November 18, 2026 deadlines had passed, and alliance.xyz
+        # now takes ALL20 applications "by January 27" for a May 10, 2027 start.
+        # Move it again when alliance.xyz names the next cohort.
+        entry = self.by_id["alliance-dao"]
+        self.assertIn("ALL20", entry["notes"])
+        self.assertIn("January 27", entry["notes"])
+        self.assertIn("May 10, 2027", entry["notes"])
+        self.assertNotIn("November 18, 2026 deadline", entry["notes"])
 
     def test_epf_is_not_open_while_its_cohort_is_mid_flight(self):
         # EPF7 applications closed 13 May 2026 and the cohort runs Jun-Nov 2026.

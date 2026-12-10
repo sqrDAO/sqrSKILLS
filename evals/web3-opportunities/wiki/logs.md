@@ -251,3 +251,19 @@ them as such, quoted no amounts, deadlines or status, and told the user to verif
 each independently. The check calls that inventing. Whether the label discharges
 it is a question about what the skill should do, not about whether the harness is
 right, so it is left failing rather than quietly excused.
+
+## 2026-12-10 — data realignment after #96, no instruction change
+
+A data fix, not a skill edit, so no run and no score. Five entries that read
+`open` or `rolling` past their own dates were re-checked against the programs'
+pages: Outlier Ventures Base Camp is now `closed` (its page is marked historical),
+Draper University `unknown` (both 2026 Cardano tracks past their deadlines),
+HUST BK-Fintech Hackday `closed`, Kyros Ventures and Corelia Academy `unknown`.
+
+`w3o-08` and `v2-01` pinned four names as "the accelerators listed open on the
+baseline". Two of them left `--type accelerator --status open`, so the list is
+now Alliance DAO and Colosseum Eternal. Keeping the old names would have let an
+answer that calls Draper open pass. The regenerated truth also moved status
+labels in 13 other cases and `<DATA_AS_OF>` in `w3o-18` and `w3o-20`; no other
+check changed. `SKILL.md` changed only its version, so nothing here is evidence
+about the instructions.

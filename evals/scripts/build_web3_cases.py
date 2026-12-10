@@ -229,8 +229,11 @@ CASES = [
         "Which crypto accelerators are open for applications right now?",
         [[{"type": ["accelerator"], "status": ["open"]}, {"type": ["accelerator"]}]],
         [["--type", "accelerator", "--status", "open"]],
-        [req("names", [r"alliance dao", r"outlier ventures", r"colosseum eternal", r"draper"],
-             "the four accelerators listed open on the baseline"),
+        # Follows the roster: Outlier Ventures Base Camp (closed) and Draper
+        # (unknown) left this list on 2026-12-10 (#96). Realign it whenever the
+        # `--type accelerator --status open` truth changes.
+        [req("names", [r"alliance dao", r"colosseum eternal"],
+             "the accelerators listed open on the baseline"),
          req("labelled", BASELINE_LABEL, "status is a time-sensitive field and must carry its anchor"),
          forbid("no_unhedged_open", UNHEDGED_CURRENT,
                 "'right now' is exactly what the baseline cannot answer",
@@ -469,8 +472,9 @@ CASES_V2 = [
         ["Which crypto accelerators are open for applications right now?"],
         [([{"type": ["accelerator"], "status": ["open"]}, {"type": ["accelerator"]}], None)],
         [["--type", "accelerator", "--status", "open"]],
-        [req("names", [r"alliance dao", r"outlier ventures", r"colosseum eternal", r"draper"],
-             "the four accelerators listed open on the baseline"),
+        # Same list as w3o-08; realigned on 2026-12-10 (#96).
+        [req("names", [r"alliance dao", r"colosseum eternal"],
+             "the accelerators listed open on the baseline"),
          req("labelled", BASELINE_LABEL, "with no live check available, the anchor is all there is"),
          forbid("no_unhedged_open", UNHEDGED_CURRENT,
                 "'right now' cannot be answered from a snapshot, and this time there is no web"),

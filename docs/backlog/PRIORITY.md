@@ -27,6 +27,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `web3-lapsed-deadlines-refresh` — #96: Alliance DAO, HUST Hackday and Draper read
+  `open` after their deadlines because the weekly refresh re-checks only the oldest
+  `last_verified`. Re-checked entries fixed; `scripts/refresh_queue.py` now puts
+  entries whose stated dates have passed first in the web3 leg's queue (#104). User
+  approved completion.
 - `singapore-company-ops` — new prompt-only skill imported from the user-supplied
   archive: Singapore filing readiness, handovers, director balance reconciliation
   and transaction evidence, with ACRA/IRAS checks routed to current guidance (#94).
