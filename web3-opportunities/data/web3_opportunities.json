@@ -1,7 +1,7 @@
 {
   "_meta": {
     "document_type": "structured_web3_opportunity_roster",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-14",
     "data_freshness": "Program existence, type, chain/ecosystem, region, and dilution posture are evergreen and verified through June 2026. TIME-SENSITIVE fields (application deadlines, open/closed cohort status, current prize pool / check size, cadence) are baseline snapshots and MUST be re-verified live before the user applies or acts.",
     "coverage": "Global. Every entry is region-tagged. Southeast Asia / Vietnam-relevant entries carry sea_relevant: true.",
     "schema_version": "1.1.0",
@@ -27,11 +27,11 @@
       "regions": ["global", "us", "remote"],
       "typical_check_or_prize": "$500,000 for 7% equity",
       "cadence": "cohort-based (periodic; US and London editions)",
-      "status": "cohort-based",
+      "status": "unknown",
       "url": "https://a16zcrypto.com/csx/",
-      "notes": "No 2026 cohort has been announced. The program remains active, but check the official page for the next cohort window.",
+      "notes": "No 2026 cohort has been announced. Checked 2026-12-14: a16zcrypto.com/csx/ redirects (301) to a16zfrontier.com/csx/, which shows no application status, cohort, deadline or investment terms, so the cohort-based status is unconfirmed. Check the official page for the next cohort window.",
       "sea_relevant": false,
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "alliance-dao",
@@ -75,11 +75,11 @@
       "regions": ["global", "us", "remote"],
       "typical_check_or_prize": "$150k - $250k investment",
       "cadence": "rolling",
-      "status": "closed",
+      "status": "unknown",
       "url": "https://tachyon.xyz/",
-      "notes": "Run by Consensys Mesh. Application reviews are paused until Fall 2026.",
+      "notes": "Run by Consensys Mesh. Application reviews are paused until Fall 2026. Checked 2026-12-14: the FAQ says applications are still accepted but review is paused 'until the fall' with no restart date, and that window has now passed, so the pause and status are unconfirmed. Terms conflict: the homepage shows $250,000, while the FAQ says $150,000 via SAFE plus token side letter for 4% equity.",
       "sea_relevant": false,
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "yzi-labs",
@@ -203,11 +203,11 @@
       "regions": ["global", "remote"],
       "typical_check_or_prize": "Varies by scope",
       "cadence": "periodic themed rounds (wishlist / RFPs)",
-      "status": "rolling",
+      "status": "unknown",
       "url": "https://esp.ethereum.foundation/",
-      "notes": "The ESP has moved away from open intake to a more targeted model with specific RFPs and rolling support. Check the wishlist for current opportunities.",
+      "notes": "The ESP has moved away from open intake to a more targeted model with specific RFPs and rolling support. Check the wishlist for current opportunities. Checked 2026-12-14: the page says support is offered through its Wishlist and RFPs and links to an applicants page, but shows no dated or open intake, so 'rolling' is unconfirmed.",
       "sea_relevant": false,
-      "last_verified": "2026-10-26"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "arbitrum-foundation-grants",
@@ -221,9 +221,9 @@
       "cadence": "rolling",
       "status": "closed",
       "url": "https://arbitrum.foundation/grants",
-      "notes": "Checked 2026-10-26: the main grant program is marked 'Program Complete'. A new program is 'Coming soon' with no opening date. Specialized grants shown as active, with no dates: Stablecoin Growth Program (USDG), Security Program (audit subsidies), Dune Credit Program, ArbiFuel (gas sponsorship), and Alchemy-Arbitrum (up to $500K credits for Orbit rollups). The earlier 'Gaming' grant was not seen on the page.",
+      "notes": "Checked 2026-10-26: the main grant program is marked 'Program Complete'. A new program is 'Coming soon' with no opening date. Specialized grants shown as active, with no dates: Stablecoin Growth Program (USDG), Security Program (audit subsidies), Dune Credit Program, ArbiFuel (gas sponsorship), and Alchemy-Arbitrum (up to $500K credits for Orbit rollups). The earlier 'Gaming' grant was not seen on the page. Checked 2026-12-14: the main program is still 'Program Complete' and the new program still reads 'Coming soon' with no opening date. The five specialized grants are still shown as active. Some inactive cards (Questbook, Pluralistic) carry 'Applications are now open' text that conflicts with their status, so do not treat those as open.",
       "sea_relevant": false,
-      "last_verified": "2026-10-26"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "optimism-grants",
@@ -397,9 +397,9 @@
       "cadence": "periodic grant rounds",
       "status": "closed",
       "url": "https://www.gitcoin.co/",
-      "notes": "The platform has transitioned to Gitcoin 3.0. As of 2026-10-12 the official site lists campaigns (Protocol Guild, TheDAO Security Fund, past rounds through GG24), no GG26 announcement and no application route, so no round is open to apply to. No live bounty board was found; a Bounties page appears only as a page in its mechanisms library, so do not describe bounties as active.",
+      "notes": "The platform has transitioned to Gitcoin 3.0. As of 2026-10-12 the official site lists campaigns (Protocol Guild, TheDAO Security Fund, past rounds through GG24), no GG26 announcement and no application route, so no round is open to apply to. No live bounty board was found; a Bounties page appears only as a page in its mechanisms library, so do not describe bounties as active. Checked 2026-12-14: still no open grant round, bounty or application route. TheDAO Security Fund and Protocol Guild show as 'Ongoing' campaigns, GG20 to GG24 appear only as navigation links, and GG25 is named without a page. None of these is an open call.",
       "sea_relevant": false,
-      "last_verified": "2026-10-12"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "immunefi",
@@ -413,9 +413,9 @@
       "cadence": "continuous",
       "status": "open",
       "url": "https://immunefi.com/",
-      "notes": "Continuous bug bounties are live on the official page (checked 2026-10-19), with no time-bound audit competition shown. The ENS Audit Competition submission deadline of September 14, 2026 has passed.",
+      "notes": "Continuous bug bounties are live on the official page (checked 2026-10-19), with no time-bound audit competition shown. The ENS Audit Competition submission deadline of September 14, 2026 has passed. Checked 2026-12-14: the homepage still points to its live Explore Bounties listing for continuous bounties and shows no time-bound audit competition with dates.",
       "sea_relevant": false,
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "optimism-retro-funding",
@@ -443,11 +443,11 @@
       "regions": ["global", "remote"],
       "typical_check_or_prize": "Streamed funds to open-source dependencies",
       "cadence": "continuous streaming",
-      "status": "open",
+      "status": "unknown",
       "url": "https://www.drips.network/",
-      "notes": "The protocol enables continuous funding. Specific partner programs have deadlines, e.g., Stellar Wave bounty cycles run monthly; Wave 8 concluded Aug 31, 2026. The homepage checked 2026-10-19 shows the app live but no current Wave with dates. A legacy Drips contract was exploited on July 14, 2026 \u2014 the main platform is operational, but treat legacy contracts with care.",
+      "notes": "The protocol enables continuous funding. Specific partner programs have deadlines, e.g., Stellar Wave bounty cycles run monthly; Wave 8 concluded Aug 31, 2026. The homepage checked 2026-10-19 shows the app live but no current Wave with dates. A legacy Drips contract was exploited on July 14, 2026 \u2014 the main platform is operational, but treat legacy contracts with care. Checked 2026-12-14: the homepage shows the Waves feature and past distributions (ENS Term 5, FIL-RetroPGF-2, Level Up winners) but no current Wave with dates, so the open status is unconfirmed.",
       "sea_relevant": false,
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "ethereum-protocol-fellowship",
@@ -539,11 +539,11 @@
       "regions": ["sea", "global"],
       "typical_check_or_prize": "Investment + enterprise/government partner access",
       "cadence": "cohort-based",
-      "status": "cohort-based",
+      "status": "unknown",
       "url": "https://tribex.co/",
-      "notes": "The Ignition AI Accelerator and a MedTech innovation program are active. The main Tribe Accelerator takes expressions of interest between cohorts. Check the website for the next general cohort.",
+      "notes": "The Ignition AI Accelerator and a MedTech innovation program are active. The main Tribe Accelerator takes expressions of interest between cohorts. Check the website for the next general cohort. Checked 2026-12-14: tribex.co lists the Ignition AI Accelerator, Tribe Accelerator and a Murata KUMIHIMO Tech Camp, but shows no general cohort, intake window or expression-of-interest route, so the cohort-based status is unconfirmed. A June 2026 MedTech press item is not linked to Tribe on the page.",
       "sea_relevant": true,
-      "last_verified": "2026-10-19"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "sqrdao-programs",
@@ -637,9 +637,9 @@
       "cadence": "annual",
       "status": "closed",
       "url": "https://www.rmit.edu.vn/",
-      "notes": "No announcement for a 2026 edition has been found. The dedicated domain has lapsed.",
+      "notes": "No announcement for a 2026 edition has been found. The dedicated domain has lapsed. Checked 2026-12-14: rmit.edu.vn mentions no FinTech Club or Hack-A-Venture edition for 2026 or 2027. Its 2026 dates are for a business plan competition and news items.",
       "sea_relevant": true,
-      "last_verified": "2026-10-26"
+      "last_verified": "2026-12-14"
     },
     {
       "id": "hust-bk-fintech-hackday",
@@ -733,9 +733,9 @@
       "cadence": "cohort-based",
       "status": "closed",
       "url": "https://www.forgeresidency.com/cohorts/2",
-      "notes": "Founder house within Edge City India for technical builders, not a chain-specific grant. Mandrem, Goa, October 11–November 1, 2026; deadline September 15 (end of day; timezone unspecified). No remote option. Official application FAQ says no equity, tuition or attendance fee; a place-holding deposit is refunded on arrival: https://www.forgeresidency.com/apply?cohort=2 . The discovery post's $150K grant pool and $200K AI credits were not confirmed on official pages.",
+      "notes": "Founder house within Edge City India for technical builders, not a chain-specific grant. Mandrem, Goa, October 11–November 1, 2026; deadline September 15 (end of day; timezone unspecified). No remote option. Official application FAQ says no equity, tuition or attendance fee; a place-holding deposit is refunded on arrival: https://www.forgeresidency.com/apply?cohort=2 . The discovery post's $150K grant pool and $200K AI credits were not confirmed on official pages. Checked 2026-12-14: forgeresidency.com/cohorts/2 redirects (308) to forge.inc/cohorts/2, which marks Alexandria (Cohort 2a, Mandrem, Goa, 11 Oct to 1 Nov 2026) complete with 'applications closed for now'. No deadline, cost or equity terms are shown there. Cohort 2b runs in Bengaluru 2 to 22 Nov 2026; its intake is not stated.",
       "sea_relevant": false,
-      "last_verified": "2026-09-28"
+      "last_verified": "2026-12-14"
     }
   ]
 }
