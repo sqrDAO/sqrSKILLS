@@ -25,6 +25,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `crypto-radar-circular-165-effective` — Circular 165/2026/TT-BTC reaches its
+   effective date on 18 Dec 2026; mark it EFFECTIVE in the table row and In-motion
+   bullet. Targeted correction, no sweep.
+
 ## Recently shipped
 
 - `telegram-group-summary-token` — the skill and README said `TELEGRAM_BOT_TOKEN` is
