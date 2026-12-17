@@ -27,6 +27,8 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `crypto-radar-circular-165-effective` — Circular 165/2026/TT-BTC marked
+  EFFECTIVE from 18 Dec 2026 in the radar baseline (targeted correction, no sweep).
 - `telegram-group-summary-token` — the skill and README said `TELEGRAM_BOT_TOKEN` is
   required; the script only needs it for the Bot API fallback (#105, #106). User
   approved completion.
