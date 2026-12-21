@@ -1,7 +1,7 @@
 {
   "_meta": {
     "document_type": "structured_web3_opportunity_roster",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-21",
     "data_freshness": "Program existence, type, chain/ecosystem, region, and dilution posture are evergreen and verified through June 2026. TIME-SENSITIVE fields (application deadlines, open/closed cohort status, current prize pool / check size, cadence) are baseline snapshots and MUST be re-verified live before the user applies or acts.",
     "coverage": "Global. Every entry is region-tagged. Southeast Asia / Vietnam-relevant entries carry sea_relevant: true.",
     "schema_version": "1.1.0",
@@ -109,9 +109,9 @@
         "cadence": "cohort-based",
         "status": "closed",
         "url": "https://www.base.org/batches",
-        "notes": "The official Base accelerator for pre-seed teams. Checked 2026-11-02: Base Batches 004 applications closed September 10, 2026 (not September 9). The virtual program runs September 29 to November 15, with Demo Day in New York on November 17. Selected teams receive a $100K investment from the Base Ecosystem Fund.",
+        "notes": "The official Base accelerator for pre-seed teams. Checked 2026-11-02: Base Batches 004 applications closed September 10, 2026 (not September 9). The virtual program runs September 29 to November 15, with Demo Day in New York on November 17. Selected teams receive a $100K investment from the Base Ecosystem Fund. Checked 2026-12-21: base.org/batches describes only Batches 004, with every date now past, so closed stands.",
         "sea_relevant": false,
-        "last_verified": "2026-11-02"
+        "last_verified": "2026-12-21"
     },
     {
       "id": "base-batches",
@@ -173,9 +173,9 @@
       "cadence": "rolling residencies across global locations",
       "status": "unknown",
       "url": "https://antler.co/",
-      "notes": "Checked 2026-11-30: the antler.co homepage shows no open residency, intake date or deadline, and does not mention Web3 or a Singapore intake, so 'rolling' is unconfirmed. The earlier notes (London Fall cohort closed Sep 22; Singapore intake Oct 5) were not re-verified.",
+      "notes": "Checked 2026-11-30: the antler.co homepage shows no open residency, intake date or deadline, and does not mention Web3 or a Singapore intake, so 'rolling' is unconfirmed. The earlier notes (London Fall cohort closed Sep 22; Singapore intake Oct 5) were not re-verified. Checked 2026-12-21: antler.co shows no open residency, intake or deadline, so status stays unknown.",
       "sea_relevant": true,
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "founders-inc",
@@ -253,9 +253,9 @@
       "cadence": "discontinued",
       "status": "closed",
       "url": "https://github.com/w3f/Grants-Program",
-      "notes": "The general Grants Program has been discontinued and is not accepting new applications. The README routes builders to the Polkadot and Kusama treasuries, Web3 Foundation / Parity hackathons, third-party ecosystem grant and bounty programs (e.g. Moonbeam, Acala), and Ecosystem Funding Office Hours.",
+      "notes": "Checked 2026-12-21: the Grants-Program README says the general program is discontinued and not accepting new applications, and the repository is archived and read-only. The README routes builders to the Polkadot and Kusama treasuries, Web3 Foundation / Parity hackathons, third-party ecosystem grant and bounty programs (e.g. Moonbeam, Acala), and Ecosystem Funding Office Hours.",
       "sea_relevant": false,
-      "last_verified": "2026-10-27"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "interchain-foundation-grants",
@@ -269,9 +269,9 @@
       "cadence": "periodic rounds / RFPs",
       "status": "unknown",
       "url": "https://interchain.io/ecosystem",
-      "notes": "Checked 2026-11-30: the interchain.io/ecosystem page shows no open grant program or RFP, deadline or amount, and no discretionary Cosmos EVM program. 'Open' is unconfirmed. The earlier notes (legacy grants archived; late-August discretionary program; milestone grants via apply.interchain.io) were not re-verified.",
+      "notes": "Checked 2026-11-30: the interchain.io/ecosystem page shows no open grant program or RFP, deadline or amount, and no discretionary Cosmos EVM program. 'Open' is unconfirmed. The earlier notes (legacy grants archived; late-August discretionary program; milestone grants via apply.interchain.io) were not re-verified. Checked 2026-12-21: interchain.io/ecosystem shows no open grant program, RFP or deadline, so status stays unknown.",
       "sea_relevant": false,
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "near-foundation-grants",
@@ -301,9 +301,9 @@
       "cadence": "rolling",
       "status": "closed",
       "url": "https://sui.io/programs-funding",
-      "notes": "The general developer grant program has been replaced by the Hydropower Accelerator, targeted RFPs, and strategic investments.",
+      "notes": "The general developer grant program has been replaced by the Hydropower Accelerator, targeted RFPs, and strategic investments. Checked 2026-12-21: sui.io/programs-funding lists Hydropower, Academic Research Awards, RFPs and direct investment, with no application window, deadline or open call shown, so closed stands.",
       "sea_relevant": false,
-      "last_verified": "2026-10-26"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "filecoin-grants",
@@ -333,9 +333,9 @@
       "cadence": "multiple events per year",
       "status": "open",
       "url": "https://ethglobal.com/events",
-      "notes": "Checked 2026-11-09: ETHGlobal Mumbai (Nov 5-7, 2026) has passed, and the official events page lists only 2027 events: Cannes (Apr 14-16), New York (Jun 14-16), Tokyo (Aug 23-25), and Lisbon (Oct 13-15). It shows no prize pools and does not say whether any event is accepting registrations. ETHGlobal Tokyo 2026 concluded on Sep 27, 2026.",
+      "notes": "Checked 2026-12-21: the events page lists eight 2027 events, each with an 'Apply to Attend' button: ETHGlobal Cannes (Apr 14-16), New York (Jun 14-16), Tokyo (Aug 23-25) and Lisbon (Oct 14-16), plus ETHConf (Jun 14-15, New York) and Pragma side conferences. No prize pools are shown. The Lisbon dates are corrected from the 2026-11-09 snapshot (Oct 13-15). Mumbai 2026 and Tokyo 2026 have passed. Applications to attend are open, but hackathon prize pools are not shown on the page.",
       "sea_relevant": false,
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "colosseum-hackathon",
@@ -349,9 +349,9 @@
       "cadence": "multiple online hackathons/year",
       "status": "closed",
       "url": "https://www.colosseum.com/hackathon",
-      "notes": "Checked 2026-11-09: the official hackathon page shows the Fall 2026 hackathon ('Crypto World's Fair') in judging, with no total prize pool and only 'Fall 2026' as its date. No next hackathon is listed, so no registration is open. The Fall 2026 hackathon ran from September 14 to October 12.",
+      "notes": "Checked 2026-11-09: the official hackathon page shows the Fall 2026 hackathon ('Crypto World's Fair') in judging, with no total prize pool and only 'Fall 2026' as its date. No next hackathon is listed, so no registration is open. The Fall 2026 hackathon ran from September 14 to October 12. Checked 2026-12-21: the page shows that hackathon as 'Winners announced' and no open hackathon. The separate Colosseum Eternal track is listed as live in its own entry.",
       "sea_relevant": true,
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "dorahacks",
@@ -381,9 +381,9 @@
       "cadence": "periodic",
       "status": "unknown",
       "url": "https://polkadot.com/",
-      "notes": "The flagship Polkadot Solidity Hackathon concluded in March 2026. Ecosystem hackathons are now hosted via partners like DoraHacks and Encode Club. Checked 2026-11-16: polkadot.com lists no open hackathon, grant or bounty, and a search found no 2026 Polkadot hackathon with open registration, so the 'open' status could not be confirmed. Treat it as unverified.",
+      "notes": "The flagship Polkadot Solidity Hackathon concluded in March 2026. Ecosystem hackathons are now hosted via partners like DoraHacks and Encode Club. Checked 2026-11-16: polkadot.com lists no open hackathon, grant or bounty, and a search found no 2026 Polkadot hackathon with open registration, so the 'open' status could not be confirmed. Treat it as unverified. Checked 2026-12-21: polkadot.com shows no hackathon, grant or bounty with dates, so status stays unknown.",
       "sea_relevant": false,
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "gitcoin",
@@ -429,9 +429,9 @@
       "cadence": "round-based",
       "status": "unknown",
       "url": "https://retrofunding.optimism.io/",
-      "notes": "The program has resumed after a pause and now runs in more frequent, category-specific rounds. Check Optimism Atlas for active rounds. Checked 2026-11-09: the retrofunding.optimism.io URL redirects (301) to the optimism.io homepage, which names no active round, so no current round could be confirmed. Checked 2026-11-16: the URL again returned a 301 to optimism.io, and a search found no announced 2026 round, so the 'open' status could not be confirmed. Treat it as unverified and confirm on the Optimism governance forum before applying.",
+      "notes": "The program has resumed after a pause and now runs in more frequent, category-specific rounds. Check Optimism Atlas for active rounds. Checked 2026-11-09: the retrofunding.optimism.io URL redirects (301) to the optimism.io homepage, which names no active round, so no current round could be confirmed. Checked 2026-11-16: the URL again returned a 301 to optimism.io, and a search found no announced 2026 round, so the 'open' status could not be confirmed. Treat it as unverified and confirm on the Optimism governance forum before applying. Checked 2026-12-21: retrofunding.optimism.io again redirects (301) to optimism.io, whose homepage names no Retro Funding round, so status stays unknown.",
       "sea_relevant": false,
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "drips-network",
@@ -525,9 +525,9 @@
       "cadence": "rolling",
       "status": "unknown",
       "url": "https://www.hashedem.com/",
-      "notes": "Checked 2026-11-30: the official homepage names programs and India Blockchain Week but shows no open application, deadline or check size, so 'rolling' is unconfirmed. The earlier notes (IBW Nov 1-2; Demo Day applications expected in October) were not re-verified.",
+      "notes": "Checked 2026-11-30: the official homepage names programs and India Blockchain Week but shows no open application, deadline or check size, so 'rolling' is unconfirmed. The earlier notes (IBW Nov 1-2; Demo Day applications expected in October) were not re-verified. Checked 2026-12-21: hashedem.com names programs and India Blockchain Week but gives no open application, deadline or cohort dates, so status stays unknown.",
       "sea_relevant": true,
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "tribe-accelerator",

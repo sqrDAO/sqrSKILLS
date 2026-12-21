@@ -1,8 +1,17 @@
 # Vietnam Crypto Regime — Baseline Snapshot
 
-> **LAST VERIFIED: 7 December 2026** — the date of the last full sweep, and the one
+> **LAST VERIFIED: 21 December 2026** — the date of the last full sweep, and the one
 > the radar diffs against. Everything it reports as "new" is new relative to this date.
 > After confirming real changes in a run, rewrite this file and bump the date.
+> **Verification note, 21 December 2026:** Still no pilot licence was found, so the Resolution 05
+> six-month clock has not started. No new decree or circular, Tier-1 text of Circular
+> 165/2026/TT-BTC, DNC-Chain Layer-1 selection, scheme governance instrument, new Da Nang trial
+> approval, or extension or suspension of the six known trials was found. VON, G-Flow, GM Services,
+> Dinogo and FIZEN are still undecided on the record found. The text of Quyết định 3776/QĐ-UBND was
+> again not extracted. New: SCEX signed a cooperation agreement with Sacombank on 4 Dec 2026 and
+> an MoU with Sacombank and the Da Nang Innovation Centre on 12 Dec 2026 (see In motion); neither
+> is a licence. Also recorded, not adopted: a named law firm's page, read this run, says
+> Nghị quyết 20/2026/NQ-HĐND took effect 10 Jun 2026 and replaced 55/2024 (see Open questions).
 > **Verification note, 7 December 2026:** Still no pilot licence; the latest reports found
 > (to 20 Nov 2026) say none has been issued, so the Resolution 05 six-month clock has not started.
 > No new decree or circular, Tier-1 text of Circular 165/2026/TT-BTC, DNC-Chain Layer-1
@@ -466,6 +475,8 @@ none of the judgments was read, and first-instance verdicts can be appealed.
 - **Da Nang IFC international integration:** On **25 September 2026**, the Da Nang site of Vietnam's IFC officially became a member of the **FC4S (Financial Centres for Sustainability) Network**, a UNDP-coordinated global body for green and sustainable finance. The move signals an intent to align with international standards and access global expertise. Status: ANNOUNCED / CONFIRMED.
 - **Licensing shortlist:** 5 entities are reported to be under final review by the Ministry of Finance, State Bank, and Ministry of Public Security. The list includes: **VIX Crypto Asset Exchange JSC**, **Loc Phat Vietnam Crypto Asset Exchange JSC**, **Vietnam Prosperity Crypto Asset Exchange JSC**, **Techcom Crypto Asset Exchange JSC**, and **Vietnam Digital Assets JSC**. Status: REPORTED, not final approvals.
   - Loc Phat Vietnam Crypto Asset Exchange JSC (LPEX) has been renamed CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (**SCEX**), reported 5 May 2026 by The Leader. Tiền Phong (4 Sep 2026) lists SCEX in LPEX's place among the five first-round dossiers, and reports its charter capital raised from 360 billion to 5,000 billion VND in August 2026, half the 10,000 billion minimum. Status: CONFIRMED (two independent Tier-2 sources) for the rename; not a licence.
+  - On 4 Dec 2026 Sacombank and SCEX signed a comprehensive cooperation agreement: the two are studying integration of SCEX into Sacombank Pay and linking Sacombank payment accounts for deposits, subject to licensing requirements (Znews; Mekong ASEAN, both 4 Dec 2026). Znews also gives SCEX's current charter capital as 10,000 billion VND and says its level-4 security dossier was approved by the Cục An ninh mạng. Those two details rest on Znews alone. Status: agreement CONFIRMED (two Tier-2); the capital and level-4 figures are REPORTED / SINGLE-SOURCE (a company announcement). Neither article says SCEX holds a licence.
+  - On 12 Dec 2026, at the "Đà Nẵng vươn ra toàn cầu" forum, the Da Nang Innovation Centre (DNIC), Sacombank and SCEX signed and exchanged a memorandum of understanding (biên bản ghi nhớ). Under it they will study issuing crypto assets on a real-world-asset (tokenisation/RWA) model in sectors such as semiconductors, data centres and green energy, "với điều kiện tài sản cơ sở tuân thủ khung pháp lý hiện hành". They will also advise on the city's sandbox policy (VietTimes, 14 Dec 2026; Thương gia, 13 Dec 2026). Status: CONFIRMED (two Tier-2) as an MoU. It is not a licence, not a Da Nang trial approval, and not an IFC admission; neither article mentions the IFC. It is SP9-shaped intent only, like the US$4bn proposal below.
   - On 22 Oct 2026, Vietnam Prosperity (CAEX) announced that the Cục An ninh mạng (Ministry of Public Security) had appraised its level-4 information-system security dossier, and called itself "sẵn sàng để được cấp phép". This is a company announcement reported by one Tier-2 outlet (Thanh Niên, 23 Oct 2026). Status: REPORTED / SINGLE-SOURCE. It is not a licence, and the same article confirms none has been issued, so the Resolution 05 six-month clock has still not started.
   - On 11 Nov 2026, Techcom Crypto Asset Exchange JSC (**TCEX**) was reported to have completed its charter-capital increase to 10,000 billion VND, the Resolution 05 minimum. Two Tier-2 outlets carry it (Thị trường Tài chính Tiền tệ; Báo Pháp luật Việt Nam), both relaying the company's own announcement. Both also report that the Cục An ninh mạng approved TCEX's level-4 information-security dossier in October 2026, and that the Ministry of Finance's Công văn 5547/BTC-UBCK (4 May 2026) found its first-round dossier complete. TCEX's stated next steps are a capital audit and filing the second-round dossier, so its final dossier was not yet filed on this record. Status: REPORTED (company announcement, two Tier-2). It is not a licence, and no licence was found as of 30 Nov 2026, so the Resolution 05 six-month clock has still not started.
 - **Digital assets as loan collateral:** Ministry of Finance has proposed allowing SMEs to use digital assets and intellectual property as collateral for bank loans. Status: PROPOSED / NEEDS_PRIMARY_SOURCE.
@@ -535,11 +546,21 @@ none of the judgments was read, and first-instance verdicts can be appealed.
   9 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   30 Nov 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   7 Dec 2026: still PENDING (undecided) for all five; no approval or rejection was found.
+  21 Dec 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   The 29 Apr councils sat under 55/2024; that predates 20/2026 and does not settle which
   resolution the 22 Aug 2026 approvals cite.
 - Does **Nghị quyết 20/2026/NQ-HĐND** amend, replace or merely detail **55/2024/NQ-HĐND**, and
   which of the two did Decisions 3809–3812/QĐ-UBND (22 Aug 2026) issue under? The Đề án, signed
   23 Jun 2026, still cites 55/2024 throughout. Needs the text of either resolution.
+  21 Dec 2026: Uyen Dinh Law Firm's explainer on the Da Nang sandbox, read this run, says the
+  resolution "có hiệu lực từ ngày 10/6/2026, thay thế Nghị quyết số 55/2024/NQ-HĐND ngày
+  13/12/2024". It gives no transitional rule and no publication date. Status: REPORTED (one named
+  law firm), not adopted. The resolution's text was still not read: thuvienphapluat.vn answered
+  403, and the Bà Nà commune page on the Da Nang portal answered 503. A search summary also
+  described a transitional rule keeping pending applications under 55/2024, but no page read
+  this run carries it. Even if 20/2026 did replace 55/2024 from 10 Jun 2026, that does not
+  show which resolution Decisions 3809–3812 cite. The row's status stays NEEDS_PRIMARY_SOURCE
+  until the Tier-1 text is read.
 - Is the "conditional business line" designation for crypto-asset services the Law on
   Investment's Annex IV, Resolution 66.17/2026/NQ-CP, or both doing different work? Both are
   recorded above with a 1 Jul 2026 date and neither anchor explains the other.
@@ -675,6 +696,11 @@ confirmed on 3 August 2026 and are due for a re-check.
 - **VietnamPlus — Nghị quyết 54/2026/QH16 on applying Bộ luật Hình sự số 36/2026/QH16 (Tier 2, independent of LuatVietnam):** `https://www.vietnamplus.vn/nghi-quyet-ve-viec-thi-hanh-bo-luat-hinh-su-nam-2026-post1152442.vnp` — 4 Dec 2026; code number, resolution number, 3 Dec 2026 effect, application from 1 Mar 2027. No crypto content. (Confirmed 7 Dec 2026)
 - **Startup Đà Nẵng — document list carrying Quyết định 3776/QĐ-UBND, 20 Aug 2026 (Tier 2, city startup portal):** `https://startupdanang.vn/document` — number, date and title of a trial-scope expansion; the solution is not named in the listing. (Confirmed 7 Dec 2026)
 - **Signed PDF of Quyết định 3776/QĐ-UBND (Tier 1 document, hosted on the city startup portal):** `https://startupdanang.vn/uploads/files/3776_QD_UBND_20_08_2026_signed_signed_signed_signed.pdf` — loads as a 555 KB PDF; its text was not extracted this run, so nothing is cited from its body. (Confirmed 7 Dec 2026)
+- **Znews — Sacombank and SCEX sign cooperation agreement, 4 Dec 2026 (Tier 2):** `https://znews.vn/sacombank-va-scex-ky-ket-hop-tac-trong-linh-vuc-tai-san-so-post1701179.html` — SCEX charter capital of 10,000 billion VND and level-4 approval (company announcement); no licence stated. (Confirmed 21 Dec 2026)
+- **Mekong ASEAN — same Sacombank–SCEX agreement (Tier 2, corroboration):** `https://mekongasean.vn/sacombank-va-scex-hop-tac-toan-dien-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-62584.html` — 4 Dec 2026 signing; no capital figure. (Confirmed 21 Dec 2026)
+- **VietTimes — DNIC, Sacombank and SCEX MoU at the "Đà Nẵng vươn ra toàn cầu" forum, 12 Dec 2026 (Tier 2):** `https://viettimes.vn/sacombank-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post209576.html` — RWA tokenisation study and sandbox advice; no IFC content. (Confirmed 21 Dec 2026)
+- **Thương gia — same MoU (Tier 2, independent corroboration):** `https://thuonggiaonline.vn/hop-tac-chien-luoc-da-nang-sacombank-scex-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post575057.html` — 13 Dec 2026; "biên bản ghi nhớ". (Confirmed 21 Dec 2026)
+- **Uyen Dinh Law Firm — Da Nang sandbox under Nghị quyết 20/2026/NQ-HĐND (Tier 2, named law firm, single source):** `https://uyendinhlawfirm.com/co-che-thu-nghiem-co-kiem-soat-regulatory-sandbox-tai-da-nang-dieu-kien-va-ho-so` — says 10 Jun 2026 effect and replacement of 55/2024; undated page. See Open questions; not adopted. (Confirmed 21 Dec 2026)
 - **MOF News — SSC to build supervision rules (Tier 1):** `https://www.mof.gov.vn/webcenter/portal/btcvn/pages_r/l/tin-bo-tai-chinh?dDocName=MOFUCM288593`
 
 ---
