@@ -7,11 +7,12 @@
 > six-month clock has not started. No new decree or circular, Tier-1 text of Circular
 > 165/2026/TT-BTC, DNC-Chain Layer-1 selection, scheme governance instrument, new Da Nang trial
 > approval, or extension or suspension of the six known trials was found. VON, G-Flow, GM Services,
-> Dinogo and FIZEN are still undecided on the record found. The text of Quyết định 3776/QĐ-UBND was
-> again not extracted. New: SCEX signed a cooperation agreement with Sacombank on 4 Dec 2026 and
-> an MoU with Sacombank and the Da Nang Innovation Centre on 12 Dec 2026 (see In motion); neither
-> is a licence. Also recorded, not adopted: a named law firm's page, read this run, says
-> Nghị quyết 20/2026/NQ-HĐND took effect 10 Jun 2026 and replaced 55/2024 (see Open questions).
+> Dinogo and FIZEN are still undecided on the record found. New: SCEX signed a cooperation
+> agreement with Sacombank on 4 Dec 2026 and an MoU with Sacombank and the Da Nang Innovation
+> Centre on 12 Dec 2026 (see In motion); neither is a licence. Two open Da Nang points were closed
+> on review, 22 Dec 2026, from the signed texts (scans read by OCR). **Nghị quyết 20/2026/NQ-HĐND**
+> is in force from 10 Jun 2026 and replaces 55/2024. **Quyết định 3776/QĐ-UBND** (20 Aug 2026)
+> expands Basal Pay's trial sites. Which resolution Decisions 3809–3812 cite is still open.
 > **Verification note, 7 December 2026:** Still no pilot licence; the latest reports found
 > (to 20 Nov 2026) say none has been issued, so the Resolution 05 six-month clock has not started.
 > No new decree or circular, Tier-1 text of Circular 165/2026/TT-BTC, DNC-Chain Layer-1
@@ -164,7 +165,7 @@ Vietnam's confirmed regulatory anchor is the **Law on Digital Technology Industr
 On **20 November 2026** the National Assembly passed a revised **Penal Code**, effective **1 March 2027**, which reportedly adds a crypto-asset offence (Điều 190) for unlawful issuance, unlicensed services, insider trading and market manipulation (REPORTED; see the table and Criminal enforcement).
 On **24 August 2026** the National Assembly passed amendments to the Law on the State Bank, the Law on AML and the Law on Credit Institutions that make crypto-asset service providers AML reporting entities; the law has been in force since **1 December 2026**, and its number, 23/2026/QH16, is confirmed by the National Assembly Office's official consolidated text (see the table).
 The government is operationalizing this via a five-year pilot program for crypto-asset trading, governed by **Resolution 05/2025/NQ-CP** and implemented via **Decision 96/QĐ-BTC**.
-Separately, Da Nang runs a municipal controlled-trial regime under **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), which the city's own signed blockchain scheme names as its legal basis; a later **Nghị quyết 20/2026/NQ-HĐND** covers the same subject (its existence is confirmed by two Tier-2 sources; its effective date and relation to 55/2024 are not) and cannot be what the 2025 approvals were issued under (see the table).
+Separately, Da Nang runs a municipal controlled-trial regime, now under **Nghị quyết 20/2026/NQ-HĐND**, in force since 10 Jun 2026. It replaced **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), which the city's own signed blockchain scheme names as its legal basis; 20/2026 cannot be what the 2025 approvals were issued under (see the table).
 Da Nang was the first locality in the country to license a controlled trial for digital-asset technology.
 On **23 June 2026** the city issued **Quyết định 2728/QĐ-UBND**, promulgating a blockchain scheme to 2030 that builds a shared city chain (**DNC-Chain**) and puts crypto-asset finance in its top tier — routed to the city sandbox for crypto→fiat conversion and to the **International Financial Centre** for crypto-asset issuance, custody, trading and blockchain crowdfunding.
 That IFC is a national creation: **Nghị quyết 222/2025/QH15** and **Nghị định 323, 324 and 329/2025/NĐ-CP** establish one centre at two sites, Ho Chi Minh City and Da Nang, with the Da Nang site oriented toward controlled testing of new financial models and digital-asset products.
@@ -189,8 +190,8 @@ Crucially, crypto's legal recognition as property does **not** make it a lawful 
 | **Law on Personal Income Tax** (Law 109/2025/QH15) | Formalizes 0.1% PIT on digital asset transfers. | ENACTED / CONFIRMED | 1 Jul 2026 |
 | **Resolution 05/2025/NQ-CP** | 5-year pilot for crypto-asset trading markets via licensed providers; local incorporation; VND settlement; high charter-capital bar. Also the source of the 6-month grace period for Decree 284's penalties on individual investors. | EFFECTIVE / CONFIRMED | 9 Sep 2025 |
 | **Decision 96/QĐ-BTC** (Ministry of Finance) | Pilot implementation and licensing procedures for crypto-asset trading platforms. Sets VND 10T capital bar. | EFFECTIVE / CONFIRMED | 20 Jan 2026 |
-| **Nghị quyết 55/2024/NQ-HĐND (Da Nang)** | Da Nang People's Council resolution on the criteria, conditions and procedure for controlled trials of new technology solutions in the city. This is the instrument the city's own signed blockchain scheme cites as the basis of its sandbox, and the one Decision 1181/QĐ-UBND (Aug 2025) was issued under. Municipal scope only; it licenses technology trials, not financial services. | EFFECTIVE / CONFIRMED (LOCAL) | Issued 13 Dec 2024 |
-| **Nghị quyết 20/2026/NQ-HĐND (Da Nang)** | Da Nang People's Council resolution setting the criteria, conditions, registration, assessment, and licensing procedure for controlled trials of new technology solutions in the city — the same subject matter as 55/2024/NQ-HĐND above, which it appears to detail or replace. It is **not** what the 2025 approvals sit under: 1181 (26 Aug 2025) and 2895 (31 Dec 2025) both predate it. Municipal scope only. Two independent Tier-2 anchors (VnEconomy; LuatVietnam, checked 12 Oct 2026) agree on the issuing council (HĐND thành phố Đà Nẵng), the number, the 29 May 2026 date, the signer (Nguyễn Đức Dũng) and the subject, which meets the sources.md bar for the instrument's **existence and number only**. LuatVietnam's effective date and status fields are paywalled, so neither source was read for the effective date or for whether it repeals 55/2024: both are NEEDS_PRIMARY_SOURCE, not "none". A same-numbered resolution exists in another province on an unrelated subject, so match the issuing council, not just the number. | ISSUED / CONFIRMED (LOCAL); effect and status NEEDS_PRIMARY_SOURCE | Issued 29 May 2026; no effective date stated in the anchor |
+| **Nghị quyết 55/2024/NQ-HĐND (Da Nang)** | Da Nang People's Council resolution on the criteria, conditions and procedure for controlled trials of new technology solutions in the city. This is the instrument the city's own signed blockchain scheme cites as the basis of its sandbox, and the one Decision 1181/QĐ-UBND (Aug 2025) was issued under. Municipal scope only; it licenses technology trials, not financial services. | REPLACED by 20/2026/NQ-HĐND from 10 Jun 2026 / CONFIRMED (LOCAL); still governs applications filed but not yet licensed by that date | Issued 13 Dec 2024; replaced 10 Jun 2026 |
+| **Nghị quyết 20/2026/NQ-HĐND (Da Nang)** | Da Nang People's Council resolution setting the criteria, conditions, registration, assessment, and licensing procedure for controlled trials of new technology solutions in the city — the same subject matter as 55/2024/NQ-HĐND above, which it replaces (Điều 2). Under Điều 3, applications filed but not licensed by 10 Jun 2026 continue under 55/2024, and licences still valid then run until they expire. It is **not** what the 2025 approvals sit under: 1181 (26 Aug 2025) and 2895 (31 Dec 2025) both predate it. Municipal scope only. Two independent Tier-2 anchors (VnEconomy; LuatVietnam, checked 12 Oct 2026) agree on the issuing council (HĐND thành phố Đà Nẵng), the number, the 29 May 2026 date, the signer (Nguyễn Đức Dũng) and the subject, and the signed text (certified copy of 12 Jun 2026, scan read by OCR 22 Dec 2026) and a Bà Nà commune notice on the city portal both give the 10 Jun 2026 effect and the replacement. A same-numbered resolution exists in another province on an unrelated subject, so match the issuing council, not just the number. | EFFECTIVE / CONFIRMED (LOCAL) | Issued 29 May 2026; effective 10 Jun 2026 |
 | **Quyết định 2728/QĐ-UBND (Da Nang)** | Promulgates the Đề án "Thúc đẩy ứng dụng và phát triển công nghệ chuỗi khối tại thành phố Đà Nẵng đến năm 2030" — the city's blockchain scheme: a shared permissioned chain (DNC-Chain) plus ten products in four tiers, of which the fourth is crypto-asset finance. Signed by Deputy Chairman Hồ Quang Bửu; Sở Khoa học và Công nghệ leads implementation. Effective from the date of signing (Điều 3). Municipal scope only; it creates no crypto-asset licence and no payment authorisation. **Number and day are not in the text layer** — the document reads `Số:  /QĐ-UBND` and `ngày  tháng 6 năm 2026`, with both filled by the signature overlay. "2728" comes from the portal filename and "23 Jun" from the file's own modification timestamp (2026-06-23 15:40 +07), which agree with each other; do not downgrade this entry for failing to find them in the body text, and do not adopt the annex's 24 Jun stamp as the signing date. | EFFECTIVE / CONFIRMED (LOCAL) | Signed 23 Jun 2026; effective on signing |
 | **Da Nang Decisions 1181 & 2895/QĐ-UBND** | The two earlier controlled technology trials, both still running: Basal Pay (Công ty CP AlphaTrue Solutions, 36 months from Aug 2025) and MIMO (Công ty CP Dragon Lab, non-custodial USDT↔VND, 18 Dec 2025 – 17 Dec 2028). Local technology-trial approvals only. | EFFECTIVE / CONFIRMED (LOCAL TRIALS) | Issued 26 Aug 2025 and 31 Dec 2025; MIMO's trial period runs from 18 Dec 2025 |
 | **Da Nang Decisions 3809–3812/QĐ-UBND** | Four further local controlled technology trials: PayD, TORA, Umi Pay, and Money X-Border. Includes crypto/stablecoin↔VND conversion and crypto-based settlement use cases. Local technology-trial approvals only; not national CASP/exchange licenses. | EFFECTIVE / CONFIRMED (LOCAL TRIALS) | Signed 22 Aug 2026 and running from that date; durations vary. No separate legal effective date is stated in the anchor |
@@ -256,16 +257,17 @@ khoản 3 lets the State Bank propose further indicators to the Government.
 
 ### Da Nang controlled technology trials — EFFECTIVE / CONFIRMED
 
-Da Nang licenses these under **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), and its
-Department of Science and Technology (**Sở Khoa học và Công nghệ**) guides and controls
-each trial. The city's own signed blockchain scheme is the Tier-1 source for that:
+Da Nang licensed the 2025 trials under **Nghị quyết 55/2024/NQ-HĐND** (13 Dec 2024), which
+**Nghị quyết 20/2026/NQ-HĐND** replaced from 10 Jun 2026. The city's Department of Science and
+Technology (**Sở Khoa học và Công nghệ**) guides and controls each trial. The city's own signed
+blockchain scheme is the Tier-1 source for the 55/2024 basis:
 Quyết định 2728/QĐ-UBND's annexed Đề án lists 55/2024/NQ-HĐND among its legal bases,
 names Decision 1181/QĐ-UBND directly beneath it, and later scopes its Tier-4 crypto
 products to "cơ chế sandbox của thành phố theo Nghị quyết số 55/2024/NQ-HĐND". An earlier
 version of this file named **Nghị quyết 20/2026/NQ-HĐND** (29 May 2026) as the enabling
 instrument on one Tier-2 anchor. That cannot hold for the 2025 approvals, which predate it;
-20/2026 covers the same subject and may detail or replace 55/2024, but which of the two the
-August 2026 batch was issued under is not established — see the open questions. Six
+20/2026 replaced 55/2024 from 10 Jun 2026, but applications already filed stayed under 55/2024,
+so which of the two the August 2026 batch was issued under is not established — see the open questions. Six
 crypto-related trials are confirmed live as of 24 August 2026 — the four
 approved on **22 August 2026** plus two earlier ones that still have years to run — and that
 is a floor rather than a total, since the regime is not crypto-specific and the 2026
@@ -311,16 +313,20 @@ Icetea Solution) reports that Basal Pay's trial scope grew "từ 3 điểm ban �
 du lịch trọng điểm". Tuổi Trẻ lists them as Da Nang International Airport, central Hải Châu,
 the An Hải–Mỹ Khê–Ngũ Hành Sơn coast, Hội An, Bà Nà Hills and five golf/resort venues.
 Two independent Tier-2 outlets (Nhân Dân; Đại biểu Nhân dân) carry the expansion, but none
-gives the amending decision's number or date. Status: REPORTED — NEEDS_PRIMARY_SOURCE for the
-instrument. Decision 1181's three original sites are unchanged in this file until it is found.
-Candidate instrument, found 7 Dec 2026: Startup Đà Nẵng's document list carries **Quyết định
-3776/QĐ-UBND**, dated 20 Aug 2026, titled "Về việc phê duyệt mở rộng phạm vi thử nghiệm có kiểm
-soát có thời hạn đối với giải pháp công nghệ mới", with a signed PDF. The listing does not name
-the solution, and the PDF's text could not be extracted this run. Basal Pay is the only trial
-reported expanded, so it is the likely subject, but that is inference. Status: number, date and
-title CONFIRMED (city startup portal); its link to Basal Pay and its site list UNVERIFIED until
-the decision text is read. It also predates the 22 Aug 2026 batch, so it does not settle which
-local resolution that batch cites.
+gives the amending decision's number or date. The instrument is
+**Quyết định 3776/QĐ-UBND**, signed 20 Aug 2026 and effective on signing. Its signed PDF, read by
+OCR on 22 Dec 2026, names Basal Pay and Công ty Cổ phần Alphatrue Solutions, cites Nghị quyết
+20/2026/NQ-HĐND among its legal bases, and sets these sites (Điều 1, khoản 3):
+- Công viên phần mềm Đà Nẵng (02 and 15 Quang Trung), Công viên phần mềm Đà Nẵng số 2 (đường Như
+  Nguyệt) and the city's startup support centre (58 Nguyễn Chí Thanh);
+- key areas in Hải Châu, An Hải, Ngũ Hành Sơn and Hội An wards;
+- Da Nang International Airport and its surroundings;
+- Bà Nà Hills, and related golf courses and resort complexes.
+
+The exact boundaries are in the application file and the control team's minutes, not in the
+decision. It says the expansion is not a licence to provide the service officially, and Decision
+1181's other terms are unchanged. Status: CONFIRMED (signed decision). It predates the 22 Aug 2026
+batch, so it does not settle which local resolution that batch cites.
 The same coverage says the city has approved six solutions (Tuổi Trẻ attributes this to Sở
 KH&CN deputy director Lê Sơn Phong). That matches the six recorded here but names only four of
 them, so it does not settle that six is the total: keep treating six as a floor.
@@ -474,9 +480,9 @@ none of the judgments was read, and first-instance verdicts can be appealed.
   9 Nov 2026: issued as **Circular 165/2026/TT-BTC** (31 Oct 2026, effective 18 Dec 2026); see the table. Status: ENACTED / CONFIRMED on two independent Tier-2 sources, and EFFECTIVE from 18 Dec 2026, its stated effective date (Cointelegraph, 16 Dec 2026, reported the monthly-report duty starting that day; Tier 3, corroboration only). Watch for the Tier-1 text on vanban.chinhphu.vn or mof.gov.vn, and read it before quoting any article.
 - **Da Nang IFC international integration:** On **25 September 2026**, the Da Nang site of Vietnam's IFC officially became a member of the **FC4S (Financial Centres for Sustainability) Network**, a UNDP-coordinated global body for green and sustainable finance. The move signals an intent to align with international standards and access global expertise. Status: ANNOUNCED / CONFIRMED.
 - **Licensing shortlist:** 5 entities are reported to be under final review by the Ministry of Finance, State Bank, and Ministry of Public Security. The list includes: **VIX Crypto Asset Exchange JSC**, **Loc Phat Vietnam Crypto Asset Exchange JSC**, **Vietnam Prosperity Crypto Asset Exchange JSC**, **Techcom Crypto Asset Exchange JSC**, and **Vietnam Digital Assets JSC**. Status: REPORTED, not final approvals.
-  - Loc Phat Vietnam Crypto Asset Exchange JSC (LPEX) has been renamed CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (**SCEX**), reported 5 May 2026 by The Leader. Tiền Phong (4 Sep 2026) lists SCEX in LPEX's place among the five first-round dossiers, and reports its charter capital raised from 360 billion to 5,000 billion VND in August 2026, half the 10,000 billion minimum. Status: CONFIRMED (two independent Tier-2 sources) for the rename; not a licence.
-  - On 4 Dec 2026 Sacombank and SCEX signed a comprehensive cooperation agreement: the two are studying integration of SCEX into Sacombank Pay and linking Sacombank payment accounts for deposits, subject to licensing requirements (Znews; Mekong ASEAN, both 4 Dec 2026). Znews also gives SCEX's current charter capital as 10,000 billion VND and says its level-4 security dossier was approved by the Cục An ninh mạng. Those two details rest on Znews alone. Status: agreement CONFIRMED (two Tier-2); the capital and level-4 figures are REPORTED / SINGLE-SOURCE (a company announcement). Neither article says SCEX holds a licence.
-  - On 12 Dec 2026, at the "Đà Nẵng vươn ra toàn cầu" forum, the Da Nang Innovation Centre (DNIC), Sacombank and SCEX signed and exchanged a memorandum of understanding (biên bản ghi nhớ). Under it they will study issuing crypto assets on a real-world-asset (tokenisation/RWA) model in sectors such as semiconductors, data centres and green energy, "với điều kiện tài sản cơ sở tuân thủ khung pháp lý hiện hành". They will also advise on the city's sandbox policy (VietTimes, 14 Dec 2026; Thương gia, 13 Dec 2026). Status: CONFIRMED (two Tier-2) as an MoU. It is not a licence, not a Da Nang trial approval, and not an IFC admission; neither article mentions the IFC. It is SP9-shaped intent only, like the US$4bn proposal below.
+  - Loc Phat Vietnam Crypto Asset Exchange JSC (LPEX) has been renamed CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (**SCEX**), reported 5 May 2026 by The Leader. Tiền Phong (4 Sep 2026) lists SCEX in LPEX's place among the five first-round dossiers, and reports its charter capital raised from 360 billion to 5,000 billion VND in August 2026, half the 10,000 billion minimum (superseded in October 2026; see the next item). Status: CONFIRMED (two independent Tier-2 sources) for the rename; not a licence.
+  - On 4 Dec 2026 Sacombank and SCEX signed a comprehensive cooperation agreement: the two are studying integration of SCEX into Sacombank Pay and linking Sacombank payment accounts for deposits, subject to licensing requirements (Znews; Mekong ASEAN, both 4 Dec 2026). The two articles share long word-for-word passages, so they count as one press release, not two sources. SCEX's charter capital rose from 5,000 to 10,000 billion VND, the Resolution 05 minimum: The Leader cites the national business registration portal, and VnEconomy cites business registration information (both 14 Oct 2026). Báo Đầu tư (23 Oct 2026) and Znews report that the Cục An ninh mạng approved its level-4 security dossier. Status: agreement ANNOUNCED by the parties; capital CONFIRMED (two Tier-2 citing registration data); level-4 approval REPORTED (company announcement, two outlets). None of these articles says SCEX holds a licence.
+  - On 12 Dec 2026, at the "Đà Nẵng vươn ra toàn cầu" forum, the Da Nang Innovation Centre (DNIC), Sacombank and SCEX signed and exchanged a memorandum of understanding (biên bản ghi nhớ). Under it they will study issuing crypto assets on a real-world-asset (tokenisation/RWA) model in sectors such as semiconductors, data centres and green energy, "với điều kiện tài sản cơ sở tuân thủ khung pháp lý hiện hành". They will also advise on the city's sandbox policy (VietTimes, 14 Dec 2026; Thương gia, 13 Dec 2026). The two articles share long word-for-word passages, so they count as one press release, not two sources. Status: ANNOUNCED by the parties, as an MoU. It is not a licence, not a Da Nang trial approval, and not an IFC admission; neither article mentions the IFC. It is SP9-shaped intent only, like the US$4bn proposal below.
   - On 22 Oct 2026, Vietnam Prosperity (CAEX) announced that the Cục An ninh mạng (Ministry of Public Security) had appraised its level-4 information-system security dossier, and called itself "sẵn sàng để được cấp phép". This is a company announcement reported by one Tier-2 outlet (Thanh Niên, 23 Oct 2026). Status: REPORTED / SINGLE-SOURCE. It is not a licence, and the same article confirms none has been issued, so the Resolution 05 six-month clock has still not started.
   - On 11 Nov 2026, Techcom Crypto Asset Exchange JSC (**TCEX**) was reported to have completed its charter-capital increase to 10,000 billion VND, the Resolution 05 minimum. Two Tier-2 outlets carry it (Thị trường Tài chính Tiền tệ; Báo Pháp luật Việt Nam), both relaying the company's own announcement. Both also report that the Cục An ninh mạng approved TCEX's level-4 information-security dossier in October 2026, and that the Ministry of Finance's Công văn 5547/BTC-UBCK (4 May 2026) found its first-round dossier complete. TCEX's stated next steps are a capital audit and filing the second-round dossier, so its final dossier was not yet filed on this record. Status: REPORTED (company announcement, two Tier-2). It is not a licence, and no licence was found as of 30 Nov 2026, so the Resolution 05 six-month clock has still not started.
 - **Digital assets as loan collateral:** Ministry of Finance has proposed allowing SMEs to use digital assets and intellectual property as collateral for bank loans. Status: PROPOSED / NEEDS_PRIMARY_SOURCE.
@@ -549,18 +555,10 @@ none of the judgments was read, and first-instance verdicts can be appealed.
   21 Dec 2026: still PENDING (undecided) for all five; no approval or rejection was found.
   The 29 Apr councils sat under 55/2024; that predates 20/2026 and does not settle which
   resolution the 22 Aug 2026 approvals cite.
-- Does **Nghị quyết 20/2026/NQ-HĐND** amend, replace or merely detail **55/2024/NQ-HĐND**, and
-  which of the two did Decisions 3809–3812/QĐ-UBND (22 Aug 2026) issue under? The Đề án, signed
-  23 Jun 2026, still cites 55/2024 throughout. Needs the text of either resolution.
-  21 Dec 2026: Uyen Dinh Law Firm's explainer on the Da Nang sandbox, read this run, says the
-  resolution "có hiệu lực từ ngày 10/6/2026, thay thế Nghị quyết số 55/2024/NQ-HĐND ngày
-  13/12/2024". It gives no transitional rule and no publication date. Status: REPORTED (one named
-  law firm), not adopted. The resolution's text was still not read: thuvienphapluat.vn answered
-  403, and the Bà Nà commune page on the Da Nang portal answered 503. A search summary also
-  described a transitional rule keeping pending applications under 55/2024, but no page read
-  this run carries it. Even if 20/2026 did replace 55/2024 from 10 Jun 2026, that does not
-  show which resolution Decisions 3809–3812 cite. The row's status stays NEEDS_PRIMARY_SOURCE
-  until the Tier-1 text is read.
+- Which resolution did Decisions 3809–3812/QĐ-UBND (22 Aug 2026) issue under: **55/2024/NQ-HĐND**
+  or **20/2026/NQ-HĐND**? 20/2026 replaced 55/2024 from 10 Jun 2026 (Điều 2), but applications filed
+  and not yet licensed by then continue under 55/2024 (Điều 3), so the approval date alone does not
+  decide it. Needs the decisions' own căn cứ lines or the filing dates.
 - Is the "conditional business line" designation for crypto-asset services the Law on
   Investment's Annex IV, Resolution 66.17/2026/NQ-CP, or both doing different work? Both are
   recorded above with a 1 Jul 2026 date and neither anchor explains the other.
@@ -694,13 +692,18 @@ confirmed on 3 August 2026 and are due for a re-check.
 - **Tiền Phong — VIFC-DN admits 11 more members, 28 Nov 2026 (Tier 2):** `https://tienphong.vn/gan-34-trieu-usd-rot-vao-trung-tam-tai-chinh-quoc-te-tai-da-nang-post1898330.tpo` — names no members; no digital-asset content. (Confirmed 30 Nov 2026)
 - **Báo Pháp luật Việt Nam — same VIFC-DN ceremony (Tier 2, independent corroboration):** `https://baophapluat.vn/trung-tam-tai-chinh-quoc-te-viet-nam-tai-da-nang-cong-bo-nhung-san-pham-dau-tien-d8b10392.html` — 28 Nov 2026; 11 members, nearly US$34 million. (Confirmed 30 Nov 2026)
 - **VietnamPlus — Nghị quyết 54/2026/QH16 on applying Bộ luật Hình sự số 36/2026/QH16 (Tier 2, independent of LuatVietnam):** `https://www.vietnamplus.vn/nghi-quyet-ve-viec-thi-hanh-bo-luat-hinh-su-nam-2026-post1152442.vnp` — 4 Dec 2026; code number, resolution number, 3 Dec 2026 effect, application from 1 Mar 2027. No crypto content. (Confirmed 7 Dec 2026)
-- **Startup Đà Nẵng — document list carrying Quyết định 3776/QĐ-UBND, 20 Aug 2026 (Tier 2, city startup portal):** `https://startupdanang.vn/document` — number, date and title of a trial-scope expansion; the solution is not named in the listing. (Confirmed 7 Dec 2026)
-- **Signed PDF of Quyết định 3776/QĐ-UBND (Tier 1 document, hosted on the city startup portal):** `https://startupdanang.vn/uploads/files/3776_QD_UBND_20_08_2026_signed_signed_signed_signed.pdf` — loads as a 555 KB PDF; its text was not extracted this run, so nothing is cited from its body. (Confirmed 7 Dec 2026)
+- **Startup Đà Nẵng — document list carrying Quyết định 3776/QĐ-UBND, 20 Aug 2026 (Tier 2, city startup portal):** `https://startupdanang.vn/document` — number, date and title of a trial-scope expansion; the solution is not named in the listing, but it is in the PDF below. (Confirmed 7 Dec 2026)
+- **Signed PDF of Quyết định 3776/QĐ-UBND (Tier 1 document, hosted on the city startup portal):** `https://startupdanang.vn/uploads/files/3776_QD_UBND_20_08_2026_signed_signed_signed_signed.pdf` — names Basal Pay (Alphatrue Solutions), lists the expanded sites, effective on signing. Scan, read by OCR. (Confirmed 22 Dec 2026)
 - **Znews — Sacombank and SCEX sign cooperation agreement, 4 Dec 2026 (Tier 2):** `https://znews.vn/sacombank-va-scex-ky-ket-hop-tac-trong-linh-vuc-tai-san-so-post1701179.html` — SCEX charter capital of 10,000 billion VND and level-4 approval (company announcement); no licence stated. (Confirmed 21 Dec 2026)
-- **Mekong ASEAN — same Sacombank–SCEX agreement (Tier 2, corroboration):** `https://mekongasean.vn/sacombank-va-scex-hop-tac-toan-dien-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-62584.html` — 4 Dec 2026 signing; no capital figure. (Confirmed 21 Dec 2026)
+- **Mekong ASEAN — same Sacombank–SCEX agreement (Tier 2, same press release as Znews):** `https://mekongasean.vn/sacombank-va-scex-hop-tac-toan-dien-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-62584.html` — 4 Dec 2026 signing; no capital figure. (Confirmed 21 Dec 2026)
 - **VietTimes — DNIC, Sacombank and SCEX MoU at the "Đà Nẵng vươn ra toàn cầu" forum, 12 Dec 2026 (Tier 2):** `https://viettimes.vn/sacombank-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post209576.html` — RWA tokenisation study and sandbox advice; no IFC content. (Confirmed 21 Dec 2026)
-- **Thương gia — same MoU (Tier 2, independent corroboration):** `https://thuonggiaonline.vn/hop-tac-chien-luoc-da-nang-sacombank-scex-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post575057.html` — 13 Dec 2026; "biên bản ghi nhớ". (Confirmed 21 Dec 2026)
-- **Uyen Dinh Law Firm — Da Nang sandbox under Nghị quyết 20/2026/NQ-HĐND (Tier 2, named law firm, single source):** `https://uyendinhlawfirm.com/co-che-thu-nghiem-co-kiem-soat-regulatory-sandbox-tai-da-nang-dieu-kien-va-ho-so` — says 10 Jun 2026 effect and replacement of 55/2024; undated page. See Open questions; not adopted. (Confirmed 21 Dec 2026)
+- **Thương gia — same MoU (Tier 2, same press release as VietTimes):** `https://thuonggiaonline.vn/hop-tac-chien-luoc-da-nang-sacombank-scex-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post575057.html` — 13 Dec 2026; "biên bản ghi nhớ". (Confirmed 21 Dec 2026)
+- **Uyen Dinh Law Firm — Da Nang sandbox under Nghị quyết 20/2026/NQ-HĐND (Tier 2, named law firm):** `https://uyendinhlawfirm.com/co-che-thu-nghiem-co-kiem-soat-regulatory-sandbox-tai-da-nang-dieu-kien-va-ho-so` — says 10 Jun 2026 effect and replacement of 55/2024; undated page; the signed text agrees. (Confirmed 21 Dec 2026)
+- **Nghị quyết 20/2026/NQ-HĐND — certified copy of the signed text (Tier 1 document, hosted by LuatVietnam):** `https://luatvietnam.vn/van-ban/xem-truoc-file-cfa91a69-1525-3f00-3d80-e5a7f7e08217` — Điều 2 (effective 10 Jun 2026, replaces 55/2024) and Điều 3 (transition). Scan, read by OCR; the site blocks some automated readers. (Confirmed 22 Dec 2026)
+- **Bà Nà commune, Da Nang portal — notice on Nghị quyết 20/2026/NQ-HĐND (Tier 1):** `https://bana.danang.gov.vn/vi/web/xa-ba-na/w/nghi-quyet-quy-dinh-chi-tiet-ve-tieu-chi-dieu-kien-lua-chon-va-trinh-tu-thu-tuc-dang-ky-tham-dinh-cap-phep-thuc-hien-thu-nghiem-co-kiem-soat-cac-giai-phap-cong-nghe-moi-tren-dia-ban-thanh-pho-da-nang` — same effective date and replacement. (Confirmed 22 Dec 2026)
+- **The Leader — SCEX raises charter capital to 10,000 billion VND (Tier 2):** `https://theleader.vn/scex-tang-von-dieu-le-len-10000-ty-dong-d48080.html` — 14 Oct 2026; cites the national business registration portal. (Confirmed 22 Dec 2026)
+- **VnEconomy — same SCEX capital increase (Tier 2):** `https://vneconomy.vn/san-tai-san-ma-hoa-scex-tang-von-len-10-nghin-ty.htm` — 14 Oct 2026; cites business registration information. (Confirmed 22 Dec 2026)
+- **Báo Đầu tư — SCEX level-4 information-security appraisal (Tier 2):** `https://baodautu.vn/scex-hoan-tat-tham-dinh-an-toan-he-thong-thong-tin-cap-do-4-d729428.html` — 23 Oct 2026; also gives the 10,000 billion VND capital. (Confirmed 22 Dec 2026)
 - **MOF News — SSC to build supervision rules (Tier 1):** `https://www.mof.gov.vn/webcenter/portal/btcvn/pages_r/l/tin-bo-tai-chinh?dDocName=MOFUCM288593`
 
 ---

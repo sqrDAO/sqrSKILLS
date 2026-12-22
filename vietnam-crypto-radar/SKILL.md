@@ -147,7 +147,8 @@ Builder-facing and direct. Crypto-native register is fine and expected (GM, BUID
   a floor, not a total: the regime is not crypto-specific and earlier 2026 batches are not
   enumerated, so check for newer approvals before answering. The 2025 approvals (1181, 2895)
   were issued under **Nghị quyết 55/2024/NQ-HĐND**; they cannot rest on 20/2026, which
-  postdates them. Which of the two the 22 Aug 2026 batch sits under is **not established** —
+  postdates them and replaced 55/2024 from 10 Jun 2026. Applications already filed by then stay
+  under 55/2024, so which of the two the 22 Aug 2026 batch sits under is **not established** —
   say so rather than picking one. Decision 2895's issue date is **CONFLICTING**: 31 Dec 2025
   per the city portal, 06 Dec 2025 per the căn cứ line of licence 1724/GP-SKHCN. Cite the
   number and the trial period 18 Dec 2025 to 17 Dec 2028, and do not assert an issue date
