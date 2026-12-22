@@ -27,6 +27,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `youai-backend-file` — the scripts that send the YouAI gateway token read its
+  destination from a read-only file, not an overridable environment variable
+  (sqrDAO/YouAI#501, #110). User approved completion.
 - `crypto-radar-circular-165-effective` — Circular 165/2026/TT-BTC marked
   EFFECTIVE from 18 Dec 2026 in the radar baseline (targeted correction, no sweep).
 - `telegram-group-summary-token` — the skill and README said `TELEGRAM_BOT_TOKEN` is

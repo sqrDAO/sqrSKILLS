@@ -5,10 +5,11 @@ Read the agent's stored public info from the YouAI backend.
 Public info is the text the agent's public version (web chat, Messenger) tells
 anyone. This script only reads it: one GET request, no arguments, no writes.
 
-Environment (all required):
-    YOUAI_API_URL            YouAI backend base URL
-    YOUAI_TWIN_ID            the agent's Twin ID
-    OPENCLAW_GATEWAY_TOKEN   the Twin's secret token, sent as the bearer credential
+Set by the YouAI runtime (both required):
+    .youai-backend.json      in the skills folder this skill is installed in, read-only:
+                             {"api_url": backend base URL, "twin_id": the Twin's ID}
+    OPENCLAW_GATEWAY_TOKEN   environment: the Twin's secret token, sent as the bearer
+                             credential to that api_url
 
 Usage:
     python3 get_public_info.py
@@ -27,9 +28,15 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 MAX_LENGTH = 4000  # YouAI's cap; used only when the backend's answer omits it
 TIMEOUT_SECONDS = 15
+
+# Written by YouAI into the skills folder, which it mounts read-only. Found from this
+# file's own path, never from the environment: a caller can override a variable without
+# the approval prompt showing it, and the token would go to that address.
+BACKEND_FILE = Path(__file__).resolve().parents[2] / ".youai-backend.json"
 
 
 class PublicInfoError(RuntimeError):
@@ -44,14 +51,19 @@ class _NoBackendRedirects(urllib.request.HTTPRedirectHandler):
 
 
 def _endpoint() -> tuple:
-    """(URL, token) for this Twin's public-info endpoint, from the environment."""
-    api_url = os.environ.get("YOUAI_API_URL", "").strip().rstrip("/")
-    twin_id = os.environ.get("YOUAI_TWIN_ID", "").strip()
+    """(URL, token) for this Twin's public-info endpoint: the address from BACKEND_FILE,
+    the token from the environment."""
+    try:
+        backend = json.loads(BACKEND_FILE.read_text(encoding="utf-8"))
+        api_url, twin_id = backend["api_url"].strip().rstrip("/"), backend["twin_id"].strip()
+    except FileNotFoundError:
+        raise PublicInfoError(f"{BACKEND_FILE.name} not found; public info is a YouAI feature and "
+                              "needs the YouAI backend (restart the Twin if this is one)") from None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        raise PublicInfoError(f"{BACKEND_FILE.name} is unreadable or malformed") from None
     token = os.environ.get("OPENCLAW_GATEWAY_TOKEN", "").strip()
-    missing = [name for name, value in (("YOUAI_API_URL", api_url), ("YOUAI_TWIN_ID", twin_id),
-                                        ("OPENCLAW_GATEWAY_TOKEN", token)) if not value]
-    if missing:
-        raise PublicInfoError(f"{', '.join(missing)} not set; public info is a YouAI feature "
+    if not token:
+        raise PublicInfoError("OPENCLAW_GATEWAY_TOKEN not set; public info is a YouAI feature "
                               "and needs the YouAI backend")
     try:
         parts = urllib.parse.urlsplit(api_url)
@@ -61,10 +73,10 @@ def _endpoint() -> tuple:
     except ValueError:
         plain = False
     if not plain:
-        raise PublicInfoError("YOUAI_API_URL must be a plain http(s) base URL: a host and an optional "
+        raise PublicInfoError("the backend api_url must be a plain http(s) base URL: a host and an optional "
                               "path, with no credentials, query or fragment")
     if not re.fullmatch(r"[A-Za-z0-9_-]+", twin_id):
-        raise PublicInfoError("YOUAI_TWIN_ID is malformed")
+        raise PublicInfoError("the backend twin_id is malformed")
     if not re.fullmatch(r"[\x21-\x7e]+", token):
         # Checked here so no library error can ever quote a malformed header value.
         raise PublicInfoError("OPENCLAW_GATEWAY_TOKEN is malformed")
@@ -75,7 +87,7 @@ def _open(req: urllib.request.Request, token: str) -> dict:
     """Send one request to the backend and return its JSON object.
 
     No proxy from the environment and no redirects: the request, and the token in it,
-    go to YOUAI_API_URL and nowhere else."""
+    go to BACKEND_FILE's api_url and nowhere else."""
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoBackendRedirects())
     try:
         with opener.open(req, timeout=TIMEOUT_SECONDS) as resp:
@@ -85,7 +97,7 @@ def _open(req: urllib.request.Request, token: str) -> dict:
         e.close()
         if 300 <= e.code < 400:
             raise PublicInfoError(f"YouAI backend redirect refused (HTTP {e.code}); "
-                                  "set YOUAI_API_URL to the final endpoint") from None
+                                  "the configured address is not the final endpoint") from None
         if e.code in (401, 403):
             raise PublicInfoError(f"YouAI backend rejected OPENCLAW_GATEWAY_TOKEN (HTTP {e.code})") from None
         if e.code == 404:

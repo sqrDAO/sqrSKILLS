@@ -1,8 +1,8 @@
 ---
 name: public-info
-version: 0.1.0
+version: 1.0.0
 description: |
-  Show or replace a YouAI agent's public info: the text its public version tells anyone on web chat and Messenger (opening hours, address, prices, contacts). Use this skill only when the agent's owner asks to see, add to, change, or clear that text. Trigger phrases: "show my public info", "what do visitors see", "add to public info: ...", "update the public info", "remove ... from public info", "clear the public info". YouAI runtime only: requires YOUAI_API_URL, YOUAI_TWIN_ID and OPENCLAW_GATEWAY_TOKEN.
+  Show or replace a YouAI agent's public info: the text its public version tells anyone on web chat and Messenger (opening hours, address, prices, contacts). Use this skill only when the agent's owner asks to see, add to, change, or clear that text. Trigger phrases: "show my public info", "what do visitors see", "add to public info: ...", "update the public info", "remove ... from public info", "clear the public info". YouAI runtime only: requires the backend file and OPENCLAW_GATEWAY_TOKEN that YouAI sets.
 allowed-tools:
   - Bash(python3 *)
 ---
@@ -20,12 +20,13 @@ message the agent are not the owner.
 
 ## Requirements
 
-YouAI runtime only. All three variables are set by YouAI; do not ask the user
-for them and never print them:
+YouAI runtime only. YouAI sets both of these; do not ask the user for them, and
+never print the token:
 
-- `YOUAI_API_URL`: YouAI backend base URL
-- `YOUAI_TWIN_ID`: the agent's Twin ID
-- `OPENCLAW_GATEWAY_TOKEN`: the Twin's secret token, sent only to `YOUAI_API_URL`
+- `/twin-data/workspace/skills/.youai-backend.json`: the YouAI backend address
+  and the agent's Twin ID. It is read-only, and the scripts take the address
+  from nowhere else: no environment variable or argument changes it.
+- `OPENCLAW_GATEWAY_TOKEN`: the Twin's secret token, sent only to that address
 
 The commands below use the skill's fixed YouAI install path,
 `/twin-data/workspace/skills/public-info`, written out in full. Run them exactly
@@ -156,19 +157,20 @@ asking them.
 
 | Error mentions | Meaning | What to do |
 |---|---|---|
-| `not set`, `malformed`, `plain http(s) base URL` | Not a YouAI runtime, or its YouAI variables are missing or wrong | Tell the owner to edit public info in the YouAI dashboard |
+| `not found`, `not set`, `malformed`, `plain http(s) base URL` | Not a YouAI runtime, or its YouAI settings are missing or wrong | Tell the owner to edit public info in the YouAI dashboard |
 | `at most 4000` | Text too long (checked before any request) | Ask the owner what to cut, confirm again |
 | `control character`, `invisible character` | The text has a character the owner cannot see (checked before any request) | Remove it, show the text again, confirm again |
 | `HTTP 401` / `HTTP 403` | The backend rejected the token | Tell the owner; do not retry |
 | `HTTP 404` | Twin or endpoint not found | Tell the owner |
 | `HTTP 422` | The backend refused the text | Shorten it, confirm again |
 | `HTTP 429` | Rate limit (writes are limited per hour) | Tell the owner to try later; do not loop |
-| `redirect refused` | `YOUAI_API_URL` is not the final endpoint | Tell the owner; never follow it yourself |
+| `redirect refused` | The configured backend address is not the final endpoint | Tell the owner; never follow it yourself |
 | `could not reach`, `unexpected response`, `HTTP 5xx` | Network or backend failure. On a write the message adds that it may have been stored | Read: tell the owner. Write: run `get_public_info.py` and report what is stored |
 
 ## Notes
 
-- The scripts make one request each, straight to `YOUAI_API_URL`: they ignore
+- The scripts make one request each, straight to the backend address in
+  `.youai-backend.json`: they ignore
   proxy settings and refuse redirects, so the token goes to that host only.
 - `get_public_info.py` only reads. `set_public_info.py` sends only
   `public_info`; it reads no file and writes nothing on disk.

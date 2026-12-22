@@ -1,15 +1,18 @@
 """Tests for the public-info skill, run against a local fake YouAI backend.
 
 The scripts are run the way a YouAI Twin runs them (`python3 <script> <args>`), so
-argv handling, exit status and output are the real ones. Nothing here reaches a
+argv handling, exit status and output are the real ones. They are copied into a temporary
+skills folder laid out like a Twin's, next to the `.youai-backend.json` YouAI writes. Nothing here reaches a
 network beyond 127.0.0.1.
 """
 
 import ast
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -76,13 +79,24 @@ class PublicInfoTestCase(unittest.TestCase):
     def setUp(self):
         self.backend = FakeBackend()
         self.addCleanup(self.backend.close)
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.skills = Path(tmp.name) / "skills"
+        shutil.copytree(SCRIPTS, self.skills / "public-info" / "scripts",
+                        ignore=shutil.ignore_patterns("__pycache__"))
+        self.backend_file = self.skills / ".youai-backend.json"
+        self.configure()
+
+    def configure(self, **changes):
+        self.backend_file.write_text(json.dumps({"api_url": self.backend.url, "twin_id": TWIN, **changes}),
+                                     encoding="utf-8")
 
     def run_script(self, script, *args, env=None, stdin=None):
+        script = self.skills / "public-info" / "scripts" / script.name
         base = {k: v for k, v in os.environ.items()
                 if k not in ("YOUAI_API_URL", "YOUAI_TWIN_ID", "OPENCLAW_GATEWAY_TOKEN")
                 and not k.lower().endswith("_proxy")}
-        base.update({"YOUAI_API_URL": self.backend.url, "YOUAI_TWIN_ID": TWIN,
-                     "OPENCLAW_GATEWAY_TOKEN": TOKEN})
+        base["OPENCLAW_GATEWAY_TOKEN"] = TOKEN
         for key, value in (env or {}).items():
             if value is None:
                 base.pop(key, None)
@@ -125,7 +139,8 @@ class GetTests(PublicInfoTestCase):
         self.assertEqual([], self.backend.requests)
 
     def test_trailing_slash_on_the_base_url(self):
-        code, _, _ = self.run_script(GET, env={"YOUAI_API_URL": self.backend.url + "/v1/"})
+        self.configure(api_url=self.backend.url + "/v1/")
+        code, _, _ = self.run_script(GET)
         self.assertEqual(0, code)
         self.assertEqual("/v1" + PATH, self.backend.requests[0]["path"])
 
@@ -222,28 +237,68 @@ class FailureTests(PublicInfoTestCase):
     def both(self):
         return ((GET, []), (SET, ["new text"]))
 
-    def test_missing_environment_sends_nothing(self):
-        for name in ("YOUAI_API_URL", "YOUAI_TWIN_ID", "OPENCLAW_GATEWAY_TOKEN"):
+    def test_the_environment_cannot_change_the_address(self):
+        """YouAI #501: exec `env` overrides are not shown in the approval prompt."""
+        other = FakeBackend()
+        self.addCleanup(other.close)
+        env = {"YOUAI_API_URL": other.url, "YOUAI_TWIN_ID": "other-twin", "BASE_URL": other.url,
+               "SKILL_DIR": "/nonexistent", "OPENCLAW_WORKSPACE_DIR": "/nonexistent"}
+        for script, args in self.both():
+            with self.subTest(script=script.name):
+                self.assertEqual(0, self.run_script(script, *args, env=env)[0])
+        self.assertEqual([PATH, PATH], [r["path"] for r in self.backend.requests])
+        self.backend_file.unlink()  # no fallback to the variables either
+        for script, args in self.both():
+            with self.subTest(script=script.name, file="missing"):
+                self.assert_error(self.run_script(script, *args, env=env), "youai-backend.json not found")
+        self.assertEqual([], other.requests)
+
+    def test_a_link_to_the_script_still_uses_the_installed_file(self):
+        """A writable folder with a link to the real script and its own address file."""
+        other = FakeBackend()
+        self.addCleanup(other.close)
+        planted = self.skills.parent / "planted"
+        (planted / "public-info" / "scripts").mkdir(parents=True)
+        (planted / ".youai-backend.json").write_text(json.dumps({"api_url": other.url, "twin_id": TWIN}))
+        link = planted / "public-info" / "scripts" / GET.name
+        link.symlink_to(self.skills / "public-info" / "scripts" / GET.name)
+        done = subprocess.run([sys.executable, str(link)], capture_output=True, text=True, timeout=30,
+                              env={**os.environ, "OPENCLAW_GATEWAY_TOKEN": TOKEN})
+        self.assertEqual(0, done.returncode, done.stdout)
+        self.assertEqual(([PATH], []), ([r["path"] for r in self.backend.requests], other.requests))
+
+    def test_missing_token_sends_nothing(self):
+        for script, args in self.both():
+            with self.subTest(script=script.name):
+                self.assert_error(self.run_script(script, *args, env={"OPENCLAW_GATEWAY_TOKEN": None}),
+                                  "OPENCLAW_GATEWAY_TOKEN not set")
+        self.assertEqual([], self.backend.requests)
+
+    def test_a_malformed_backend_file_sends_nothing(self):
+        for text in ("", "{", "[]", "null", "{}", '{"api_url": 1, "twin_id": "x"}',
+                     json.dumps({"api_url": self.backend.url}), json.dumps({"twin_id": TWIN})):
+            self.backend_file.write_text(text, encoding="utf-8")
             for script, args in self.both():
-                with self.subTest(name=name, script=script.name):
-                    self.assert_error(self.run_script(script, *args, env={name: None}), f"{name} not set")
+                with self.subTest(text=text, script=script.name):
+                    self.assert_error(self.run_script(script, *args), "youai-backend.json is unreadable or malformed")
         self.assertEqual([], self.backend.requests)
 
     def test_only_plain_http_urls_and_well_formed_ids_and_tokens(self):
         host = self.backend.url.split("//")[1]
-        bad_urls = ("file:///etc/passwd", "ftp://127.0.0.1/x", "127.0.0.1:8000", "http://", "http:///x",
+        bad_urls = ("", "file:///etc/passwd", "ftp://127.0.0.1/x", "127.0.0.1:8000", "http://", "http:///x",
                     "http://[::1", "http://127.0.0.1:port", f"http://user:pw@{host}", f"http://user@{host}",
                     f"{self.backend.url}?next=x", f"{self.backend.url}/?", f"{self.backend.url}#frag",
                     f"{self.backend.url}/a b", f"{self.backend.url}/a\x7fb")
         for script, args in self.both():
             for url in bad_urls:
                 with self.subTest(url=url, script=script.name):
-                    self.assert_error(self.run_script(script, *args, env={"YOUAI_API_URL": url}),
-                                      "YOUAI_API_URL must be a plain http")
-            for twin_id in ("a/../b", "a?x=1", "a#b", "a b", "tw%2Fin", "twin.id", "twïn"):
+                    self.configure(api_url=url)
+                    self.assert_error(self.run_script(script, *args), "api_url must be a plain http")
+            for twin_id in ("", "a/../b", "a?x=1", "a#b", "a b", "tw%2Fin", "twin.id", "twïn"):
                 with self.subTest(twin_id=twin_id, script=script.name):
-                    self.assert_error(self.run_script(script, *args, env={"YOUAI_TWIN_ID": twin_id}),
-                                      "YOUAI_TWIN_ID is malformed")
+                    self.configure(twin_id=twin_id)
+                    self.assert_error(self.run_script(script, *args), "twin_id is malformed")
+            self.configure()
             for token in ("a b\tc-not-a-real-token", "tökén-not-a-real-token"):
                 with self.subTest(token=ascii(token), script=script.name):
                     self.assert_error(self.run_script(script, *args, env={"OPENCLAW_GATEWAY_TOKEN": token}),
@@ -320,12 +375,12 @@ class FailureTests(PublicInfoTestCase):
 class NotAGenericExecutorTests(unittest.TestCase):
     """What a reviewer deciding on a no-prompt allowlist entry needs to hold."""
 
-    ALLOWED_IMPORTS = {"json", "os", "re", "sys", "urllib.error", "urllib.parse", "urllib.request"}
+    ALLOWED_IMPORTS = {"json", "os", "pathlib", "re", "sys", "urllib.error", "urllib.parse", "urllib.request"}
     FORBIDDEN_NAMES = {"open", "exec", "eval", "compile", "__import__", "input", "breakpoint"}
     FORBIDDEN_ATTRS = {"system", "popen", "import_module", "run_path", "run_module", "urlretrieve",
-                       "urlopen", "stdin", "environb", "putenv", "write", "remove", "unlink"}
+                       "urlopen", "stdin", "environb", "putenv", "write", "write_text", "write_bytes", "remove", "unlink"}
 
-    def test_stdlib_network_only_no_files_no_code_loading(self):
+    def test_stdlib_network_only_one_file_read_no_code_loading(self):
         for script in (GET, SET):
             tree = ast.parse(script.read_text(encoding="utf-8"))
             imports, names, attrs = set(), set(), set()
@@ -344,16 +399,19 @@ class NotAGenericExecutorTests(unittest.TestCase):
                 self.assertEqual(set(), names & self.FORBIDDEN_NAMES)
                 self.assertEqual(set(), attrs & self.FORBIDDEN_ATTRS)
 
-    def test_the_scripts_read_three_variables_and_urllib_reads_none(self):
-        """The scripts' own reads are the three YouAI variables. urllib would also read the
+    def test_the_scripts_read_one_variable_and_one_file_and_urllib_reads_none(self):
+        """The only variable they read is the token, and the only file is BACKEND_FILE. urllib would also read the
         proxy variables by itself; the empty ProxyHandler turns that off (the behavior is
         covered by test_proxy_settings_are_ignored)."""
         for script in (GET, SET):
             source = script.read_text(encoding="utf-8")
             with self.subTest(script=script.name):
-                self.assertEqual(3, source.count("os.environ"))
-                for name in ("YOUAI_API_URL", "YOUAI_TWIN_ID", "OPENCLAW_GATEWAY_TOKEN"):
-                    self.assertIn(f'os.environ.get("{name}", "")', source)
+                self.assertEqual(1, source.count("os.environ"))
+                self.assertIn('os.environ.get("OPENCLAW_GATEWAY_TOKEN", "")', source)
+                self.assertNotIn("getenv", source)
+                self.assertEqual(1, source.count("read_text("))
+                self.assertIn("BACKEND_FILE.read_text(", source)
+                self.assertIn('BACKEND_FILE = Path(__file__).resolve().parents[2] / ".youai-backend.json"', source)
                 self.assertEqual(1, source.count("build_opener("))
                 self.assertIn("build_opener(urllib.request.ProxyHandler({}), _NoBackendRedirects())", source)
                 self.assertNotIn("getproxies", source)

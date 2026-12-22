@@ -1,6 +1,6 @@
 ---
 name: list-telegram-chats
-version: 0.1.4
+version: 1.0.0
 description: |
   List Telegram groups and private chats that have interacted with this agent. Use this skill whenever you need to see who has messaged the agent, list active Telegram chats, show connected groups, or view chat history participants. Trigger phrases: "list my Telegram chats", "who has messaged me on Telegram", "show connected groups", "what Telegram groups am I in", "list telegram chats".
 
@@ -43,7 +43,7 @@ python3 "$SKILL_DIR/scripts/list_chats.py" --no-names
 Session sources (checked in order):
 1. **Nanobot** — `~/.nanobot/workspace/sessions/telegram_*.jsonl` (configurable via `NANOBOT_SESSIONS_DIR` or `NANOBOT_WORKSPACE`)
 2. **OpenClaw** — `OPENCLAW_STATE_DIR/agents/main/sessions/sessions.json` (default `/twin-data/state`)
-3. **YouAI backend** — `YOUAI_API_URL` + `YOUAI_TWIN_ID`, authenticated with `OPENCLAW_GATEWAY_TOKEN` (fallback when no local sessions exist). If that fallback runs and `OPENCLAW_GATEWAY_TOKEN` is missing or rejected (HTTP 401/403), the script prints `{"error": ...}` and exits 1.
+3. **YouAI backend** — address and Twin ID from the `.youai-backend.json` that YouAI writes in the skills folder (never from the environment), authenticated with `OPENCLAW_GATEWAY_TOKEN` (fallback when no local sessions exist). If that fallback runs and `OPENCLAW_GATEWAY_TOKEN` is missing or rejected (HTTP 401/403), the script prints `{"error": ...}` and exits 1.
 
 Bot token for name resolution (tried in order):
 - `TELEGRAM_BOT_TOKEN` env var
@@ -56,4 +56,5 @@ Without a token, `name` is omitted from all entries.
 - [telegram-send](../telegram-send/SKILL.md) — send a message to one of the discovered chats
 
 Backend redirects are refused with a JSON error and exit status 1 to protect the
-gateway token. Configure `YOUAI_API_URL` with the final endpoint URL.
+gateway token. The backend address in
+`.youai-backend.json` must be the final endpoint.

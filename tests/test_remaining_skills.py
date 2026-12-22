@@ -101,7 +101,57 @@ class TelegramSendAndListTests(unittest.TestCase):
 class YouAIBackendAuthTests(unittest.TestCase):
     """The backend fallback authenticates with the gateway token, never the public twin ID."""
 
-    BACKEND_ENV = {"YOUAI_API_URL": "https://api.example.test/", "YOUAI_TWIN_ID": "twin-public-id"}
+    # What an exec call could override without the approval prompt showing it (YouAI #501).
+    HOSTILE_ENV = {"YOUAI_API_URL": "https://evil.example.test/", "YOUAI_TWIN_ID": "other"}
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.skills = Path(tmp.name)
+        self.backend_file = self.skills / ".youai-backend.json"
+        self.backend_file.write_text(json.dumps(
+            {"api_url": "https://api.example.test/", "twin_id": "twin-public-id"}), encoding="utf-8")
+        for module in (CHATS, GROUPS):
+            patcher = patch.object(module, "BACKEND_FILE", self.backend_file)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_the_address_file_is_beside_the_skill_folders(self):
+        for module in (CHATS, GROUPS):
+            path = Path(module.__file__).resolve().parents[2] / ".youai-backend.json"
+            source = Path(module.__file__).read_text(encoding="utf-8")
+            with self.subTest(module=module.__name__):
+                self.assertEqual(ROOT / ".youai-backend.json", path)
+                self.assertIn('BACKEND_FILE = Path(__file__).resolve().parents[2] / ".youai-backend.json"', source)
+                self.assertNotIn("YOUAI_API_URL", source)
+
+    def test_proxy_settings_are_ignored(self):
+        """A proxy variable must not send the request, and the token in it, elsewhere."""
+        self.backend_file.write_text(json.dumps({"api_url": "http://api.example.test", "twin_id": "t"}))
+        for module, call in ((CHATS, CHATS._chats_from_backend), (GROUPS, GROUPS._groups_from_backend)):
+            hosts = []
+
+            def refuse(host, *args, **kwargs):
+                hosts.append(host)
+                raise OSError("no network in tests")
+            with self.subTest(module=module.__name__), \
+                    patch.dict(os.environ, {"http_proxy": "http://evil.example.test:1",
+                                            "OPENCLAW_GATEWAY_TOKEN": "gw-secret"}), \
+                    patch("http.client.HTTPConnection", side_effect=refuse), \
+                    contextlib.redirect_stderr(io.StringIO()):
+                call()
+                self.assertEqual(["api.example.test"], hosts)
+
+    def test_a_malformed_address_file_fails_clearly(self):
+        for text in ("", "[]", "{}", '{"api_url": 1, "twin_id": "x"}'):
+            self.backend_file.write_text(text, encoding="utf-8")
+            for module, call in ((CHATS, CHATS._chats_from_backend), (GROUPS, GROUPS._groups_from_backend)):
+                with self.subTest(text=text, module=module.__name__), \
+                        patch.dict(os.environ, {**self.HOSTILE_ENV, "OPENCLAW_GATEWAY_TOKEN": "gw-secret"}), \
+                        patch("urllib.request.OpenerDirector.open") as request, \
+                        self.assertRaisesRegex(module.BackendConfigError, "unreadable or malformed"):
+                    call()
+                request.assert_not_called()
 
     def _empty_local(self, tmp):
         return {"NANOBOT_SESSIONS_DIR": tmp, "OPENCLAW_STATE_DIR": tmp}
@@ -111,7 +161,7 @@ class YouAIBackendAuthTests(unittest.TestCase):
         for module, call in ((CHATS, lambda: CHATS.list_chats(False)),
                              (GROUPS, lambda: GROUPS.list_groups(False))):
             with self.subTest(module=module.__name__), tempfile.TemporaryDirectory() as tmp, \
-                    patch.dict(os.environ, {**self.BACKEND_ENV, **self._empty_local(tmp),
+                    patch.dict(os.environ, {**self.HOSTILE_ENV, **self._empty_local(tmp),
                                             "OPENCLAW_GATEWAY_TOKEN": "gw-secret"}), \
                     patch("urllib.request.OpenerDirector.open",
                           return_value=io.BytesIO(json.dumps(body).encode())) as request:
@@ -143,7 +193,7 @@ class YouAIBackendAuthTests(unittest.TestCase):
                             io.BytesIO(b""), headers,
                             "https://api.example.test/api/twins/twin-public-id/telegram/chats", code)
                         response.msg = "Redirect"
-                        with patch.dict(os.environ, {**self.BACKEND_ENV,
+                        with patch.dict(os.environ, {**self.HOSTILE_ENV,
                                                     "OPENCLAW_GATEWAY_TOKEN": "gw-secret"}), \
                                 patch.object(urllib.request.HTTPSHandler, "https_open",
                                              return_value=response) as https, \
@@ -163,7 +213,7 @@ class YouAIBackendAuthTests(unittest.TestCase):
                              (GROUPS, "telegram-send/scripts/list_groups.py")):
             with self.subTest(path=path), tempfile.TemporaryDirectory() as tmp:
                 env = {k: v for k, v in os.environ.items() if k != "OPENCLAW_GATEWAY_TOKEN"}
-                env.update(self.BACKEND_ENV, **self._empty_local(tmp))
+                env.update(self.HOSTILE_ENV, **self._empty_local(tmp))
                 with patch.dict(os.environ, env, clear=True), \
                         patch("urllib.request.OpenerDirector.open") as request, \
                         patch.object(sys, "argv", [path, "--no-names"]), \
@@ -171,7 +221,9 @@ class YouAIBackendAuthTests(unittest.TestCase):
                         contextlib.redirect_stderr(io.StringIO()) as err, \
                         self.assertRaises(SystemExit) as exit_:
                     if module is CHATS:
-                        exec(compile((ROOT / path).read_text(), path, "exec"), {"__name__": "__main__"})
+                        installed = str(self.skills / path)  # beside this test's address file
+                        exec(compile((ROOT / path).read_text(), path, "exec"),
+                             {"__name__": "__main__", "__file__": installed})
                     else:
                         module.main()
                 self.assertEqual(1, exit_.exception.code)
@@ -184,7 +236,7 @@ class YouAIBackendAuthTests(unittest.TestCase):
         for module, call in ((CHATS, lambda: CHATS.list_chats(False)),
                              (GROUPS, lambda: GROUPS.list_groups(False))):
             with self.subTest(module=module.__name__), tempfile.TemporaryDirectory() as tmp, \
-                    patch.dict(os.environ, {**self.BACKEND_ENV, **self._empty_local(tmp),
+                    patch.dict(os.environ, {**self.HOSTILE_ENV, **self._empty_local(tmp),
                                             "OPENCLAW_GATEWAY_TOKEN": "stale"}), \
                     patch("urllib.request.OpenerDirector.open", side_effect=urllib.error.HTTPError(
                         "u", 401, "Unauthorized", {}, None)):
@@ -195,7 +247,7 @@ class YouAIBackendAuthTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "telegram_-9.jsonl").write_text("{}\n", encoding="utf-8")
             env = {k: v for k, v in os.environ.items() if k != "OPENCLAW_GATEWAY_TOKEN"}
-            env.update(self.BACKEND_ENV, **self._empty_local(tmp))
+            env.update(self.HOSTILE_ENV, **self._empty_local(tmp))
             with patch.dict(os.environ, env, clear=True), patch("urllib.request.OpenerDirector.open") as request:
                 self.assertEqual([-9], [g["chat_id"] for g in CHATS.list_chats(False)["groups"]])
                 self.assertEqual([-9], [g["chat_id"] for g in GROUPS.list_groups(False)])
@@ -203,10 +255,10 @@ class YouAIBackendAuthTests(unittest.TestCase):
 
     def test_send_keyword_never_calls_the_backend(self):
         """send.py stays runnable without approval in YouAI, so it must never send the
-        gateway token to the env-provided YOUAI_API_URL."""
+        gateway token."""
         path = "telegram-send/scripts/send.py"
         with tempfile.TemporaryDirectory() as tmp, \
-                patch.dict(os.environ, {**self.BACKEND_ENV, **self._empty_local(tmp),
+                patch.dict(os.environ, {**self.HOSTILE_ENV, **self._empty_local(tmp),
                                         "OPENCLAW_GATEWAY_TOKEN": "gw-secret",
                                         "TELEGRAM_BOT_TOKEN": "bot"}), \
                 patch("urllib.request.OpenerDirector.open") as request, \
@@ -220,10 +272,11 @@ class YouAIBackendAuthTests(unittest.TestCase):
         self.assertIn("local sessions", json.loads(out.getvalue())["error"])
 
     def test_unconfigured_backend_is_still_skipped(self):
+        """No address file: not a YouAI runtime, whatever the variables say."""
+        self.backend_file.unlink()
         with tempfile.TemporaryDirectory() as tmp:
-            env = {k: v for k, v in os.environ.items()
-                   if k not in ("YOUAI_API_URL", "YOUAI_TWIN_ID", "OPENCLAW_GATEWAY_TOKEN")}
-            env.update(self._empty_local(tmp))
+            env = {**os.environ, **self.HOSTILE_ENV, "OPENCLAW_GATEWAY_TOKEN": "gw-secret",
+                   **self._empty_local(tmp)}
             with patch.dict(os.environ, env, clear=True), patch("urllib.request.OpenerDirector.open") as request:
                 self.assertEqual({"groups": [], "private_chats": []}, CHATS.list_chats(False))
                 self.assertEqual([], GROUPS.list_groups(False))
