@@ -1,6 +1,6 @@
 ---
 name: telegram-send
-version: 0.1.5
+version: 1.0.0
 description: |
   Send a message to a Telegram group or channel this agent's Telegram bot can access. Use this skill whenever the user asks to send, post, or broadcast a message to a Telegram group or channel. Trigger phrases: "send a message to [group]", "post to Telegram", "broadcast to [channel]", "message the [group name] Telegram group". Requires TELEGRAM_BOT_TOKEN.
 allowed-tools:
@@ -26,8 +26,7 @@ This skill lets the user instruct the agent to broadcast a message to any Telegr
 
 ## Optional (YouAI runtime)
 
-- `YOUAI_API_URL` — YouAI backend URL (fallback group discovery when no local sessions exist)
-- `YOUAI_TWIN_ID` — Twin ID (required together with `YOUAI_API_URL`)
+- `.youai-backend.json` in the skills folder — written by YouAI: the backend address and Twin ID (fallback group discovery when no local sessions exist). The address can't be set with an environment variable, so a command can't redirect the token.
 - `OPENCLAW_GATEWAY_TOKEN` — the twin's secret token, sent as the backend bearer credential. Used only when local sessions are empty; if it is missing or rejected, `list_groups.py` prints `{"error": ...}` and exits 1. `send.py --keyword` matches local-session groups only and never calls the backend.
 
 ## Commands
@@ -104,4 +103,5 @@ Prints one JSON result containing per-group success/error records. Exits 0 if al
 - [list-telegram-chats](../list-telegram-chats/SKILL.md) — list all known chats before deciding where to send
 
 Backend redirects are refused with a JSON error and exit status 1 to protect the
-gateway token. Configure `YOUAI_API_URL` with the final endpoint URL.
+gateway token. The backend address in
+`.youai-backend.json` must be the final endpoint.

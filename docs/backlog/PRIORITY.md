@@ -25,6 +25,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `youai-backend-file` — the scripts that send the YouAI gateway token took its
+   destination from an overridable environment variable (sqrDAO/YouAI#501). Merge
+   after the YouAI change that writes the file is live.
+
 ## Recently shipped
 
 - `crypto-radar-circular-165-effective` — Circular 165/2026/TT-BTC marked

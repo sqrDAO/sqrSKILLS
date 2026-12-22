@@ -16,3 +16,6 @@ CLAUDE.md
 # config is generated from the workflow's `settings` input, not source.
 .gemini/
 gemini-artifacts/
+
+# YouAI backend address read by the skill scripts (local runs only)
+.youai-backend.json

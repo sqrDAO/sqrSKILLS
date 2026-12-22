@@ -59,9 +59,9 @@ npx skills add sqrdao/sqrSKILLS@public-info
 
 | Skill | Required | Optional |
 |-------|----------|----------|
-| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state for group discovery); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback for group discovery) |
-| list-telegram-chats | — | `TELEGRAM_BOT_TOKEN` or `NANOBOT_CONFIG` (chat names; omitted without a token); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state); `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (YouAI backend fallback) |
-| public-info | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` (all set by the YouAI runtime) | — |
+| telegram-send | `TELEGRAM_BOT_TOKEN` | `NANOBOT_CONFIG` (token auto-discovery); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state for group discovery); `OPENCLAW_GATEWAY_TOKEN` and `.youai-backend.json` in the skills folder (YouAI backend fallback for group discovery, both set by the YouAI runtime) |
+| list-telegram-chats | — | `TELEGRAM_BOT_TOKEN` or `NANOBOT_CONFIG` (chat names; omitted without a token); `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` (local session state); `OPENCLAW_GATEWAY_TOKEN` and `.youai-backend.json` in the skills folder (YouAI backend fallback, both set by the YouAI runtime) |
+| public-info | `OPENCLAW_GATEWAY_TOKEN` and `.youai-backend.json` in the skills folder (both set by the YouAI runtime) | — |
 | nearby-places-search | `GOOGLE_PLACES_API_KEY` (or a `.google-places.env` file in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` (workspace for `MEMORY.md` coordinates and the key file) |
 | llm-wiki | — | `WIKI_DIR` (defaults to `./wiki/`) |
 | vietnam-visa-check | — | — |

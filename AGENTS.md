@@ -87,17 +87,22 @@ SKILL_DIR=./vietnam-visa-check \
   python3 vietnam-visa-check/scripts/query_visa.py --nationality US --duration_days 14
 
 SKILL_DIR=./telegram-send \
-  TELEGRAM_BOT_TOKEN=<token> YOUAI_API_URL=<url> YOUAI_TWIN_ID=<id> \
-  OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
+  TELEGRAM_BOT_TOKEN=<token> OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
   python3 telegram-send/scripts/list_groups.py
 
 SKILL_DIR=./public-info \
-  YOUAI_API_URL=<url> YOUAI_TWIN_ID=<id> OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
+  OPENCLAW_GATEWAY_TOKEN=<gateway-token> \
   python3 public-info/scripts/get_public_info.py
 
 WIKI_DIR=./wiki SKILL_DIR=./llm-wiki \
   python3 llm-wiki/scripts/search.py "my query"
 ```
+
+The scripts that call the YouAI backend (`list_groups.py`, `list_chats.py` and both
+public-info ones) read its address and the Twin ID from `.youai-backend.json` beside the
+skill directories, here the repo root: `{"api_url": "<url>", "twin_id": "<id>"}`. It is
+gitignored. Never take that address from the environment or an argument: they send
+`OPENCLAW_GATEWAY_TOKEN` to it, and an approval prompt does not show a changed variable.
 
 ## Repository Checks
 
@@ -314,10 +319,10 @@ Required sections are **Goal**, **Files**, **Acceptance**, and **Verify**.
 | Skill | Required Env Vars | Optional Env Vars |
 |-------|-------------------|-------------------|
 | `nearby-places-search` | `GOOGLE_PLACES_API_KEY` (or `.google-places.env` in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` |
-| `telegram-send` | `TELEGRAM_BOT_TOKEN` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN`, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` |
-| `list-telegram-chats` | None | `TELEGRAM_BOT_TOKEN` for name resolution, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` |
+| `telegram-send` | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`), `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` |
+| `list-telegram-chats` | None | `TELEGRAM_BOT_TOKEN` for name resolution, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`) |
 | `telegram-group-summary` | None | `OPENCLAW_STATE_DIR`, `TELEGRAM_BOT_TOKEN` for Bot API fallback |
-| `public-info` | `YOUAI_API_URL`, `YOUAI_TWIN_ID`, `OPENCLAW_GATEWAY_TOKEN` | None |
+| `public-info` | `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`) | None |
 | `llm-wiki` | None | `WIKI_DIR` |
 | `vietnam-visa-check` | None | None |
 | `web3-opportunities` | None | None |

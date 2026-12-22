@@ -5,8 +5,8 @@ List Telegram group chats this agent is known to be a member of.
 Sources (in priority order):
   1. Nanobot sessions: ~/.nanobot/workspace/sessions/telegram_*.jsonl
   2. OpenClaw sessions.json
-  3. YouAI backend API (YOUAI_API_URL + YOUAI_TWIN_ID, authenticated with
-     OPENCLAW_GATEWAY_TOKEN)
+  3. YouAI backend API (address from the .youai-backend.json that YouAI puts in the
+     skills folder, authenticated with OPENCLAW_GATEWAY_TOKEN)
 
 Group names are resolved via the Telegram Bot API (getChat).
 
@@ -26,6 +26,12 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
+
+# Written by YouAI into the skills folder, which it mounts read-only. Found from this
+# file's own path, never from the environment: a caller can override a variable without
+# the approval prompt showing it, and the token would go to that address.
+BACKEND_FILE = Path(__file__).resolve().parents[2] / ".youai-backend.json"
 
 
 def _telegram_bot_token() -> str:
@@ -128,8 +134,13 @@ def _groups_from_backend() -> list:
     Authenticates with the twin's secret gateway token. The twin ID is public and is
     never accepted as a credential.
     """
-    api_url = os.environ.get("YOUAI_API_URL", "").rstrip("/")
-    twin_id = os.environ.get("YOUAI_TWIN_ID", "").strip()
+    try:
+        backend = json.loads(BACKEND_FILE.read_text(encoding="utf-8"))
+        api_url, twin_id = backend["api_url"].strip().rstrip("/"), backend["twin_id"].strip()
+    except FileNotFoundError:
+        return []  # not a YouAI runtime
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        raise BackendConfigError(f"{BACKEND_FILE.name} is unreadable or malformed") from None
 
     if not api_url or not twin_id:
         return []
@@ -137,7 +148,7 @@ def _groups_from_backend() -> list:
     if not token:
         raise BackendConfigError(
             "OPENCLAW_GATEWAY_TOKEN is not set; it is required to query the YouAI "
-            "backend (YOUAI_API_URL) for Telegram groups"
+            "backend for Telegram groups"
         )
 
     url = f"{api_url}/api/twins/{urllib.parse.quote(twin_id)}/telegram/chats"
@@ -154,7 +165,7 @@ def _groups_from_backend() -> list:
         if 300 <= e.code < 400:
             raise BackendConfigError(
                 f"YouAI backend redirect refused (HTTP {e.code}); "
-                "set YOUAI_API_URL to the final endpoint"
+                "the configured address is not the final endpoint"
             ) from None
         if e.code in (401, 403):
             raise BackendConfigError(
@@ -206,7 +217,7 @@ def _resolve_names(groups: list) -> list:
 
 def list_groups(resolve_names: bool = True, use_backend: bool = True) -> list:
     """Known groups from local sessions; the YouAI backend only when they are empty
-    and use_backend is set (it sends OPENCLAW_GATEWAY_TOKEN to YOUAI_API_URL)."""
+    and use_backend is set (it sends OPENCLAW_GATEWAY_TOKEN there)."""
     nanobot = _groups_from_nanobot_sessions()
     openclaw = _groups_from_openclaw_sessions()
     seen: set = set()
