@@ -226,7 +226,7 @@ class BaselineFactTest(unittest.TestCase):
 
     def test_resolution_20_is_not_reasserted_as_the_enabling_instrument(self):
         # The failure this guards is a refresh restoring the old framing wholesale.
-        # 20/2026 may detail or replace 55/2024; which one the Aug 2026 batch issued
+        # 20/2026 replaced 55/2024 on 10 Jun 2026; which one the Aug 2026 batch issued
         # under is an open question, not a fact.
         self.assertIn("cannot be what the 2025 approvals were issued under", self.text)
 
@@ -347,29 +347,33 @@ class BaselineFactTest(unittest.TestCase):
         self.assertIn("not a signature date", self.text)
         self.assertNotIn("Tier 1 by signature", self.text)
 
-    def test_resolution_20_confirms_existence_not_effect(self):
-        # sources.md requires Tier 1, a named law firm, or two independent Tier-2
-        # sources. VnEconomy and LuatVietnam both carry the number, council and
-        # date, so the instrument is confirmed; neither was read for its effective
-        # date or repeal status (LuatVietnam paywalls them), so those stay open.
+    def test_resolution_20_is_in_force_and_replaces_55_2024(self):
+        # Read from the signed text on 22 Dec 2026: Điều 2 sets the date and the
+        # replacement, Điều 3 keeps already-filed applications under 55/2024.
+        row = [
+            line for line in self.text.splitlines()
+            if line.startswith("| **Nghị quyết 20/2026/NQ-HĐND (Da Nang)**")
+        ]
+        self.assertEqual(1, len(row), "expected exactly one table row")
         self.assertIn(
-            "ISSUED / CONFIRMED (LOCAL); effect and status NEEDS_PRIMARY_SOURCE",
-            self.text,
+            "| EFFECTIVE / CONFIRMED (LOCAL) "
+            "| Issued 29 May 2026; effective 10 Jun 2026 |",
+            row[0],
         )
-        self.assertNotIn("ENACTED / CONFIRMED (LOCAL) | Signed 29 May 2026", self.text)
-        self.assertNotIn("no repeal of 55/2024", self.text)
+        self.assertIn("continue under 55/2024", row[0])
+        self.assertIn("REPLACED by 20/2026/NQ-HĐND from 10 Jun 2026", self.text)
 
-    def test_no_unconfirmed_effective_dates_on_the_da_nang_instruments(self):
-        # A reported 10 Jun 2026 effective date for Resolution 20 could not be
-        # confirmed against any source, so it is not asserted. Both Da Nang rows
-        # say what their anchor actually carries instead of implying a date.
-        self.assertNotIn("effective 10 Jun 2026", self.text)
-        self.assertIn(
-            "Issued 29 May 2026; no effective date stated in the anchor", self.text
-        )
+    def test_august_2026_batch_still_has_no_stated_effective_date_or_basis(self):
+        # The replacement does not decide what 3809-3812 cite: the transition rule
+        # lets applications filed before 10 Jun 2026 finish under 55/2024.
         self.assertIn(
             "No separate legal effective date is stated in the anchor", self.text
         )
+        self.assertIn("Which resolution did Decisions 3809–3812/QĐ-UBND", self.text)
+
+    def test_decision_3776_is_recorded_as_the_basal_pay_expansion(self):
+        self.assertIn("names Basal Pay and Công ty Cổ phần Alphatrue Solutions", self.text)
+        self.assertNotIn("its link to Basal Pay and its site list UNVERIFIED", self.text)
 
     def test_umi_pay_scope_discrepancy_stays_flagged_not_resolved_by_guess(self):
         # Pre-approval filings describe a prediction-market element the decision
