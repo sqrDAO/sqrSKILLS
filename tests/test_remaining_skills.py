@@ -125,6 +125,23 @@ class YouAIBackendAuthTests(unittest.TestCase):
                 self.assertIn('BACKEND_FILE = Path(__file__).resolve().parents[2] / ".youai-backend.json"', source)
                 self.assertNotIn("YOUAI_API_URL", source)
 
+    def test_proxy_settings_are_ignored(self):
+        """A proxy variable must not send the request, and the token in it, elsewhere."""
+        self.backend_file.write_text(json.dumps({"api_url": "http://api.example.test", "twin_id": "t"}))
+        for module, call in ((CHATS, CHATS._chats_from_backend), (GROUPS, GROUPS._groups_from_backend)):
+            hosts = []
+
+            def refuse(host, *args, **kwargs):
+                hosts.append(host)
+                raise OSError("no network in tests")
+            with self.subTest(module=module.__name__), \
+                    patch.dict(os.environ, {"http_proxy": "http://evil.example.test:1",
+                                            "OPENCLAW_GATEWAY_TOKEN": "gw-secret"}), \
+                    patch("http.client.HTTPConnection", side_effect=refuse), \
+                    contextlib.redirect_stderr(io.StringIO()):
+                call()
+                self.assertEqual(["api.example.test"], hosts)
+
     def test_a_malformed_address_file_fails_clearly(self):
         for text in ("", "[]", "{}", '{"api_url": 1, "twin_id": "x"}'):
             self.backend_file.write_text(text, encoding="utf-8")

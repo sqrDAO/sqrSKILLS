@@ -26,7 +26,7 @@ This skill lets the user instruct the agent to broadcast a message to any Telegr
 
 ## Optional (YouAI runtime)
 
-- `.youai-backend.json` in the skills folder — written by YouAI: the backend address and Twin ID (fallback group discovery when no local sessions exist). The address can't be set with an environment variable, so a command can't redirect the token.
+- `.youai-backend.json` in the skills folder — written by YouAI: the backend address and Twin ID (fallback group discovery when no local sessions exist). `list_groups.py` ignores any address in an environment variable.
 - `OPENCLAW_GATEWAY_TOKEN` — the twin's secret token, sent as the backend bearer credential. Used only when local sessions are empty; if it is missing or rejected, `list_groups.py` prints `{"error": ...}` and exits 1. `send.py --keyword` matches local-session groups only and never calls the backend.
 
 ## Commands

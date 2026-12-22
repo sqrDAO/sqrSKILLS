@@ -184,7 +184,9 @@ def _chats_from_backend() -> dict:
         url, headers={"Authorization": f"Bearer {token}"}, method="GET"
     )
     try:
-        with urllib.request.build_opener(_NoBackendRedirects()).open(req, timeout=10) as resp:
+        # No proxy from the environment either: the token goes to api_url and nowhere else.
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoBackendRedirects())
+        with opener.open(req, timeout=10) as resp:
             data = json.loads(resp.read())
     except urllib.error.HTTPError as e:
         e.close()

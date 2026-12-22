@@ -22,3 +22,5 @@
 
 ## Notes
 - **Merge only after the YouAI change that writes the file is deployed.** Twins install this repository's `main` at every restart; without the file, public info stops working and Telegram group lookup loses its backend fallback.
+- **Revert:** revert this before reverting the YouAI change. YouAI still sets the old variables, so the old scripts work, with the old weakness.
+- Not covered: a command that names its script through a variable (`$SKILL_DIR`) can be pointed at another file. YouAI's rules use literal paths; tracked in sqrDAO/YouAI#508.
