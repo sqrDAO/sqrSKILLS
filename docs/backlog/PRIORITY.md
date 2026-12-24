@@ -27,6 +27,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `public-info-python-flags` — `public-info/SKILL.md` shows its commands as
+  `python3 -E -s …`, the same as YouAI's rule (sqrDAO/YouAI#498, #111). User approved
+  completion.
 - `youai-backend-file` — the scripts that send the YouAI gateway token read its
   destination from a read-only file, not an overridable environment variable
   (sqrDAO/YouAI#501, #110). User approved completion.
