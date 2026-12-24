@@ -1,6 +1,6 @@
 ---
 name: public-info
-version: 1.0.0
+version: 1.0.1
 description: |
   Show or replace a YouAI agent's public info: the text its public version tells anyone on web chat and Messenger (opening hours, address, prices, contacts). Use this skill only when the agent's owner asks to see, add to, change, or clear that text. Trigger phrases: "show my public info", "what do visitors see", "add to public info: ...", "update the public info", "remove ... from public info", "clear the public info". YouAI runtime only: requires the backend file and OPENCLAW_GATEWAY_TOKEN that YouAI sets.
 allowed-tools:
@@ -33,6 +33,9 @@ The commands below use the skill's fixed YouAI install path,
 as shown. Do not put `$SKILL_DIR` or any other variable in a command: a
 variable can be pointed somewhere else, and then the command the owner reads
 and approves is not the one that runs.
+
+Keep `-E -s` in every command. They make Python ignore `PYTHON*` environment
+variables and user-installed packages, which the approval prompt does not show.
 
 ## Rules
 
@@ -69,7 +72,7 @@ and approves is not the one that runs.
 ### Read the stored text
 
 ```bash
-python3 /twin-data/workspace/skills/public-info/scripts/get_public_info.py
+python3 -E -s /twin-data/workspace/skills/public-info/scripts/get_public_info.py
 ```
 
 ```json
@@ -83,13 +86,13 @@ dashboard) or `"twin"` (this skill).
 ### Replace the text
 
 ```bash
-python3 /twin-data/workspace/skills/public-info/scripts/set_public_info.py '<full new text>'
+python3 -E -s /twin-data/workspace/skills/public-info/scripts/set_public_info.py '<full new text>'
 ```
 
 Example:
 
 ```bash
-python3 /twin-data/workspace/skills/public-info/scripts/set_public_info.py 'Open Mon-Fri 9:00-18:00.
+python3 -E -s /twin-data/workspace/skills/public-info/scripts/set_public_info.py 'Open Mon-Fri 9:00-18:00.
 Saturdays we close at 21:00.'
 ```
 
@@ -123,7 +126,7 @@ goes live at the agent's next restart; tell the owner.
 ### Remove all public info
 
 ```bash
-python3 /twin-data/workspace/skills/public-info/scripts/set_public_info.py --clear
+python3 -E -s /twin-data/workspace/skills/public-info/scripts/set_public_info.py --clear
 ```
 
 Only when the owner asked to clear everything. First tell the owner that

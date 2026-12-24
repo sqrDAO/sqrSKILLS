@@ -25,6 +25,10 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    refresh has since moved, and listed telegram-send's optional YouAI variables as
    required. Docs only.
 
+4. `public-info-python-flags` — `public-info/SKILL.md` shows `python3 …` while
+   YouAI's rule for the same scripts says `python3 -E -s …` (sqrDAO/YouAI#498).
+   Requested in the review of sqrDAO/YouAI#500. Ranked last, not on agreed priority.
+
 ## Recently shipped
 
 - `youai-backend-file` — the scripts that send the YouAI gateway token read its

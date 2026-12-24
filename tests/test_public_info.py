@@ -450,7 +450,7 @@ class NotAGenericExecutorTests(unittest.TestCase):
         self.assertEqual(4, len(commands))
         for line in commands:
             with self.subTest(line=line):
-                self.assertRegex(line, r"^python3 /twin-data/workspace/skills/public-info/scripts/"
+                self.assertRegex(line, r"^python3 -E -s /twin-data/workspace/skills/public-info/scripts/"
                                        r"(get_public_info\.py$|set_public_info\.py ('|--clear$))")
                 self.assertNotIn("$", line)
         self.assertEqual(1, text.count("$SKILL_DIR"))  # only the sentence that forbids it
