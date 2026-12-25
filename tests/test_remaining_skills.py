@@ -25,12 +25,12 @@ def load(name, path):
     return module
 
 
-SUMMARY = load("remaining_summary", "telegram-group-summary/scripts/fetch_messages.py")
+SUMMARY = load("remaining_summary", "archive/telegram-group-summary/scripts/fetch_messages.py")
 SEND = load("remaining_send", "telegram-send/scripts/send.py")
 GROUPS = load("remaining_groups", "telegram-send/scripts/list_groups.py")
 CHATS = load("remaining_chats", "list-telegram-chats/scripts/list_chats.py")
 PLACES = load("remaining_places", "nearby-places-search/scripts/search_places.py")
-LUMA = load("remaining_luma", "luma-calendar/scripts/luma_calendar.py")
+LUMA = load("remaining_luma", "archive/luma-calendar/scripts/luma_calendar.py")
 WORKBOOK = load("remaining_workbook", "business-model-to-market/scripts/build_gtm_workbook.py")
 
 

@@ -27,6 +27,9 @@ from `todo.<slug>.md` to `done.<slug>.md`.
 
 ## Recently shipped
 
+- `archive-group-summary-luma` — `telegram-group-summary` and `luma-calendar` moved to
+  `archive/`, after YouAI stopped installing them (sqrDAO/YouAI#532, #113). User approved
+  completion.
 - `public-info-python-flags` — `public-info/SKILL.md` shows its commands as
   `python3 -E -s …`, the same as YouAI's rule (sqrDAO/YouAI#498, #111). User approved
   completion.
