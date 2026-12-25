@@ -4,7 +4,7 @@ List Telegram chats (groups and private) that have interacted with this agent.
 
 Sources (in priority order):
   1. Nanobot sessions: ~/.nanobot/workspace/sessions/telegram_*.jsonl
-  2. OpenClaw sessions.json
+  2. OpenClaw's session database (sessions.json before OpenClaw moved to SQLite)
   3. YouAI backend API (address from the .youai-backend.json that YouAI puts in the
      skills folder, authenticated with OPENCLAW_GATEWAY_TOKEN)
 
@@ -103,42 +103,83 @@ def _chats_from_nanobot_sessions() -> dict:
     }
 
 
-def _chats_from_openclaw_sessions() -> dict:
-    """Read chat IDs from OpenClaw's local sessions.json."""
-    sessions_path = os.path.join(
-        os.environ.get("OPENCLAW_STATE_DIR", "/twin-data/state"),
-        "agents", "main", "sessions", "sessions.json",
-    )
-    if not os.path.exists(sessions_path):
-        return {"groups": [], "private_chats": []}
+def _openclaw_state_dir() -> str:
+    """OPENCLAW_STATE_DIR, else the first default that exists (YouAI, then OpenClaw)."""
+    configured = os.environ.get("OPENCLAW_STATE_DIR", "").strip()
+    if configured:
+        return os.path.expanduser(configured)
+    for default in ("/twin-data/state", os.path.expanduser("~/.openclaw")):
+        if os.path.isdir(default):
+            return default
+    return ""
 
+
+def _openclaw_telegram_chats() -> list:
+    """(chat_id, type) pairs from the main agent's local OpenClaw state.
+
+    Current OpenClaw keeps them in SQLite. Once that database holds them, a leftover
+    sessions.json is stale and is not read.
+    """
+    state_dir = _openclaw_state_dir()
+    if not state_dir:
+        return []
+    agent_dir = os.path.join(state_dir, "agents", "main")
+    db_path = os.path.join(agent_dir, "agent", "openclaw-agent.sqlite")
+    if os.path.exists(db_path):
+        try:
+            import sqlite3  # some minimal Python builds leave it out
+
+            # mode=ro: never create, migrate or lock out the live gateway's database.
+            conn = sqlite3.connect(f"file:{urllib.parse.quote(db_path)}?mode=ro", uri=True, timeout=5)
+            try:
+                if conn.execute(
+                    "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'conversations'"
+                ).fetchone():
+                    rows = conn.execute(
+                        "SELECT peer_id, kind FROM conversations WHERE channel = 'telegram' "
+                        "ORDER BY updated_at DESC"
+                    ).fetchall()
+                    # A forum topic's peer_id is "<chat id>:topic:<n>".
+                    return [(peer.split(":")[0], "private" if kind == "direct" else kind)
+                            for peer, kind in rows]
+            finally:
+                conn.close()
+        except Exception as e:
+            print(f"Warning: could not read OpenClaw's session database: {e}", file=sys.stderr)
+            return []
+
+    sessions_path = os.path.join(agent_dir, "sessions", "sessions.json")
+    if not os.path.exists(sessions_path):
+        return []
     try:
         with open(sessions_path) as f:
             data = json.load(f)
     except Exception as e:
         print(f"Warning: could not read sessions.json: {e}", file=sys.stderr)
-        return {"groups": [], "private_chats": []}
+        return []
+    chats = []
+    for session in data.values():
+        to = session.get("lastTo") or session.get("deliveryContext", {}).get("to", "")
+        if isinstance(to, str) and to.startswith("telegram:"):
+            chats.append((to.split(":")[1], session.get("chatType", "unknown")))
+    return chats
 
+
+def _chats_from_openclaw_sessions() -> dict:
+    """Chat IDs known to a local OpenClaw."""
     seen: set = set()
     groups = []
     private_chats = []
-
-    for session in data.values():
-        to = session.get("lastTo") or session.get("deliveryContext", {}).get("to", "")
-        if not isinstance(to, str) or not to.startswith("telegram:"):
-            continue
+    for raw_id, chat_type in _openclaw_telegram_chats():
         try:
-            chat_id = int(to.split(":")[1])
-        except (ValueError, IndexError):
+            chat_id = int(raw_id)
+        except ValueError:
             continue
         if chat_id in seen:
             continue
         seen.add(chat_id)
-        entry = {"chat_id": chat_id, "type": session.get("chatType", "unknown")}
-        if chat_id < 0:
-            groups.append(entry)
-        else:
-            private_chats.append(entry)
+        entry = {"chat_id": chat_id, "type": chat_type}
+        (groups if chat_id < 0 else private_chats).append(entry)
 
     return {
         "groups": sorted(groups, key=lambda e: e["chat_id"]),

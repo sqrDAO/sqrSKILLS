@@ -1,6 +1,6 @@
 ---
 name: telegram-send
-version: 1.0.0
+version: 1.0.1
 description: |
   Send a message to a Telegram group or channel this agent's Telegram bot can access. Use this skill whenever the user asks to send, post, or broadcast a message to a Telegram group or channel. Trigger phrases: "send a message to [group]", "post to Telegram", "broadcast to [channel]", "message the [group name] Telegram group". Requires TELEGRAM_BOT_TOKEN.
 allowed-tools:
@@ -23,6 +23,10 @@ This skill lets the user instruct the agent to broadcast a message to any Telegr
 - `TELEGRAM_BOT_TOKEN` — Telegram bot token. Auto-discovered from `channels.telegram.token` in `~/.nanobot/config.json` (override path with `NANOBOT_CONFIG`) if not set in the environment.
 
 `$SKILL_DIR` in the commands below means this skill's installed directory. If your agent does not set it automatically, replace it with the path to this `telegram-send` directory before running the command.
+
+## Optional (OpenClaw)
+
+- `OPENCLAW_STATE_DIR` — where OpenClaw keeps its state. Default: `/twin-data/state` (YouAI) if it exists, else `~/.openclaw`. Groups come from the `main` agent's session database there (`agents/main/agent/openclaw-agent.sqlite`), or from `agents/main/sessions/sessions.json` on versions without it.
 
 ## Optional (YouAI runtime)
 
