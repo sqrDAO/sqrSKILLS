@@ -21,11 +21,11 @@ from `todo.<slug>.md` to `done.<slug>.md`.
    iter1 its 1.0 and makes `v2-22` a stable failure. The unit is a section, and
    it differs per check.
 
-3. `stale-skill-details` — on current OpenClaw the Telegram skills found no chats,
-   because its sessions moved to SQLite; plus stale details in two other skills (#112).
-
 ## Recently shipped
 
+- `stale-skill-details` — the Telegram skills read chats from OpenClaw's SQLite database,
+  because current versions no longer keep `sessions.json`; stale details in two other
+  skills corrected (#112, #114). User approved completion.
 - `readme-refresh` — README no longer quotes baseline dates the weekly refresh moves, and
   lists telegram-send's YouAI variables as optional; MIT `LICENSE` added (#91).
 - `archive-group-summary-luma` — `telegram-group-summary` and `luma-calendar` moved to

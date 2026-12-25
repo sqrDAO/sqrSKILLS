@@ -15,12 +15,12 @@ database instead, and correct the other stale details in #112.
 - `docs/backlog/PRIORITY.md` (edited)
 
 ## Acceptance
-- [ ] With an OpenClaw 2026.10 database, both scripts list its Telegram chats, one entry per chat even with forum topics
-- [ ] A leftover `sessions.json` is ignored once the database holds the chats, and still read when it does not
-- [ ] An unreadable database gives a warning on stderr, not old data
-- [ ] The scripts open the database read-only and create no files
-- [ ] Without `OPENCLAW_STATE_DIR`, a standard install (`~/.openclaw`) is found
-- [ ] NOT: read other agents than `main`, message contents, or change `send.py`
+- [x] With an OpenClaw 2026.10 database, both scripts list its Telegram chats, one entry per chat even with forum topics
+- [x] A leftover `sessions.json` is ignored once the database holds the chats, and still read when it does not
+- [x] An unreadable database gives a warning on stderr, not old data
+- [x] The scripts open the database read-only and create no files
+- [x] Without `OPENCLAW_STATE_DIR`, a standard install (`~/.openclaw`) is found
+- [x] NOT: read other agents than `main`, message contents, or change `send.py`
 
 ## Verify
 - `python3 scripts/validate_skills.py` → valid
