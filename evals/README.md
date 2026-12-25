@@ -65,15 +65,14 @@ a third did until `llm-wiki` 0.1.4:
    file mutations, not an answer. Both graders read recorded calls and the final
    answer only, so this needs a check type that reads the post-run fixture.
 
-The remaining six do not qualify at all. Five call live APIs and hold
-credentials (`luma-calendar`, `nearby-places-search`, and the three Telegram
-skills) — no reproducible answer key without a recorded-fixture layer that does
+The remaining five do not qualify at all. Three call live APIs and hold
+credentials (`nearby-places-search` and the two Telegram skills) — no reproducible answer key without a recorded-fixture layer that does
 not exist. `vietnam-crypto-radar` ships references but no script, so its truth
 would have to be hand-written and would go stale at the next refresh.
 `business-model-to-market` is a judgement workflow whose output is a workbook,
 not an answer.
 
-Do not build a split for one of those six by hand-writing the answer key. A
+Do not build a split for one of those five by hand-writing the answer key. A
 split that rots is worse than none: it fails on refresh, gets "fixed" by editing
 the expectations, and after two rounds of that it is measuring nothing.
 

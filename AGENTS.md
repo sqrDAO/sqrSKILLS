@@ -321,14 +321,12 @@ Required sections are **Goal**, **Files**, **Acceptance**, and **Verify**.
 | `nearby-places-search` | `GOOGLE_PLACES_API_KEY` (or `.google-places.env` in the workspace) | `OPENCLAW_WORKSPACE_DIR`, `NANOBOT_WORKSPACE` |
 | `telegram-send` | `TELEGRAM_BOT_TOKEN` | `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`), `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR` |
 | `list-telegram-chats` | None | `TELEGRAM_BOT_TOKEN` for name resolution, `NANOBOT_CONFIG`, `NANOBOT_SESSIONS_DIR`, `NANOBOT_WORKSPACE`, `OPENCLAW_STATE_DIR`, `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`) |
-| `telegram-group-summary` | None | `OPENCLAW_STATE_DIR`, `TELEGRAM_BOT_TOKEN` for Bot API fallback |
 | `public-info` | `OPENCLAW_GATEWAY_TOKEN` (with `.youai-backend.json`) | None |
 | `llm-wiki` | None | `WIKI_DIR` |
 | `vietnam-visa-check` | None | None |
 | `web3-opportunities` | None | None |
 | `vietnam-legal-advisor` | Web access or equivalent research tools for current-law verification | None |
 | `vietnam-crypto-radar` | Web access or equivalent research tools | None |
-| `luma-calendar` | `LUMA_API_KEY` | None |
 | `business-model-to-market` | None | None |
 | `skill-evolution` | None for audits (local file tools) | Existing evaluation harness/runner for gates |
 | `web3-legal-agreements` | Web access or equivalent research tools for current-law verification | None |
@@ -382,6 +380,21 @@ than leaving the agent to work out that "just tell me from memory" is still a
 request for the lookup. `llm-wiki` 0.1.3 names the script but is scoped to one
 operation and does not refuse the opt-out. Whether that costs it anything is a
 hypothesis with no trace behind it; do not "fix" it without one.
+
+## Archiving a Skill
+
+A retired skill moves to `archive/<skill-name>/`; nothing is deleted.
+
+1. Remove it from sqrDAO/YouAI first, and wait for that deploy. YouAI installs its
+   built-in skills from the head of this repo at every provision and restart.
+2. `git mv <skill-name> archive/<skill-name>`, then rename its `SKILL.md` to
+   `SKILL.archived.md`. The rename is what hides it: `npx skills add --full-depth`
+   finds any `SKILL.md`, also in `archive/`.
+3. Add one line to `archive/README.md` with the reason and what to use instead, and
+   take the skill out of the README lists and the table above. Keep its tests, with
+   the new path.
+
+The validator checks steps 2 and 3. To bring a skill back, reverse them.
 
 ## Architecture Notes
 

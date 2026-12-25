@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from collect_refresh import LEGS, MAX_LINE
 from validate_skills import (
     parse_frontmatter,
+    validate_archive,
     validate_refresh_files,
     validate_repository,
     validate_skill,
@@ -78,6 +79,23 @@ class ValidateSkillsTests(unittest.TestCase):
             errors = validate_skill(skill, root)
             self.assertTrue(any("not SemVer" in error for error in errors))
             self.assertTrue(any("does not exist" in error for error in errors))
+
+    def test_archived_skills_must_be_hidden_explained_and_unlisted(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "archive" / "old-skill"
+            skill.mkdir(parents=True)
+            (skill / "SKILL.archived.md").write_text(VALID_SKILL, encoding="utf-8")
+            index = root / "archive" / "README.md"
+            index.write_text("| [old-skill](./old-skill/) | why |\n", encoding="utf-8")
+            self.assertEqual([], validate_archive(root, "[archive/](./archive/)"))
+
+            index.write_text("nothing\n", encoding="utf-8")
+            (skill / "SKILL.archived.md").rename(skill / "SKILL.md")
+            errors = validate_archive(root, "npx skills add sqrdao/sqrSKILLS@old-skill\n")
+            for expected in ("rename to SKILL.archived.md", "missing SKILL.archived.md",
+                             "missing reason", "still offers"):
+                self.assertTrue(any(expected in error for error in errors), expected)
 
 
 if __name__ == "__main__":

@@ -142,6 +142,32 @@ def validate_refresh_files(root: Path) -> list[str]:
     return errors
 
 
+def validate_archive(root: Path, readme: str) -> list[str]:
+    """Keep retired skills in `archive/` uninstallable, explained, and out of the README lists.
+
+    `npx skills add --full-depth` offers any SKILL.md it finds, so an archived skill
+    keeps its prompt as SKILL.archived.md instead.
+    """
+    archive = root / "archive"
+    if not archive.is_dir():
+        return []
+    errors = [
+        f"{path.relative_to(root)}: rename to SKILL.archived.md, or installers still offer it"
+        for path in sorted(archive.rglob("SKILL.md"))
+    ]
+    index_path = archive / "README.md"
+    index = index_path.read_text(encoding="utf-8") if index_path.is_file() else ""
+    for skill_dir in sorted(path for path in archive.iterdir() if path.is_dir()):
+        name = skill_dir.name
+        if not (skill_dir / "SKILL.archived.md").is_file():
+            errors.append(f"archive/{name}: missing SKILL.archived.md")
+        if f"](./{name}/)" not in index:
+            errors.append(f"archive/README.md: missing reason for '{name}'")
+        if f"@{name}\n" in readme or f"](./{name}/)" in readme:
+            errors.append(f"README.md: still offers archived skill '{name}'")
+    return errors
+
+
 def validate_repository(root: Path) -> tuple[dict[str, int], list[str]]:
     errors: list[str] = []
     skill_dirs = sorted(path.parent for path in root.glob("*/SKILL.md"))
@@ -162,6 +188,8 @@ def validate_repository(root: Path) -> tuple[dict[str, int], list[str]]:
         if f"@{name}" not in readme:
             errors.append(f"README.md: missing direct-install example for '{name}'")
 
+    errors.extend(validate_archive(root, readme))
+
     json_files = visible(
         sorted(root.glob("*/data/*.json"))
         + sorted(root.glob("*/assets/*.json"))
@@ -174,7 +202,9 @@ def validate_repository(root: Path) -> tuple[dict[str, int], list[str]]:
             errors.append(f"{path}: invalid JSON: {exc}")
 
     python_files = visible(
-        sorted(root.glob("*/scripts/*.py")) + sorted((root / "scripts").glob("*.py"))
+        sorted(root.glob("*/scripts/*.py"))
+        + sorted(root.glob("archive/*/scripts/*.py"))
+        + sorted((root / "scripts").glob("*.py"))
     )
     for path in python_files:
         try:
@@ -186,6 +216,7 @@ def validate_repository(root: Path) -> tuple[dict[str, int], list[str]]:
     errors.extend(validate_refresh_files(root))
     counts = {
         "skills": len(skill_dirs),
+        "archived_skills": len(list(root.glob("archive/*/SKILL.archived.md"))),
         "python_files": len(python_files),
         "json_files": len(json_files),
         "specs": len(list((root / "docs" / "backlog").glob("[td][oo][dn][oe].*.md"))),
