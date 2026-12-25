@@ -1,6 +1,6 @@
 ---
 name: nearby-places-search
-version: 0.1.3
+version: 0.1.4
 description: |
   Real-time place search using Google Places API. Use this skill — instead of web search — whenever the user asks to find a physical place, business, or venue near a location. Trigger phrases: "find cafes near", "coffee shops near", "restaurants near", "ATMs near", "within walking distance", "nearby", "near [place/address]", "close to", "around [location]". Returns live results with addresses, ratings, and direct Maps links. Requires GOOGLE_PLACES_API_KEY. Always prefer this over a web search for any location-based place discovery query.
 allowed-tools:
@@ -12,7 +12,7 @@ metadata:
 
 # Nearby Places Search
 
-This skill searches for nearby places using the Google Places API (New). Requires a `GOOGLE_PLACES_API_KEY` environment variable.
+This skill searches for nearby places using the Google Places API (New). Requires a Google Places API key (see [Prerequisites](#prerequisites)).
 
 ## When to Use
 
@@ -67,4 +67,4 @@ Do not repeat the list or add a second summary paragraph after it.
 
 ## Prerequisites
 
-`GOOGLE_PLACES_API_KEY` must be set as an environment variable.
+`GOOGLE_PLACES_API_KEY`, either as an environment variable or as a `GOOGLE_PLACES_API_KEY=<key>` line in `.google-places.env` in the workspace (`OPENCLAW_WORKSPACE_DIR`, else `NANOBOT_WORKSPACE`, else `~/.nanobot/workspace`). The environment variable wins if both are set.

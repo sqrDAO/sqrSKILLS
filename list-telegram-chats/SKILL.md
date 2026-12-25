@@ -1,6 +1,6 @@
 ---
 name: list-telegram-chats
-version: 1.0.0
+version: 1.0.1
 description: |
   List Telegram groups and private chats that have interacted with this agent. Use this skill whenever you need to see who has messaged the agent, list active Telegram chats, show connected groups, or view chat history participants. Trigger phrases: "list my Telegram chats", "who has messaged me on Telegram", "show connected groups", "what Telegram groups am I in", "list telegram chats".
 
@@ -42,7 +42,7 @@ python3 "$SKILL_DIR/scripts/list_chats.py" --no-names
 
 Session sources (checked in order):
 1. **Nanobot** — `~/.nanobot/workspace/sessions/telegram_*.jsonl` (configurable via `NANOBOT_SESSIONS_DIR` or `NANOBOT_WORKSPACE`)
-2. **OpenClaw** — `OPENCLAW_STATE_DIR/agents/main/sessions/sessions.json` (default `/twin-data/state`)
+2. **OpenClaw** — the `main` agent's session database, `OPENCLAW_STATE_DIR/agents/main/agent/openclaw-agent.sqlite`, or `agents/main/sessions/sessions.json` on versions without it. `OPENCLAW_STATE_DIR` defaults to `/twin-data/state` (YouAI) if it exists, else `~/.openclaw`
 3. **YouAI backend** — address and Twin ID from the `.youai-backend.json` that YouAI writes in the skills folder (never from the environment), authenticated with `OPENCLAW_GATEWAY_TOKEN` (fallback when no local sessions exist). If that fallback runs and `OPENCLAW_GATEWAY_TOKEN` is missing or rejected (HTTP 401/403), the script prints `{"error": ...}` and exits 1.
 
 Bot token for name resolution (tried in order):

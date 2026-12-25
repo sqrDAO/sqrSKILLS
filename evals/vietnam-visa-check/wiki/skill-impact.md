@@ -223,3 +223,12 @@ and `data_as_of` `2026-06-18` → `2026-10-19`. No instruction prose changed.
 **Verdict**: shipped. Not a behavioural edit; the example had diverged from the
 data after #73 and would otherwise contradict the script's own output.
 `build_visa_cases.py --check` ok.
+
+## Documentation correction — `0.4.5`, 2026-12-25 · not gated
+
+**Change**: the frontmatter description said "current policy data (arrival-policy
+corrections verified 14 August 2026)" while the data is dated 2026-10-19. It now says
+the data is bundled and every answer reports its date as `data_as_of`, so the weekly
+refresh can't make it stale again. The triggers and "Do NOT search the web" are unchanged.
+**Gate**: none possible — the split is saturated at 24/24 and retired.
+**Verdict**: shipped as a factual correction, not a behavioural edit.

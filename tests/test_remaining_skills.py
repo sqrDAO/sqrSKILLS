@@ -9,6 +9,7 @@ import importlib.util
 import io
 import json
 import os
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -89,7 +90,8 @@ class TelegramSendAndListTests(unittest.TestCase):
         with patch.object(GROUPS, "_groups_from_nanobot_sessions", return_value=[{"chat_id": -2}, {"chat_id": -1}]), \
                 patch.object(GROUPS, "_groups_from_openclaw_sessions", return_value=[]):
             self.assertEqual([-2, -1], [x["chat_id"] for x in GROUPS.list_groups(False)])
-        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"NANOBOT_SESSIONS_DIR": tmp}):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(
+                os.environ, {"NANOBOT_SESSIONS_DIR": tmp, "OPENCLAW_STATE_DIR": tmp}):
             Path(tmp, "telegram_-2.jsonl").write_text(json.dumps({"_type": "metadata", "updated_at": "2026-09-11"}) + "\n", encoding="utf-8")
             Path(tmp, "telegram_-1.jsonl").write_text(json.dumps({"_type": "metadata", "updated_at": "2026-09-10"}) + "\n", encoding="utf-8")
             result = CHATS.list_chats(False)
@@ -281,6 +283,73 @@ class YouAIBackendAuthTests(unittest.TestCase):
                 self.assertEqual({"groups": [], "private_chats": []}, CHATS.list_chats(False))
                 self.assertEqual([], GROUPS.list_groups(False))
             request.assert_not_called()
+
+
+class OpenClawStateTests(unittest.TestCase):
+    """Rows as OpenClaw 2026.10.2 wrote them when it imported a sessions.json."""
+
+    CONVERSATIONS = [
+        ("telegram", "group", "-1001111111111", 3),
+        ("telegram", "group", "-1002222222222:topic:5", 2),
+        ("telegram", "group", "-1002222222222", 1),
+        ("telegram", "direct", "55555", 4),
+        ("telegram", "direct", "@someone", 5),
+        ("discord", "channel", "999", 6),
+    ]
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.agent = Path(tmp.name, "agents", "main")
+        (self.agent / "agent").mkdir(parents=True)
+        (self.agent / "sessions").mkdir()
+        self.db = self.agent / "agent" / "openclaw-agent.sqlite"
+        env = patch.dict(os.environ, {"OPENCLAW_STATE_DIR": tmp.name, "NANOBOT_SESSIONS_DIR": tmp.name})
+        env.start()
+        self.addCleanup(env.stop)
+
+    def _write_db(self, conversations=True):
+        conn = sqlite3.connect(self.db)
+        if conversations:
+            conn.execute("CREATE TABLE conversations (channel TEXT NOT NULL, kind TEXT NOT NULL, "
+                         "peer_id TEXT NOT NULL, updated_at INTEGER NOT NULL) STRICT")
+            conn.executemany("INSERT INTO conversations VALUES (?, ?, ?, ?)", self.CONVERSATIONS)
+        conn.commit()
+        conn.close()
+
+    def _write_sessions_json(self):
+        (self.agent / "sessions" / "sessions.json").write_text(json.dumps({
+            "agent:main:telegram:group:-7": {"lastTo": "telegram:-7", "chatType": "group"}}), encoding="utf-8")
+
+    def _ids(self):
+        chats = CHATS.list_chats(False)
+        return ([g["chat_id"] for g in GROUPS.list_groups(False, use_backend=False)],
+                [g["chat_id"] for g in chats["groups"]], [c["chat_id"] for c in chats["private_chats"]])
+
+    def test_chats_come_from_the_database_not_a_leftover_sessions_json(self):
+        self._write_db()
+        self._write_sessions_json()
+        groups = [-1002222222222, -1001111111111]
+        self.assertEqual((groups, groups, [55555]), self._ids())
+        self.assertEqual("private", CHATS.list_chats(False)["private_chats"][0]["type"])
+
+    def test_sessions_json_still_works_before_the_database_holds_chats(self):
+        self._write_sessions_json()
+        self.assertEqual(([-7], [-7], []), self._ids())
+        self._write_db(conversations=False)
+        self.assertEqual(([-7], [-7], []), self._ids())
+
+    def test_unreadable_database_warns_and_never_serves_the_old_file(self):
+        self.db.write_bytes(b"not a database, but long enough to look like one" * 50)
+        self._write_sessions_json()
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            self.assertEqual(([], [], []), self._ids())
+        self.assertIn("session database", err.getvalue())
+
+    def test_reading_creates_nothing(self):
+        self._ids()
+        self.assertEqual([], list((self.agent / "agent").iterdir()))
+
 
 class NearbyPlacesTests(unittest.TestCase):
     def test_short_locations_fall_through_to_geocoding(self):
