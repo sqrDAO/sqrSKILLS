@@ -1,7 +1,7 @@
 {
   "_meta": {
     "document_type": "structured_web3_opportunity_roster",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-28",
     "data_freshness": "Program existence, type, chain/ecosystem, region, and dilution posture are evergreen and verified through June 2026. TIME-SENSITIVE fields (application deadlines, open/closed cohort status, current prize pool / check size, cadence) are baseline snapshots and MUST be re-verified live before the user applies or acts.",
     "coverage": "Global. Every entry is region-tagged. Southeast Asia / Vietnam-relevant entries carry sea_relevant: true.",
     "schema_version": "1.1.0",
@@ -125,9 +125,9 @@
       "cadence": "unconfirmed (earlier snapshot: rolling)",
       "status": "unknown",
       "url": "https://www.base.org/",
-      "notes": "Checked 2026-11-30: the base.org homepage shows no open ecosystem grant round or Base Batches cohort, so 'rolling' is unconfirmed. Checked 2026-12-01: base.org/grants returns 404, and the Get Funding section of Base's docs (docs.base.org/get-started/base-ecosystem-fund) lists only the Base Ecosystem Fund (pre-seed/seed investment with Coinbase Ventures, which is dilutive) and Base Batches (the accelerator, see base-batches-accelerator), with no builder-grant program. The 1-5 ETH figure, the rolling cadence and the Builder Codes (ERC-8021) details come from the earlier snapshot and were not re-confirmed.",
+      "notes": "Checked 2026-11-30: the base.org homepage shows no open ecosystem grant round or Base Batches cohort, so 'rolling' is unconfirmed. Checked 2026-12-01: base.org/grants returns 404, and the Get Funding section of Base's docs (docs.base.org/get-started/base-ecosystem-fund) lists only the Base Ecosystem Fund (pre-seed/seed investment with Coinbase Ventures, which is dilutive) and Base Batches (the accelerator, see base-batches-accelerator), with no builder-grant program. The 1-5 ETH figure, the rolling cadence and the Builder Codes (ERC-8021) details come from the earlier snapshot and were not re-confirmed. Checked 2026-12-28: the base.org homepage shows no open grant round or Base Batches cohort, so status stays unknown.",
       "sea_relevant": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "colosseum-eternal",
@@ -189,9 +189,9 @@
       "cadence": "cohort-based",
       "status": "rolling",
       "url": "https://f.inc/",
-      "notes": "The flagship hardware program, Blueprint II, started on September 30, 2026 and its intake is closed (see the separate founders-inc-blueprint entry). The official homepage (checked 2026-12-07) still shows general apply links with no deadline or named cohort; they are not a Blueprint II intake, so confirm what they lead to with the team.",
+      "notes": "The flagship hardware program, Blueprint II, started on September 30, 2026 and its intake is closed (see the separate founders-inc-blueprint entry). The official homepage (checked 2026-12-07) still shows general apply links with no deadline or named cohort; they are not a Blueprint II intake, so confirm what they lead to with the team. Checked 2026-12-28: f.inc now names Frontier I, a 9-week San Francisco program with rolling review, decisions by January 15 and a January 21 start (the page states no year). It advertises up to $200K in funding and $2M+ in perks; equity terms are not stated, so confirm them with the team. Status stays rolling.",
       "sea_relevant": false,
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "ethereum-foundation-esp",
@@ -282,12 +282,12 @@
       "chains": ["near"],
       "regions": ["global", "remote", "sea"],
       "typical_check_or_prize": "Performance-based Protocol Rewards, up to $10,000 per month",
-      "cadence": "rolling",
-      "status": "rolling",
+      "cadence": "unconfirmed (Protocol Rewards advertises cohorts; earlier snapshot: rolling)",
+      "status": "unknown",
       "url": "https://near.org/founder-hub",
-      "notes": "Funding is now handled through Protocol Rewards (performance-based) and the NEAR Horizon accelerator. Applications are accepted on an ongoing basis. The official founder hub (checked 2026-12-07) lists no application deadlines.",
+      "notes": "Funding is now handled through Protocol Rewards (performance-based) and the NEAR Horizon accelerator. The official founder hub (checked 2026-12-07) lists no application deadlines. Checked 2026-12-28: the founder hub links a Protocol Rewards application (up to $10,000 per month) and a NEAR Horizon form, with no deadlines listed. The Protocol Rewards site (nearprotocolrewards.com) says 'Apply for Next Cohort' but gives no cohort dates and does not say whether intake is open. No official page checked confirms rolling intake, so status is unknown; confirm the next cohort's dates before applying.",
       "sea_relevant": true,
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "sui-foundation-grants",
@@ -317,9 +317,9 @@
       "cadence": "rolling + periodic rounds",
       "status": "unknown",
       "url": "https://github.com/filecoin-project/devgrants",
-      "notes": "Checked 2026-12-07: the devgrants README says funding requests are reviewed through ProPGF and names no open Open Grants program or RFP, so 'open' is unconfirmed and status is unknown. Upcoming ProPGF programs are posted at filpgf.io/propgf. The main Proactive Public Goods Funding (ProPGF) round for 2026 is over.",
+      "notes": "Checked 2026-12-07: the devgrants README says funding requests are reviewed through ProPGF and names no open Open Grants program or RFP, so 'open' is unconfirmed and status is unknown. Upcoming ProPGF programs are posted at filpgf.io/propgf. The main Proactive Public Goods Funding (ProPGF) round for 2026 is over. Checked 2026-12-28: the devgrants README still routes funding requests through ProPGF and names no open program or deadline, so status stays unknown.",
       "sea_relevant": false,
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "ethglobal",
@@ -493,9 +493,9 @@
       "cadence": "rolling",
       "status": "unknown",
       "url": "https://roninchain.com/",
-      "notes": "Checked 2026-11-30: the roninchain.com homepage shows no ecosystem grant or Forge Innovation Grant and no deadline, so 'rolling' is unconfirmed. The earlier figures ($10M pool; $20k-$300k in $RON; Forge grants up to $50k) were not re-verified. The Ronin docs site was not checked.",
+      "notes": "Checked 2026-11-30: the roninchain.com homepage shows no ecosystem grant or Forge Innovation Grant and no deadline, so 'rolling' is unconfirmed. The earlier figures ($10M pool; $20k-$300k in $RON; Forge grants up to $50k) were not re-verified. The Ronin docs site was not checked. Checked 2026-12-28: the roninchain.com homepage still shows no ecosystem grant, Forge Innovation Grant or deadline, so status stays unknown.",
       "sea_relevant": true,
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "kyros-ventures",
@@ -557,9 +557,9 @@
       "cadence": "event-driven (seasons and cohorts announced per program)",
       "status": "closed",
       "url": "https://sqrdao.com/",
-      "notes": "Checked 2026-12-01: no sqrDAO program is open. buidl.sqrdao.com marks all three of its programs Completed: EMpower Founders Residency Cohort I (May 4 - Sep 13, 2026), Shipping on Solana Season 1 (Sep - Oct 2025) and Lisk Vietnam BUIDL-athon Season 2 (Jun - Jul 2025), and announces no next season. sqrdao.com lists no open bounty, hackathon or residency with dates, and the Luma calendar (luma.com/sqrdao-events) showed no sqrDAO-run application program. 'closed' means between programs, not discontinued: check buidl.sqrdao.com and luma.com/sqrdao-events for the next season. The earlier BUIDL CTC 2026 Fall hackathon reference was not re-verified and is dropped.",
+      "notes": "Checked 2026-12-01: no sqrDAO program is open. buidl.sqrdao.com marks all three of its programs Completed: EMpower Founders Residency Cohort I (May 4 - Sep 13, 2026), Shipping on Solana Season 1 (Sep - Oct 2025) and Lisk Vietnam BUIDL-athon Season 2 (Jun - Jul 2025), and announces no next season. sqrdao.com lists no open bounty, hackathon or residency with dates, and the Luma calendar (luma.com/sqrdao-events) showed no sqrDAO-run application program. 'closed' means between programs, not discontinued: check buidl.sqrdao.com and luma.com/sqrdao-events for the next season. The earlier BUIDL CTC 2026 Fall hackathon reference was not re-verified and is dropped. Checked 2026-12-28: sqrdao.com lists no open bounty, hackathon or residency. Its dated items are Web3 Builders' Dinner 2026 Wrapped meetups (Hanoi 7 Jan 2027, Saigon 14 Jan 2027, Da Nang 19 Jan 2027), which are events, not application programs, so status stays closed.",
       "sea_relevant": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "superteam-vietnam",
@@ -573,9 +573,9 @@
       "cadence": "unconfirmed (earlier snapshot: continuous)",
       "status": "unknown",
       "url": "https://superteam.fun/",
-      "notes": "Checked 2026-11-30: superteam.fun shows Instagrants only as a menu item and lists no Vietnam-specific open bounty. No Super Vietnam event appeared on the page, so 'open' is unconfirmed. Checked 2026-12-01: superteam.fun's chapter directory still lists Superteam Vietnam (x.com/superteamvn), so the chapter exists; its Superteam Earn page (superteam.fun/earn/regions/vietnam) showed no listing to a fetcher, which does not prove there are none. Treat bounties and Instagrants as unconfirmed until seen live on Superteam Earn. The earlier Da Nang event claim was not re-verified.",
+      "notes": "Checked 2026-11-30: superteam.fun shows Instagrants only as a menu item and lists no Vietnam-specific open bounty. No Super Vietnam event appeared on the page, so 'open' is unconfirmed. Checked 2026-12-01: superteam.fun's chapter directory still lists Superteam Vietnam (x.com/superteamvn), so the chapter exists; its Superteam Earn page (superteam.fun/earn/regions/vietnam) showed no listing to a fetcher, which does not prove there are none. Treat bounties and Instagrants as unconfirmed until seen live on Superteam Earn. The earlier Da Nang event claim was not re-verified. Checked 2026-12-28: superteam.fun shows no Vietnam bounty, Instagrant or event with dates; the Vietnam chapter is still listed, so status stays unknown.",
       "sea_relevant": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "corelia-academy",
@@ -605,9 +605,9 @@
       "cadence": "cohort-based",
       "status": "closed",
       "url": "https://unihackfest.vn/",
-      "notes": "Checked 2026-12-01 on unihackfest.vn: the 2026 timeline runs kick-off (June), UniTour (Jun-Jul), bootcamp (Jun-Aug), qualification round (Aug-Sep) and a final Demo Day on Sep 26, 2026. The 2026 edition has therefore ended. The Register now button is still on the page, but it sits beside a timeline whose last stage has passed and the page announces no 2027 edition, so treat it as left over rather than an open call. An earlier snapshot gave an October 10, 2026 National Grand Finale with a 100M VND cash pool; the official page carries no such date, so that claim is dropped. The page states a $10,000 total prize pool and two tracks of 50,000,000 VND each (Product & Business, MEXC Ventures; Technical Build, Solana). unihackfest.vn returns 403 to plain fetchers (bot-protected, 200 in a browser), so do not mark it dead on a failed automated fetch.",
+      "notes": "Checked 2026-12-01 on unihackfest.vn: the 2026 timeline runs kick-off (June), UniTour (Jun-Jul), bootcamp (Jun-Aug), qualification round (Aug-Sep) and a final Demo Day on Sep 26, 2026. The 2026 edition has therefore ended. The Register now button is still on the page, but it sits beside a timeline whose last stage has passed and the page announces no 2027 edition, so treat it as left over rather than an open call. An earlier snapshot gave an October 10, 2026 National Grand Finale with a 100M VND cash pool; the official page carries no such date, so that claim is dropped. The page states a $10,000 total prize pool and two tracks of 50,000,000 VND each (Product & Business, MEXC Ventures; Technical Build, Solana). unihackfest.vn returns 403 to plain fetchers (bot-protected, 200 in a browser), so do not mark it dead on a failed automated fetch. Checked 2026-12-28: unihackfest.vn still shows the 2026 timeline ending at Demo Day on Sep 26, with a Register button but no opening date and no 2027 edition, so status stays closed.",
       "sea_relevant": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "team1-vietnam-unihack",
@@ -621,9 +621,9 @@
       "cadence": "event-based",
       "status": "closed",
       "url": "https://team1vn.xyz/",
-      "notes": "Avalanche Team1 Vietnam's 30-day student hackathon on Avalanche, 2-30 Nov 2026, Ho Chi Minh City and about 90% online (country lead's post of 5 Oct 2026, x.com/houyaoi/status/2107019003445318118). Checked 2026-12-01: the 2026 edition has ended. Its official page, team1vn.xyz (linked from Team1 Vietnam's Luma events), puts the Final Demo Day for the top 10 teams on 30 Nov 2026 at Greenwich Vietnam, HCMC, and that Luma page (luma.com/dar03gfl) is marked Past Event. The Register now button is still on team1vn.xyz, but its last stage has passed and neither page announces a next edition, so treat it as left over, not an open call. No winners were posted on either page by 2026-12-01. 2026 split: 30M / 20M / 11M VND for the top three, 2M VND for each of seven encouragement prizes, and $500 for a Builder Pass minigame. Judges included Team1 Vietnam, Herond Labs / VNUHCM Innovations Hub, Ton Duc Thang University and MEXC Ventures; media partners were sqrDAO, Danang Fintech Lab and buildtolaunch, so say so when recommending a future edition. Watch x.com/Team1VN and luma.com/Team1VN for one. Not UniHackfest (Corelia x UEF), and not the European UniHack.",
+      "notes": "Avalanche Team1 Vietnam's 30-day student hackathon on Avalanche, 2-30 Nov 2026, Ho Chi Minh City and about 90% online (country lead's post of 5 Oct 2026, x.com/houyaoi/status/2107019003445318118). Checked 2026-12-01: the 2026 edition has ended. Its official page, team1vn.xyz (linked from Team1 Vietnam's Luma events), puts the Final Demo Day for the top 10 teams on 30 Nov 2026 at Greenwich Vietnam, HCMC, and that Luma page (luma.com/dar03gfl) is marked Past Event. The Register now button is still on team1vn.xyz, but its last stage has passed and neither page announces a next edition, so treat it as left over, not an open call. No winners were posted on either page by 2026-12-01. 2026 split: 30M / 20M / 11M VND for the top three, 2M VND for each of seven encouragement prizes, and $500 for a Builder Pass minigame. Judges included Team1 Vietnam, Herond Labs / VNUHCM Innovations Hub, Ton Duc Thang University and MEXC Ventures; media partners were sqrDAO, Danang Fintech Lab and buildtolaunch, so say so when recommending a future edition. Watch x.com/Team1VN and luma.com/Team1VN for one. Not UniHackfest (Corelia x UEF), and not the European UniHack. Checked 2026-12-28: team1vn.xyz still shows the 2026 edition (submissions closed 22 Nov, Final Demo Day 30 Nov), no winners posted and no next edition announced, so status stays closed.",
       "sea_relevant": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "rmit-fintech-club",
@@ -717,9 +717,9 @@
       "cadence": "cohort-based (12 weeks)",
       "status": "closed",
       "url": "https://r3sidency.fabric.vc/",
-      "notes": "2026 London residency cohort for Web3, AI and deep-tech builders. Applications due September 15 (timezone not specified); eight teams, October through January, with a New York demo day/investor roadshow. In-person London participation required. This is an investment, not a grant; obtain the actual investment terms before accepting. Checked 2026-12-07: the r3sidency page still reads 'live now' and 'Apply today by September 15th' with no year shown. That deadline has passed, so status stays closed; the page looks stale.",
+      "notes": "2026 London residency cohort for Web3, AI and deep-tech builders. Applications due September 15 (timezone not specified); eight teams, October through January, with a New York demo day/investor roadshow. In-person London participation required. This is an investment, not a grant; obtain the actual investment terms before accepting. Checked 2026-12-07: the r3sidency page still reads 'live now' and 'Apply today by September 15th' with no year shown. That deadline has passed, so status stays closed; the page looks stale. Checked 2026-12-28: the page still reads 'R[3]sidency x Construct is live now' with 'Apply today by September 15th'. That deadline passed on September 15, 2026, so status stays closed.",
       "sea_relevant": false,
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "forge-residency",
